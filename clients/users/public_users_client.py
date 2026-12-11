@@ -18,8 +18,8 @@ class PublicUsersClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
 
-        return self.post("/api/v1/users", json=request)
-
+        return self.post("/api/v1/users", json=request.model_dump(by_alias=True))
+                                                # Конвертируем Модель в json, который вложится в API
 
 
     def create_user(self, request: CreateUserRequestSchema) -> CreateUserResponseSchema:

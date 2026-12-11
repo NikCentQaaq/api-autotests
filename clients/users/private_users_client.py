@@ -3,7 +3,7 @@ from typing import TypedDict
 from clients.api_client import APIClient
 from httpx import Response
 from clients.builder.private_builder import get_private_http_client
-from clients.builder.private_builder import AuthenticationUserDict
+from clients.builder.private_builder import AuthenticationUserSchema
 from clients.users.users_schema import GetUserResponseSchema, UpdateUserRequestSchema
 
 
@@ -49,7 +49,8 @@ class PrivateUsersClient(APIClient):
         :param request: Словарь с email, lastName, firstName, middleName.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        return self.patch(f"/api/v1/users/{user_id}", json=request)
+        return self.patch(f"/api/v1/users/{user_id}", json=request.model_dump(by_alias=True,
+                                                                              exclude_none=True))
 
 
 
@@ -66,7 +67,7 @@ class PrivateUsersClient(APIClient):
 
 
 
-def get_private_users_client(user: AuthenticationUserDict) -> PrivateUsersClient:
+def get_private_users_client(user: AuthenticationUserSchema) -> PrivateUsersClient:
     """
     Функция создаёт экземпляр PrivateUsersClient с уже настроенным HTTP-клиентом.
 

@@ -19,7 +19,7 @@ class AuthenticationClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
 
-        return self.post("/api/v1/authentication/login", json=request)
+        return self.post("/api/v1/authentication/login", json=request.model_dump(by_alias=True))
 
 
 
@@ -31,7 +31,7 @@ class AuthenticationClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
 
-        return self.post("/api/v1/authentication/refresh", json=request)
+        return self.post("/api/v1/authentication/refresh", json=request.model_dump(by_alias=True))
 
 
 

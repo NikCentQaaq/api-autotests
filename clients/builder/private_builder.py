@@ -1,17 +1,16 @@
-from typing import TypedDict
-
 from httpx import Client
+from pydantic import BaseModel
 
 from clients.auth.auth_client import get_authentication_client, LoginRequestSchema
 
-class AuthenticationUserDict(TypedDict):  # Структура данных пользователя для авторизации
+class AuthenticationUserSchema(BaseModel):  # Структура данных пользователя для авторизации
     email: str
     password: str
 
 
 
 
-def get_private_http_client(user: AuthenticationUserDict) -> Client:
+def get_private_http_client(user: AuthenticationUserSchema) -> Client:
     """
     Функция создаёт экземпляр httpx.Client с аутентификацией пользователя.
 
@@ -23,7 +22,7 @@ def get_private_http_client(user: AuthenticationUserDict) -> Client:
     authentication_client = get_authentication_client()
 
     # Инициализируем запрос на аутентификацию
-    login_request = LoginRequestSchema(email=user['email'], password=user['password'])
+    login_request = LoginRequestSchema(email=user.email, password=user.password)
     # Выполняем POST запрос и аутентифицируемся
     login_response = authentication_client.login(login_request)
 
