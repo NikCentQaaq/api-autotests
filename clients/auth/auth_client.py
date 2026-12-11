@@ -1,8 +1,9 @@
+import allure
 from httpx import Response
 from clients.auth.auth_schema import LoginRequestSchema, RefreshRequestSchema, LoginResponseSchema
 from clients.builder.public_builder import get_public_http_client
 from clients.api_client import APIClient
-
+from tools.routes import APIRoutes
 
 
 class AuthenticationClient(APIClient):
@@ -10,7 +11,7 @@ class AuthenticationClient(APIClient):
     Клиент для работы с /api/v1/authentication
     """
 
-
+    @allure.step('Авторизация пользователя')
     def login_api(self, request: LoginRequestSchema) -> Response:
         """
         Метод выполняет аутентификацию пользователя.
@@ -19,10 +20,10 @@ class AuthenticationClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
 
-        return self.post("/api/v1/authentication/login", json=request.model_dump(by_alias=True))
+        return self.post(f"{APIRoutes.AUTHENTICATION}/login", json=request.model_dump(by_alias=True))
 
 
-
+    @allure.step('Обновление токена аутентификации')
     def refresh_api(self, request: RefreshRequestSchema) -> Response:
         """
         Метод обновляет токен авторизации.
@@ -31,7 +32,7 @@ class AuthenticationClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
 
-        return self.post("/api/v1/authentication/refresh", json=request.model_dump(by_alias=True))
+        return self.post(f"{APIRoutes.AUTHENTICATION}/refresh", json=request.model_dump(by_alias=True))
 
 
 

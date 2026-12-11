@@ -1,5 +1,6 @@
 from typing import Any
 
+import allure
 from httpx import Response
 from httpx import Client, URL, QueryParams
 from httpx._types import RequestFiles, RequestData
@@ -34,10 +35,11 @@ class APIClient:
 
 
 
-
+    @allure.step('Отправка запроса GET {url}')
     def get(self, url: URL | str, params: QueryParams | None = None) -> Response:
         return self.client.get(url, params=params)
 
+    @allure.step('Отправка запроса POST {url}')
     def post(
             self,
             url: URL | str,
@@ -47,15 +49,12 @@ class APIClient:
     ) -> Response:
         return self.client.post(url, json=json, data=data, files=files)
 
-
-
-
+    @allure.step('Отправка запроса PATCH {url}')
     def patch(self, url: URL | str, json: Any | None = None) -> Response:
         return self.client.patch(url, json=json)
 
 
-
-
+    @allure.step('Отправка запроса DELETE {url}')
     def delete(self, url: URL | str) -> Response:
         return self.client.delete(url)
 

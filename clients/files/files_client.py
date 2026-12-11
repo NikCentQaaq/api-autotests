@@ -1,7 +1,11 @@
+import allure
+
 from clients.api_client import APIClient
 from httpx import Response
 
+from clients.builder.private_builder import AuthenticationUserSchema, get_private_http_client
 from clients.files.files_schema import CreateFileRequestSchema, CreateFileResponseSchema
+from tools.routes import APIRoutes
 
 
 class FilesClient(APIClient):
@@ -9,6 +13,7 @@ class FilesClient(APIClient):
     Клиент для работы с /api/v1/files
     """
 
+    @allure.step('Получение файла по id {file_id}')
     def get_file_api(self, file_id: str) -> Response:
         """
         Метод получения файла.
@@ -16,9 +21,10 @@ class FilesClient(APIClient):
         :param file_id: Идентификатор файла.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        return self.get(f"/api/v1/files/{file_id}")
+        return self.get(f"{APIRoutes.FILES}/{file_id}")
 
 
+    @allure.step('Создание файла')
     def create_file_api(self, request: CreateFileRequestSchema) -> Response:
         """
         Метод создания файла.
@@ -27,10 +33,13 @@ class FilesClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.post(
-            "/api/v1/files",
-            data=request,
-            files={"upload_file": open(request['upload_file'], 'rb')}
-        )
+            APIRoutes.FILES,
+            data=request.model_dump(by_alias=True, exclude={'upload_file'}),
+            # Файл загружается как отдельный параметр, а не через form data.
+            #  exclude={'upload_file'} ИСКЛЮЧАЕМ
+            files={"upload_file": request.upload_file.read_bytes()}
+        )  # Если тип pydantic. FilePath - использовать встроенный метод read_bytes(),
+        # чтобы сразу получить содержимое файла
 
 
 
@@ -39,6 +48,7 @@ class FilesClient(APIClient):
         return response.json()
 
 
+    @allure.step('Удаление файла по id {file_id}')
     def delete_file_api(self, file_id: str) -> Response:
         """
         Метод удаления файла.
@@ -46,4 +56,15 @@ class FilesClient(APIClient):
         :param file_id: Идентификатор файла.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        return self.delete(f"/api/v1/files/{file_id}")
+        return self.delete(f"{APIRoutes.FILES}/{file_id}")
+
+
+
+
+def get_files_client(user: AuthenticationUserSchema) -> FilesClient:
+    """
+    Функция создаёт экземпляр FilesClient с уже настроенным HTTP-клиентом.
+
+    :return: Готовый к использованию FilesClient.
+    """
+    return FilesClient(client=get_private_http_client(user))
