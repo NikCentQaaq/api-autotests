@@ -1,6 +1,7 @@
 import allure
 from httpx import Response
 from clients.api_client import APIClient
+from clients.api_coverage import tracker
 from clients.builder.private_builder import get_private_http_client, AuthenticationUserSchema
 from clients.exersises.exersises_schema import GetExercisesQuerySchema, CreateExerciseRequestSchema, \
     UpdateExerciseRequestSchema, GetExercisesResponseSchema, CreateExerciseResponseSchema, UpdateExerciseResponseSchema
@@ -12,7 +13,7 @@ class ExercisesClient(APIClient):
     Клиент для работы с /api/v1/exercises
     """
 
-
+    @tracker.track_coverage_httpx(APIRoutes.EXERCISES)
     @allure.step('Получение списка заданий')
     def get_exercises_api(self, query: GetExercisesQuerySchema) -> Response:
         """
@@ -23,6 +24,7 @@ class ExercisesClient(APIClient):
         """
         return self.get(APIRoutes.EXERCISES, params=query.model_dump(by_alias=True))
 
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}'
     @allure.step('Получение задания по id {exercise_id}')
     def get_exercise_api(self, exercise_id: str) -> Response:
         """
@@ -33,6 +35,9 @@ class ExercisesClient(APIClient):
         """
         return self.get(f"{APIRoutes.EXERCISES}/{exercise_id}")
 
+
+
+    @tracker.track_coverage_httpx(APIRoutes.EXERCISES)
     @allure.step('Создание задания')
     def create_exercise_api(self, request: CreateExerciseRequestSchema) -> Response:
         """
@@ -43,6 +48,9 @@ class ExercisesClient(APIClient):
         """
         return self.post(APIRoutes.EXERCISES, json=request.model_dump(by_alias=True))
 
+
+
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     @allure.step('Обновление задания')
     def update_exercise_api(self, exercise_id: str, request: UpdateExerciseRequestSchema) -> Response:
         """
@@ -54,6 +62,9 @@ class ExercisesClient(APIClient):
         """
         return self.patch(f"{APIRoutes.EXERCISES}/{exercise_id}", json=request.model_dump(by_alias=True))
 
+
+
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     @allure.step('Удаление задания с id {exercise_id}')
     def delete_exercise_api(self, exercise_id: str) -> Response:
         """

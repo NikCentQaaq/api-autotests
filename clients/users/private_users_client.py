@@ -2,6 +2,8 @@ import allure
 
 from clients.api_client import APIClient
 from httpx import Response
+
+from clients.api_coverage import tracker
 from clients.builder.private_builder import get_private_http_client
 from clients.builder.private_builder import AuthenticationUserSchema
 from clients.users.users_schema import GetUserResponseSchema, UpdateUserRequestSchema
@@ -13,6 +15,7 @@ class PrivateUsersClient(APIClient):
     Клиент для работы с /api/v1/users
     """
 
+    @tracker.track_coverage_httpx(f"{APIRoutes.USERS}/me")
     @allure.step('Получение текущего пользователя')
     def get_user_me_api(self) -> Response:
         """
@@ -24,6 +27,7 @@ class PrivateUsersClient(APIClient):
 
 
     @allure.step('Получение пользователя по id {user_id}')
+    @tracker.track_coverage_httpx(f'{APIRoutes.USERS}/{{user_id}}')
     def get_user_api(self, user_id: str) -> Response:
         """
         Метод получения пользователя по идентификатору.
@@ -41,6 +45,7 @@ class PrivateUsersClient(APIClient):
 
 
 
+    @tracker.track_coverage_httpx(f'{APIRoutes.USERS}/{{user_id}}')
     @allure.step('Обновление пользователя по id {user_id}')
     def update_user_api(self, user_id: str, request: UpdateUserRequestSchema) -> Response:
         """
@@ -53,7 +58,7 @@ class PrivateUsersClient(APIClient):
         return self.patch(f"{APIRoutes.USERS}/{user_id}", json=request.model_dump(by_alias=True,
                                                                               exclude_none=True))
 
-
+    @tracker.track_coverage_httpx(f'{APIRoutes.USERS}/{{user_id}}')
     @allure.step('Удаление пользователя по id {user_id}')
     def delete_user_api(self, user_id: str) -> Response:
         """
