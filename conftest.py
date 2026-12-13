@@ -1,3 +1,5 @@
 pytest_plugins = (
-    "fixtures.users"
+    "fixtures.users",
+    "fixtures.auth",
+    "fixtures.files",
 )

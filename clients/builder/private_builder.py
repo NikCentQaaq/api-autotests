@@ -2,6 +2,8 @@ from httpx import Client
 from pydantic import BaseModel
 
 from clients.auth.auth_client import get_authentication_client, LoginRequestSchema
+from config import settings
+
 
 class AuthenticationUserSchema(BaseModel):  # Структура данных пользователя для авторизации
     email: str
@@ -28,7 +30,7 @@ def get_private_http_client(user: AuthenticationUserSchema) -> Client:
 
 
     return Client(
-        timeout=100,
-        base_url="http://localhost:8000",
+        timeout=settings.http_client.timeout,
+        base_url=str(settings.http_client.url),
         headers={"Authorization": f"Bearer {login_response['token']['accessToken']}"}
     )

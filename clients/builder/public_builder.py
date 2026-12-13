@@ -1,5 +1,7 @@
 from httpx import Client
 
+from config import settings
+
 """
 Builder собирает и настраивает объект httpx.Client, после чего передаёт его в APIClient. 
 Специализированные API-клиенты наследуются от APIClient и используют 
@@ -28,6 +30,6 @@ def get_public_http_client() -> Client:
     :return: Готовый к использованию объект httpx.Client.
     """
     return Client(
-        timeout=100,
-        base_url="http://localhost:8000"
+        timeout=settings.http_client.timeout,
+        base_url=str(settings.http_client.url)
     )
