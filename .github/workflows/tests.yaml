@@ -1,3 +1,4 @@
+
 name: API tests
 
 on:
@@ -12,40 +13,32 @@ permissions:
   contents: write
 
 jobs:
-  # JOB 1. Запуск API-автотестов и формирование результатов
   run-tests:
     runs-on: ubuntu-latest
 
     steps:
-      # Получаем исходный код проекта
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
-      # Устанавливаем Python
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.13'
+          python-version: '3.12'
 
-      # Клонируем репозиторий с тестовым сервером
       - name: Clone test server repository
-        run: |
-          git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-course.git
+        run: git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-course.git
 
-      # Устанавливаем зависимости тестового сервера
       - name: Install test server dependencies
         run: |
           python -m pip install -r qa-automation-engineer-api-course/requirements.txt
 
-      # Устанавливаем зависимости проекта
       - name: Install project dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
           python -m pip install swagger-coverage-tool
 
-      # Запускаем тестовый сервер
-      - name: Start test server
+      - name: Start a test server
         env:
           APP_HOST: "http://localhost:8000"
           DATABASE_URL: "sqlite+aiosqlite:///./local.db"
@@ -70,101 +63,85 @@ jobs:
           echo "Test server did not start"
           exit 1
 
-      # Запускаем API-автотесты и сохраняем результаты Allure
-      - name: Run API tests
+      - name: Run API tests with pytest and generate Allure results
         run: |
           pytest -m regression \
             --alluredir=allure-results \
             --numprocesses=2
 
-      # Восстанавливаем историю покрытия из предыдущего запуска
+      # Восстанавливаем историю покрытия из кеша
       - name: Restore Coverage history
-        uses: actions/cache/restore@v6
+        uses: actions/cache/restore@v4
         with:
           path: coverage-history.json
           key: coverage-history-${{ github.run_id }}
           restore-keys: |
             coverage-history-
 
-      # Формируем Swagger Coverage Report
+      # Генерируем HTML-отчет и обновляем историю
       - name: Generate Coverage report
         if: always()
         run: |
           swagger-coverage-tool save-report
 
-      # Сохраняем обновлённую историю покрытия
+      # Сохраняем историю обратно в кеш
       - name: Cache Coverage history
         if: always() && hashFiles('coverage-history.json') != ''
-        uses: actions/cache/save@v6
+        uses: actions/cache/save@v4
         with:
           path: coverage-history.json
           key: coverage-history-${{ github.run_id }}
 
-      # Загружаем Swagger Coverage Report как артефакт
+      # Загружаем HTML-отчет как артефакт
       - name: Upload Coverage report
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v4
         with:
           name: coverage-report
           path: coverage.html
           if-no-files-found: warn
 
-      # Загружаем результаты Allure как артефакт
       - name: Upload Allure results
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v4
         with:
           name: allure-results
           path: allure-results
           if-no-files-found: warn
 
-  # JOB 2. Формирование и публикация Allure и Coverage Reports
   publish-report:
     if: always() && github.event_name == 'push'
     needs: [run-tests]
     runs-on: ubuntu-latest
 
     steps:
-      # Получаем предыдущий Allure Report из ветки gh-pages
-      - name: Check out repository
-        uses: actions/checkout@v7
-        if: always()
-        continue-on-error: true
-        with:
-          ref: gh-pages
-          path: gh-pages
-
-      # Скачиваем результаты Allure из первой job
       - name: Download Allure results
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v4
         with:
           name: allure-results
           path: allure-results
 
-      # Скачиваем Swagger Coverage Report из первой job
+      - name: Generate Allure Report with history
+        uses: simple-elf/allure-report-action@v1.12
+        if: always()
+        with:
+          allure_results: allure-results
+          allure_history: allure-history
+
+      # Скачиваем отчет о покрытии
       - name: Download Coverage report
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v4
         with:
           name: coverage-report
           path: coverage-report
 
-      # Формируем Allure Report с историей предыдущих запусков
-      - name: Generate Allure Report with history
-        uses: simple-elf/allure-report-action@v1.15
-        if: always()
-        with:
-          allure_results: allure-results
-          gh_pages: gh-pages
-          allure_report: allure-report
-          allure_history: allure-history
-
-      # Добавляем Swagger Coverage Report в каталог Allure Pages
+      # Добавляем отчет о покрытии в GitHub Pages
       - name: Add Coverage report to Allure Pages
         run: |
-          mkdir -p allure-history/coverage
-          cp coverage-report/coverage.html allure-history/coverage/index.html
+          mkdir -p ./allure-history/coverage
+          cp coverage-report/coverage.html ./allure-history/coverage/index.html
 
-      # Публикуем оба отчёта на GitHub Pages
+      # Публикуем оба отчета
       - name: Deploy reports to GitHub Pages
         if: always()
         uses: peaceiris/actions-gh-pages@v4
