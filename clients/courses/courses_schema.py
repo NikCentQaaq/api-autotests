@@ -62,6 +62,12 @@ class CreateCourseResponseSchema(BaseModel):
     """
     course: CourseSchema
 
+class GetCourseResponseSchema(BaseModel):
+    """
+     Описание структуры ответа получения курса.
+     """
+    course: CourseSchema
+
 
 
 

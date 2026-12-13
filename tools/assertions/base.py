@@ -1,4 +1,4 @@
-from typing import Any
+from typing import Any, Sized
 import allure
 from tools.logger import get_logger
 
@@ -61,3 +61,32 @@ def assert_is_true(actual: Any, name: str):
         f'Некорректное значение "{name}". '
         f"Ожидалось истинное значение (True), фактическое: {actual}"
     )
+
+
+
+
+
+
+
+def assert_length(actual: Sized, expected: Sized, name: str):
+    """
+    Проверяет, что ДЛИНЫ двух объектов совпадают.
+
+    :param name: Название проверяемого объекта.
+    :param actual: Фактический объект.
+    :param expected: Ожидаемый объект.
+    :raises AssertionError: Если длины не совпадают.
+    """
+
+    with allure.step(f'Проверка, что длина {name} равна {len(expected)}'):
+        logger.info(f'Проверка, что длина {name} равна {len(expected)}')
+
+        assert len(actual) == len(expected), (
+            f'Некорректная длина объекта: "{name}" '
+            f'Ожидаемая длина: {len(expected)} '
+            f'Фактическая длина: {len(actual)}'
+        )
+
+
+
+
