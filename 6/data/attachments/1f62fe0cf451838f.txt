@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjQ4LjU3OTE3NSIsInVzZXJfaWQiOiIyNmMzOGE0ZC1kMWNlLTQ1OTktODA4Ni00Njc1ZTA1YmVhZTMifQ.V7DX4gX5knf0W-skE0C9FCTLRYI8fWdyGSbDA3P1OHA' \
+  -H 'content-length: 393' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Western message dream exactly believe order local.","maxScore":58,"minScore":29,"description":"Wonder learn woman economic suggest drop company not. American challenge continue food. Firm heart mention middle success mention throughout skill.","estimatedTime":"10 weeks","previewFileId":"58f44b61-35d5-456a-8e0c-6e0be436cc48","createdByUserId":"26c38a4d-d1ce-4599-8086-4675e05beae3"}'

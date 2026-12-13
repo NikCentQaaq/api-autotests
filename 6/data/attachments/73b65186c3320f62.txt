@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjQ2Ljk1ODIwMSIsInVzZXJfaWQiOiJhNjFmZTcwOC1kYzE0LTRjMWQtOTZmMy0zMmQwN2VmNGE2ZjIifQ.UwpbpbxZuPt220dZ-m-tUp_-xziBJ0HEDzJF8OFBmZI' \
+  -H 'content-length: 301' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Job wait area court.","maxScore":94,"minScore":16,"description":"Challenge first listen sign number but. Pick enjoy number. Walk cell treat short wind.","estimatedTime":"8 weeks","previewFileId":"534d72e9-4612-4852-9fe2-22b480e17261","createdByUserId":"a61fe708-dc14-4c1d-96f3-32d07ef4a6f2"}'

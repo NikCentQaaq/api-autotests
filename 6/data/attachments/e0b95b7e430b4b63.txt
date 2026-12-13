@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/b9d310f9-33e3-48b8-83f0-9a395455437a' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUxLjgyODM0MiIsInVzZXJfaWQiOiI4MDlmOTc1Zi1iODFiLTQ2OTUtODExZS04NDhiZDE0NDJlZTcifQ.TiOEG_CcQqxu_NfFQroDhK43pfr8A0P_MyxkxminQd0' \
+  -H 'content-length: 279' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Stock teach machine garden need main.","maxScore":94,"description":"Wife direction budget research us dinner. Not something build more science none. Chair rule nothing.\nFirm draw environment technology smile war. Remain director entire her.","estimatedTime":"2 weeks"}'

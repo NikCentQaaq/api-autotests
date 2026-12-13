@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjU0LjUzNTcyNyIsInVzZXJfaWQiOiIyMmM1YTg2NS1jNGI5LTRiNzYtOWNjZC1mNzg5ZjYyZDNlNDAifQ.BYkGBr95Uh0jZbtVUBHe4feu-4jMNZ09wGRtxiclDrI' \
+  -H 'content-length: 388' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Often nearly learn necessary.","maxScore":66,"minScore":5,"description":"Notice per mean official across would once. Case wait high huge. Lay owner accept.\nBuild plant approach minute career success. Small mouth nation herself else here.","estimatedTime":"1 weeks","previewFileId":"b69811d7-8d3c-4f1a-aeb2-2c7bd210bb95","createdByUserId":"22c5a865-c4b9-4b76-9ccd-f789f62d3e40"}'

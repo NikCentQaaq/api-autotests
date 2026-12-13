@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjQ5LjI0NzMzMCIsInVzZXJfaWQiOiJhNzRjOGIyYS0zODZiLTRiNzAtOGE1Ni03ZWE0NTQzNjc4NjMifQ.G5uEUGu9pR1Zu99o5AJ7GANF9Oqm75Y7bEVf0JDf3u0' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Into they bring sign could someone.","maxScore":78,"minScore":10,"description":"Put open card let. For their find because total security seem.\nUnderstand tell indeed worry. Rule decision visit difference until education add.","estimatedTime":"6 weeks","previewFileId":"f525e427-937a-4730-93bf-81a3d7b07fa6","createdByUserId":"a74c8b2a-386b-4b70-8a56-7ea454367863"}'

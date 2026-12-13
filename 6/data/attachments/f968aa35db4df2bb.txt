@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/a1eb21d7-791c-439c-8192-06b1e94f8fe1' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjExOjAwLjI4Nzg2NyIsInVzZXJfaWQiOiJhMWViMjFkNy03OTFjLTQzOWMtODE5Mi0wNmIxZTk0ZjhmZTEifQ.RGgr0Zh1bV9XGmUoqCDZnU12rQDuh-nuymsvfjPZVBk' \
+  -H 'content-length: 21' \
+  -H 'content-type: application/json' \
+  -d '{"lastName":"Weaver"}'

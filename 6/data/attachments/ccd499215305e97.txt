@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUwLjQyNjcwOSIsInVzZXJfaWQiOiIxMWZiZDAxNy1lMmRkLTQzOTctODJmZS0zMDM0Nzg4Nzg5OWIifQ.iGxeFTgbcBacfcIBc-gy1QYo1JrhUYkvx9AnWEydF8w' \
+  -H 'content-length: 419' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Still lot both feel former wonder.","maxScore":92,"minScore":7,"description":"Dinner miss war board its city blue. Little him even Congress worry wish. Like away some you much various.\nAbove smile can community start. Hot movie give step. For create rule bring myself.","estimatedTime":"6 weeks","previewFileId":"b0c0f5dd-d24f-454b-b2e1-dad1d17050c8","createdByUserId":"11fbd017-e2dd-4397-82fe-30347887899b"}'

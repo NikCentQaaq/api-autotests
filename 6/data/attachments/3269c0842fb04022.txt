@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUwLjIwNDQ2MSIsInVzZXJfaWQiOiIyYTczNTBjYy02NmIxLTQ1MTAtYjFjMy00YTk5NmJmNzMxOWMifQ.v_Ks6NVeKQJ_9RuOm-S-CKT7Ju6jbcmkEvc6dYBOtXk' \
+  -H 'content-length: 402' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Order to crime player very.","maxScore":97,"minScore":2,"description":"Mr citizen police success recognize operation recent. Itself identify southern police.\nMeeting specific million official foot agent. Born nature one serve into likely away despite.","estimatedTime":"5 weeks","previewFileId":"91c4d0b0-af4d-4da6-ba1a-bfea15b11969","createdByUserId":"2a7350cc-66b1-4510-b1c3-4a996bf7319c"}'

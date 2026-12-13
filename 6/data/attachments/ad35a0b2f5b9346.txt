@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/27645468-a909-457b-8d7e-a1fd1ef3485e' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUxLjYwNTk4NiIsInVzZXJfaWQiOiJmYTYzM2ZlMS04OTQ0LTRiNWMtYTllOS1iOWY2OTllZTBkOWYifQ.1Mp1-VY5_mNXH7hOooylTmUGI1IZUiMJ4SUE0NqwfK0' \
+  -H 'content-length: 273' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Theory example spring three administration mouth.","maxScore":99,"minScore":2,"description":"Ability business gun clearly woman enough sea. Top person rich. Sell election ahead argue.\nExpect so statement happy surface moment heart. Worry government data color."}'

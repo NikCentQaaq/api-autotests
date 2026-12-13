@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUzLjIzNjY2OSIsInVzZXJfaWQiOiI1ZjQ4ODU5OS04ZWY2LTRkN2UtOGM1Yi0wOGM4NTFjY2M5NjMifQ.pO0VhewhCHIF8a6eo7qkfwQy6QhQ3sIekRkPTkLqYWo' \
+  -H 'content-length: 390' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Interest girl American sport forget event.","maxScore":99,"minScore":23,"description":"Camera role per offer region. Happen level difference owner official know. Page over unit behind different. Let suggest others official total peace size.","estimatedTime":"8 weeks","previewFileId":"10ee049f-21b0-4640-bf57-063083c7f70f","createdByUserId":"5f488599-8ef6-4d7e-8c5b-08c851ccc963"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUzLjAxMzc3NyIsInVzZXJfaWQiOiI5ODY0MjIyMC04ZmE1LTRmNzAtYTE3ZS0yODE5YWRiMDUyN2IifQ.PyxLiqAD52x0mISrPPPmSQVBc0uidaKudSK22nIEmx0' \
+  -H 'content-length: 313' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Drug trade support I student in scene.","maxScore":81,"minScore":1,"description":"Raise human statement skill. Stuff democratic job citizen real nature meet sense.","estimatedTime":"8 weeks","previewFileId":"101c59df-7554-47bf-a0e6-1305d6f8e709","createdByUserId":"98642220-8fa5-4f70-a17e-2819adb0527b"}'

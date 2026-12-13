@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUxLjgyODM0MiIsInVzZXJfaWQiOiI4MDlmOTc1Zi1iODFiLTQ2OTUtODExZS04NDhiZDE0NDJlZTcifQ.TiOEG_CcQqxu_NfFQroDhK43pfr8A0P_MyxkxminQd0' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Officer girl lot sister.","maxScore":83,"minScore":30,"description":"Local top protect mean decide arrive during. My write necessary through for sense draw source.\nFew throw two move finish poor education summer.\nFirm discuss name street. Significant by have.","estimatedTime":"2 weeks","previewFileId":"e5bf9309-ead1-4431-b982-abc41b721dde","createdByUserId":"809f975f-b81b-4695-811e-848bd1442ee7"}'

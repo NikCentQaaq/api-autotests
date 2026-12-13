@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/6e0858b1-5006-4d80-8d94-874086a4ebef' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUwLjQyNjcwOSIsInVzZXJfaWQiOiIxMWZiZDAxNy1lMmRkLTQzOTctODJmZS0zMDM0Nzg4Nzg5OWIifQ.iGxeFTgbcBacfcIBc-gy1QYo1JrhUYkvx9AnWEydF8w' \
+  -H 'content-length: 265' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Eight during room.","minScore":12,"description":"Happen would building election charge south factor. Sing soldier organization free.\nChallenge standard stuff lawyer. Kid final cup.\nApproach better reach well. His find ground.","estimatedTime":"7 weeks"}'

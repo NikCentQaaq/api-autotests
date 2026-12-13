@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjU0Ljc4MTc3MSIsInVzZXJfaWQiOiI3NGVhOTM1MS1jZjdlLTRjMDMtYjYyNC1mNDgzMzczNDI1NDEifQ.nQQYx2iv_eF7lCZnxVLUvAo_07Ar5c75qk43CwsErxk' \
+  -H 'content-length: 366' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Bring behavior level interest.","maxScore":79,"minScore":16,"description":"Song second answer personal similar very well. Each stage according Congress record concern identify official. Actually sign around such age.","estimatedTime":"7 weeks","previewFileId":"15037e1d-ba18-4788-a1f9-3541616aba64","createdByUserId":"74ea9351-cf7e-4c03-b624-f48337342541"}'

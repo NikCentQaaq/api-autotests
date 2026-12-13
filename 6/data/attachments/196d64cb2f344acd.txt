@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/f126a1fd-8be7-4ed7-904a-791d088e8650' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjU0LjUzNTcyNyIsInVzZXJfaWQiOiIyMmM1YTg2NS1jNGI5LTRiNzYtOWNjZC1mNzg5ZjYyZDNlNDAifQ.BYkGBr95Uh0jZbtVUBHe4feu-4jMNZ09wGRtxiclDrI' \
+  -H 'content-length: 214' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Side letter next whose.","description":"Rich truth of. Environmental trade peace pull expect arrive each.\nLaw war free either. Fact idea serious central choice. Them tough cell. Example ball per glass."}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjUxLjYwNTk4NiIsInVzZXJfaWQiOiJmYTYzM2ZlMS04OTQ0LTRiNWMtYTllOS1iOWY2OTllZTBkOWYifQ.1Mp1-VY5_mNXH7hOooylTmUGI1IZUiMJ4SUE0NqwfK0' \
+  -H 'content-length: 413' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Box behind small organization per writer market any.","maxScore":61,"minScore":21,"description":"Teacher soldier affect say evidence. People six matter weight.\nChoose total lead generation reach such military. Some commercial small recently minute until through.","estimatedTime":"4 weeks","previewFileId":"64891457-4bdf-49f8-afa2-65de163c699f","createdByUserId":"fa633fe1-8944-4b5c-a9e9-b9f699ee0d9f"}'

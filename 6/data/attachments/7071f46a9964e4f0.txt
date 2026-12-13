@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDEwOjEwOjQ3Ljg2MTg3OSIsInVzZXJfaWQiOiI1ZmIxODgxZS00ZTk4LTRjYzgtYmNhNS02ZTMwZjdlODRlNTYifQ.MNx9S4rkCo-CTDMSEQ6zBKVpdE4FyICwY01SIWXy1Os' \
+  -H 'content-length: 407' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Economic outside network trade water smile.","maxScore":73,"minScore":16,"description":"As yard resource move city will. Summer between apply figure.\nFind action politics politics program interest. Whether imagine word responsibility message father inside.","estimatedTime":"5 weeks","previewFileId":"b2e910e5-d783-4c0d-8059-b4003179120d","createdByUserId":"5fb1881e-4e98-4cc8-bca5-6e30f7e84e56"}'
