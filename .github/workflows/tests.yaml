@@ -1,6 +1,4 @@
-
 name: API tests
-
 
 on:
   push:
@@ -9,7 +7,6 @@ on:
   pull_request:
     branches:
       - main
-
 
 permissions:
   contents: write
@@ -121,7 +118,7 @@ jobs:
           path: allure-results
           if-no-files-found: warn
 
-  # JOB 2. Формирование и публикация Allure Report
+  # JOB 2. Формирование и публикация Allure и Coverage Reports
   publish-report:
     if: always() && github.event_name == 'push'
     needs: [run-tests]
@@ -144,6 +141,13 @@ jobs:
           name: allure-results
           path: allure-results
 
+      # Скачиваем Swagger Coverage Report из первой job
+      - name: Download Coverage report
+        uses: actions/download-artifact@v7
+        with:
+          name: coverage-report
+          path: coverage-report
+
       # Формируем Allure Report с историей предыдущих запусков
       - name: Generate Allure Report with history
         uses: simple-elf/allure-report-action@v1.15
@@ -154,8 +158,14 @@ jobs:
           allure_report: allure-report
           allure_history: allure-history
 
-      # Публикуем Allure Report на GitHub Pages
-      - name: Deploy report to GitHub Pages
+      # Добавляем Swagger Coverage Report в каталог Allure Pages
+      - name: Add Coverage report to Allure Pages
+        run: |
+          mkdir -p allure-history/coverage
+          cp coverage-report/coverage.html allure-history/coverage/index.html
+
+      # Публикуем оба отчёта на GitHub Pages
+      - name: Deploy reports to GitHub Pages
         if: always()
         uses: peaceiris/actions-gh-pages@v4
         with:
