@@ -2,6 +2,7 @@ from httpx import Client
 from pydantic import BaseModel
 
 from clients.auth.auth_client import get_authentication_client, LoginRequestSchema
+from clients.event_hooks import curl_event_hook, log_request_event_hook, log_response_event_hook
 from config import settings
 
 
@@ -32,5 +33,10 @@ def get_private_http_client(user: AuthenticationUserSchema) -> Client:
     return Client(
         timeout=settings.http_client.timeout,
         base_url=str(settings.http_client.url),
-        headers={"Authorization": f"Bearer {login_response['token']['accessToken']}"}
+        headers={"Authorization": f"Bearer {login_response['token']['accessToken']}"},
+
+        event_hooks={
+            "request": [curl_event_hook, log_request_event_hook],  # Логируем исходящие HTTP-запросы + прикрепляем curl
+            "response": [log_response_event_hook]  # Логируем полученные HTTP-ответы
+        }
     )
