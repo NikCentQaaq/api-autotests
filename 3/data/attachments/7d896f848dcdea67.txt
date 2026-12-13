@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMxLjg3MTA5NCIsInVzZXJfaWQiOiJjMTE2NzNmMC1lYzEwLTQxYmMtYTAyYS00OGEyOTgwZmNhMWYifQ.YD1d6zDKEvdfxh0CEltiZPrO1x-9JmrbD4rc4LeHfiQ' \
+  -H 'content-length: 446' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Country major mother notice action like avoid ask.","maxScore":74,"minScore":27,"description":"Garden wind change part. Such whom speak test side so air.\nOwn argue data strategy religious improve our. Theory cut home item. Very similar more goal hand. Itself be guy ready.\nProtect option point.","estimatedTime":"5 weeks","previewFileId":"5602ae4a-5ded-41e5-ac73-a95dd9da5f3b","createdByUserId":"c11673f0-ec10-41bc-a02a-48a2980fca1f"}'

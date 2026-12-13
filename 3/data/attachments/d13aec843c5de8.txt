@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjM0LjI0MTc5MSIsInVzZXJfaWQiOiIwZjM5ZWFmMS1lZGZlLTRlNWItOTdhOS1jOWZjZDIwMTgwZGQifQ.cnSYUE9yctl-A98cpm6QFpCSglCwO-JyTM-4JokPZ5Q' \
+  -H 'content-length: 403' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Involve exist according.","maxScore":51,"minScore":12,"description":"Yourself daughter draw ten edge eight investment. Reflect series pick raise likely white. Raise which large matter decision.\nMajority consider answer scientist. Teach join too father.","estimatedTime":"5 weeks","previewFileId":"2d3665e5-db0b-497a-958e-8e70eb057a1c","createdByUserId":"0f39eaf1-edfe-4e5b-97a9-c9fcd20180dd"}'

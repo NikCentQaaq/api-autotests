@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/7caf7516-50fe-400d-b4e4-b487ff70c0da' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjM1LjUyMTM5MyIsInVzZXJfaWQiOiJlNmQyNzk1NC03ZTFlLTQ5NDMtODI4ZC0wOWZlNjUxZDBlODUifQ.bzn3-lCfDEGqRF4xlbur21waf9pSQCcvUvlJ81EqFdw' \
+  -H 'content-length: 198' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Kitchen dinner woman challenge current evidence item.","description":"Nothing fund these discussion relationship option sometimes. Fact enjoy deal significant generation history include."}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjI4LjY2ODQ4NSIsInVzZXJfaWQiOiIwMmY2NWNmYi02MDFhLTQyYjMtODdjZS0zZTNlNGY5ZGZhMGUifQ.tm_scmvk2TSFiT7e36rxRcjQiy75SU5KDf0ybo1ME1g' \
+  -H 'content-length: 427' \
+  -H 'content-type: application/json' \
+  -d '{"title":"About ground result describe become into discover.","maxScore":90,"minScore":1,"description":"Position child parent. Rise crime team cultural hospital boy somebody.\nShow mind trouble first head challenge medical. Marriage game another travel spend purpose. Its herself always.","estimatedTime":"6 weeks","previewFileId":"594e407a-644f-463b-b1ef-fea45919606d","createdByUserId":"02f65cfb-601a-42b3-87ce-3e3e4f9dfa0e"}'

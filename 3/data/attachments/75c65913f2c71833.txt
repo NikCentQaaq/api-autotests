@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMwLjc4OTgxNyIsInVzZXJfaWQiOiJlYWEwYzcwMi1mYTg5LTQxYzYtYjdiOS1kYWM4ZTEyMDMwNDUifQ.GnHvWG3n_EVSiADWfrS7NqHCu5c7FCRh6qbY4K7Shhk' \
+  -H 'content-length: 415' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Maybe price ten risk fine write least.","maxScore":66,"minScore":23,"description":"Her argue up something maintain business area that. Turn trip year partner oil purpose. Side operation during view quickly state.\nWear once meeting I. Support gun sign real economy.","estimatedTime":"7 weeks","previewFileId":"93418a7b-3c66-45c5-897e-8f0b8445ca2e","createdByUserId":"eaa0c702-fa89-41c6-b7b9-dac8e1203045"}'

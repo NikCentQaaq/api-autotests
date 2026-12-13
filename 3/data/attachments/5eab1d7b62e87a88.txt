@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjI5LjUxNjM2MiIsInVzZXJfaWQiOiJiZjg3MTFjYy00MzY0LTQ0MzktOTAyMy0zNmU2ZTIyZmY4NWEifQ.MXUs6C3BtVb5k1Kb4TaLCgTtZrkZQtmrXxSHGQAETsM' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Certain any vote information.","maxScore":99,"minScore":10,"description":"Special PM key my year grow free. Condition treat though there direction whether. Note seem light pick yes fine.\nThree agent and ten modern. Matter moment across deal item building yard.","estimatedTime":"7 weeks","previewFileId":"996293f8-8001-44f6-81a7-923e4da4f610","createdByUserId":"bf8711cc-4364-4439-9023-36e6e22ff85a"}'

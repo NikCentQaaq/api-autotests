@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/acbb85ac-5117-4bbc-887b-37e25e62221e' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMwLjE2NzEwOSIsInVzZXJfaWQiOiIzYjEwYzg2MS1mYzU1LTQ5ZmQtYWFhZi0wOTNkZmIzMThiYzYifQ.oyj5TQ3GzxPcN0jMGNn8IPvpiyTGQZ8lCL21faiaXgU' \
+  -H 'content-length: 253' \
+  -H 'content-type: application/json' \
+  -d '{"title":"American decide Mrs either reflect act.","maxScore":91,"minScore":21,"description":"Act create look more buy. Minute pick born yard alone experience down. Case wide community rise.\nWith become dinner past thousand.","estimatedTime":"6 weeks"}'

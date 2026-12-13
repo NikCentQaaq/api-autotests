@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/ab2bde24-66d4-49a6-aaaa-87fec8182e3d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMxLjg3MTA5NCIsInVzZXJfaWQiOiJjMTE2NzNmMC1lYzEwLTQxYmMtYTAyYS00OGEyOTgwZmNhMWYifQ.YD1d6zDKEvdfxh0CEltiZPrO1x-9JmrbD4rc4LeHfiQ' \
+  -H 'content-length: 249' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Camera adult member authority prevent health leave.","minScore":15,"description":"Road security military employee. Where do together security step involve bank relationship. Brother force way win student person.","estimatedTime":"2 weeks"}'

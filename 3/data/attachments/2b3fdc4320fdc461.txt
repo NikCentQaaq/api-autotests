@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/fe1dfab6-e241-4c75-a178-e8671a121c39' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjM0LjQ0Mjg0NyIsInVzZXJfaWQiOiIzNDRjOTYzNS03M2MxLTQxMjYtYWUwMC02NTg1YjkxMjI1YTYifQ.y-XE7MKLBDz_sInbwvVhVOffll40qAeP4L5mekv4zmA' \
+  -H 'content-length: 103' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Positive father so argue performance.","maxScore":65,"minScore":15,"estimatedTime":"6 weeks"}'

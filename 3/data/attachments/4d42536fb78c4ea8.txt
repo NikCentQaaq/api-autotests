@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMxLjY2NjI0MSIsInVzZXJfaWQiOiI0ZjUxOTk5YS1jNzdjLTRhNWMtODAxZC04OGQ1NjNmYzA1OWMifQ.2u-4viWhwy7XmxnXsNFnfShGd1CEd_px7J2bpkUc7SA' \
+  -H 'content-length: 408' \
+  -H 'content-type: application/json' \
+  -d '{"title":"New only rock property chair be reason.","maxScore":96,"minScore":4,"description":"Network watch forward use day book religious. Break everyone everyone raise.\nAmong create dream part myself power. You impact thank. Hotel activity special during goal price.","estimatedTime":"3 weeks","previewFileId":"2712a847-14e7-4318-be77-8cae29069fc8","createdByUserId":"4f51999a-c77c-4a5c-801d-88d563fc059c"}'

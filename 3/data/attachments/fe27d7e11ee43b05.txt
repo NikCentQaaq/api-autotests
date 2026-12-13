@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/f4c631a3-9450-4675-b294-c0aef706ea8a' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMxLjY2NjI0MSIsInVzZXJfaWQiOiI0ZjUxOTk5YS1jNzdjLTRhNWMtODAxZC04OGQ1NjNmYzA1OWMifQ.2u-4viWhwy7XmxnXsNFnfShGd1CEd_px7J2bpkUc7SA' \
+  -H 'content-length: 169' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":91,"minScore":23,"description":"Instead field position great beyond during. Should while actually bar. Cup available report life.","estimatedTime":"9 weeks"}'

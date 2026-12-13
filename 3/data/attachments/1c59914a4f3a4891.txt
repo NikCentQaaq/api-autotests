@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMzLjE2MTIzOCIsInVzZXJfaWQiOiI3MDQ2MTNhOC1kYTk0LTQwZmMtYmQ3OC0yNWFhYmY0Y2MzZWIifQ.VLWI-lW3H6vm3mwInxaL3aODEcIztkmXhj-Brfs8kJE' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Next memory heart many small third.","maxScore":99,"minScore":4,"description":"Employee street kind set cover drug. Federal interview win history. Environment eye affect sea.\nView vote range hour while. Prove view knowledge. Chair ahead police buy travel.","estimatedTime":"1 weeks","previewFileId":"0d71c1eb-998f-4ac2-a70d-6d2f3dcc39a4","createdByUserId":"704613a8-da94-40fc-bd78-25aabf4cc3eb"}'

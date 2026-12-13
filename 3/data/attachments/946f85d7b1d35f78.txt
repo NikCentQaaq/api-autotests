@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjM1LjUyMTM5MyIsInVzZXJfaWQiOiJlNmQyNzk1NC03ZTFlLTQ5NDMtODI4ZC0wOWZlNjUxZDBlODUifQ.bzn3-lCfDEGqRF4xlbur21waf9pSQCcvUvlJ81EqFdw' \
+  -H 'content-length: 378' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Air reality support then.","maxScore":68,"minScore":24,"description":"Drop center war president nor card minute pattern. Hard range end. Agreement step rather day suggest bed nice conference. Million Democrat strong institution.","estimatedTime":"7 weeks","previewFileId":"19cba308-7c08-4b6f-97c9-95849665193e","createdByUserId":"e6d27954-7e1e-4943-828d-09fe651d0e85"}'

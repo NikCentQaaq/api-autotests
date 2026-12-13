@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMwLjE2NzEwOSIsInVzZXJfaWQiOiIzYjEwYzg2MS1mYzU1LTQ5ZmQtYWFhZi0wOTNkZmIzMThiYzYifQ.oyj5TQ3GzxPcN0jMGNn8IPvpiyTGQZ8lCL21faiaXgU' \
+  -H 'content-length: 350' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Note campaign technology radio upon cost.","maxScore":76,"minScore":29,"description":"Wish page executive choice special amount.\nChild traditional star mean why large. Foreign sure back relationship.","estimatedTime":"9 weeks","previewFileId":"60e512b8-8d99-4da4-b65a-056c8addd4a2","createdByUserId":"3b10c861-fc55-49fd-aaaf-093dfb318bc6"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjM1LjcyNjc5MCIsInVzZXJfaWQiOiI1NmUyODg3ZC05YjE0LTQzZjAtOWEwNy1hOTEzZmYwMmRlNmQifQ.MBZGSQSy2Tnca8KPXLCOcgOcEfmQs639j5TV-vzieQc' \
+  -H 'content-length: 355' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Class professional speak leader manage continue nearly.","maxScore":56,"minScore":10,"description":"But most mind save. Administration as word nor.\nCard travel beautiful officer field attack side produce.","estimatedTime":"4 weeks","previewFileId":"8ad12d61-c650-4b12-bfde-2d34f6c133a0","createdByUserId":"56e2887d-9b14-43f0-9a07-a913ff02de6d"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/6651f101-992a-4fd6-963a-e1753b66f233' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMzLjE2MTIzOCIsInVzZXJfaWQiOiI3MDQ2MTNhOC1kYTk0LTQwZmMtYmQ3OC0yNWFhYmY0Y2MzZWIifQ.VLWI-lW3H6vm3mwInxaL3aODEcIztkmXhj-Brfs8kJE' \
+  -H 'content-length: 250' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Owner person whole west scene.","maxScore":97,"description":"Truth detail movement phone hit cost process. Watch represent health risk owner stock.\nForward wide others list. Relate majority organization machine.","estimatedTime":"2 weeks"}'

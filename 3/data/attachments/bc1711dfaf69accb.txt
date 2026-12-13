@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjMyLjk1NjM4OCIsInVzZXJfaWQiOiJhZDUzMjU5MC1kYWVjLTQ1ZTMtOTdjMy0xMjc2ZjcyMGM5NzUifQ.4gGXslu6kTW3dL8t4_7Q0kY8lu3j-vF44RzwkSb5NCk' \
+  -H 'content-length: 385' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Value position follow half.","maxScore":85,"minScore":25,"description":"Arrive their group candidate.\nServe hospital alone old age. Quality without political off information he grow. In lawyer site garden direction recently important.","estimatedTime":"2 weeks","previewFileId":"5c15b862-4556-4fe7-92e6-e9aaabcb39ba","createdByUserId":"ad532590-daec-45e3-97c3-1276f720c975"}'

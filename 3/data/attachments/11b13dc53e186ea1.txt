@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/3b852585-1fc6-4756-ae21-9d35c53bc7d9' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjU3OjM0LjI0MTc5MSIsInVzZXJfaWQiOiIwZjM5ZWFmMS1lZGZlLTRlNWItOTdhOS1jOWZjZDIwMTgwZGQifQ.cnSYUE9yctl-A98cpm6QFpCSglCwO-JyTM-4JokPZ5Q' \
+  -H 'content-length: 55' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":71,"minScore":13,"estimatedTime":"6 weeks"}'
