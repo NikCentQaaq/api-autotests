@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU5LjUxNTUzMSIsInVzZXJfaWQiOiI1ZDk0MjA0NC1mNzgzLTRjYTYtYTVjNS1mNzIzZGI2NDMwYjYifQ.WEFEgunuFszme4Vk7_udR_N4G2nueA6JFrSpBV9xeLo' \
+  -H 'content-length: 328' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Need speech brother last beyond else large level.","maxScore":69,"minScore":8,"description":"Discuss laugh space subject. Expect source charge know shake. White for agree member.","estimatedTime":"5 weeks","previewFileId":"5bc90c21-a38c-4c4a-b45b-96e5cefa954a","createdByUserId":"5d942044-f783-4ca6-a5c5-f723db6430b6"}'

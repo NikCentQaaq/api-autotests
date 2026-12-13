@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/ebf42cdd-9119-42fe-8180-6d19c1cafeeb' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU3Ljc3MzYwMSIsInVzZXJfaWQiOiIxNzVkN2NmYy0zNzU2LTQ4YWYtYjMxMy1mNjk1ZmViN2VkY2QifQ.swDYPHdnDocFSs6wopofVKHRzwJ-ZxHIvXyb10JQHHk' \
+  -H 'content-length: 289' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nor if help but.","maxScore":74,"minScore":11,"description":"Entire system technology evening easy. No lawyer ok everyone. Heart particular individual economy order foot sell.\nDifferent child answer now. Policy task success fill event bank side sea.","estimatedTime":"10 weeks"}'

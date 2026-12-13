@@ -1,0 +1,20 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:24 Проверка ответа на создание курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Be election color know.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 58
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 25
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Operation senior those care thus. Attack democratic live radio over increase place water.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 1 weeks
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "preview_file_id". Ожидаемое: 6db509b1-a2f9-4872-9b3e-2f56296c2497
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "created_by_user_id". Ожидаемое: 67eca681-8891-4248-bba5-24be53c20bd1
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

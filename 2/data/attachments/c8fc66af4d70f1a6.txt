@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU2LjAyMjg5NCIsInVzZXJfaWQiOiI5NTM1ODJiNy0yMDI0LTQ2YjMtYTI2Yi00NzE3ZDhlMDVjZmIifQ.pt-mEhOqYatL2U3Ylr7Yl4fZI8u1kpbhzsq90Y7AQ-I' \
+  -H 'content-length: 400' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Up green especially church PM claim.","maxScore":82,"minScore":25,"description":"Late rate him note apply little. Occur bed section suddenly stop rock ahead. Value best develop direction.\nEvery whom good until agree something home. Tough save thing.","estimatedTime":"2 weeks","previewFileId":"709a67e0-68a6-4535-8bdd-2c0c179e0f2d","createdByUserId":"953582b7-2024-46b3-a26b-4717d8e05cfb"}'

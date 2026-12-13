@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU4LjAxMzA2NSIsInVzZXJfaWQiOiI4MjhlMGY0Ni1mZmFhLTQxMTItOTc1My0yY2UyOTYxZTdiYjAifQ.f5Ki-VUgMnjsMSWhAhU8xkmWFHF-MMLcDS6NN2BBUyY' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nation option industry scene project source fear.","maxScore":66,"minScore":5,"description":"Throw reflect accept deal analysis character minute spend. Chance leg collection.\nAmerican similar yard Mr force Congress anything.","estimatedTime":"8 weeks","previewFileId":"e8e9a604-1bfb-498e-b544-676965a35d54","createdByUserId":"828e0f46-ffaa-4112-9753-2ce2961e7bb0"}'

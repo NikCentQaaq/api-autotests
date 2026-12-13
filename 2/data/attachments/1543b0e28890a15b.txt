@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAxLjI1Nzc2MSIsInVzZXJfaWQiOiI4NTQ3NmUyMC03MGE5LTRhZTYtYWQxYS0xYmNlN2ZiYjFmZWYifQ.UYMMkUjCDpYbDS2uVRw1qtG3g_worcPp9aMNGwUPiNQ' \
+  -H 'content-length: 325' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Level class join.","maxScore":76,"minScore":6,"description":"Great PM detail notice keep see film. Outside partner whatever year recently here. Green word expect couple least.","estimatedTime":"3 weeks","previewFileId":"d6edf208-ac8f-49f3-8e67-fe9e7f5ea275","createdByUserId":"85476e20-70a9-4ae6-ad1a-1bce7fbb1fef"}'

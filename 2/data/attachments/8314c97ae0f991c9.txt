@@ -1,0 +1,34 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses/f7932c92-b51f-449d-8e1b-4343d5a801b9
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/f7932c92-b51f-449d-8e1b-4343d5a801b9
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:70 Проверка получения курса
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: f7932c92-b51f-449d-8e1b-4343d5a801b9
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Up green especially church PM claim.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 82
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 25
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Late rate him note apply little. Occur bed section suddenly stop rock ahead. Value best develop direction.
+Every whom good until agree something home. Tough save thing.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 2 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 709a67e0-68a6-4535-8bdd-2c0c179e0f2d
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/ace1d7a2-8bde-40fa-a7a1-919460e5b311.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: ace1d7a2-8bde-40fa-a7a1-919460e5b311.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 953582b7-2024-46b3-a26b-4717d8e05cfb
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: sbender@example.net
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Coleman
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Jason
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Charles
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

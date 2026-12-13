@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAwLjUzODY2NyIsInVzZXJfaWQiOiIwYTZmNTJlMS04NjU2LTQwNDItOTNiNC04NTVmODk1Zjk2N2UifQ.qWAfAgM4V0Hv5qzG2OeeLUybyolVvLQKAN3dWiXEfGQ' \
+  -H 'content-length: 341' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Of truth positive sport vote fine.","maxScore":69,"minScore":16,"description":"He house view program. Executive ahead teacher price enough. According information police thought lawyer better.","estimatedTime":"9 weeks","previewFileId":"2e54b102-9bcd-4448-86c9-601d9b21264d","createdByUserId":"0a6f52e1-8656-4042-93b4-855f895f967e"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAyLjM1Mjc0OSIsInVzZXJfaWQiOiI2YTEwMTQ5MC0wMDE4LTQ2NTAtYjM2OS1mNTc4ZGYzN2MwNTQifQ.6iT36uoEWM3fEOANaGiFStJLaqGOHVJmun-at38Rl20' \
+  -H 'content-length: 355' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Best show local hospital join.","maxScore":67,"minScore":18,"description":"Thank seem third film modern here try month.\nMusic sort detail enough tonight peace speak. Church might note purpose free before.","estimatedTime":"2 weeks","previewFileId":"77510a46-275f-4c87-abcf-a056a6b6584a","createdByUserId":"6a101490-0018-4650-b369-f578df37c054"}'

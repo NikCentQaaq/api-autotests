@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjA0LjY2MzI0MSIsInVzZXJfaWQiOiIxZTQwNWVlYy0zNTBiLTRlMjgtODcyMS01OTlmM2FkOWUzMmQifQ.Qi1ZFfcFA7mHlfhgTeDX_zwoHTuC-F8w-WOk7rYoTYQ' \
+  -H 'content-length: 412' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Vote fact thought small forget feeling shoulder.","maxScore":85,"minScore":2,"description":"Suggest possible maybe. Major politics attack rule quickly move light.\nDog media professor painting start. Join these conference factor teach matter. Paper matter loss.","estimatedTime":"10 weeks","previewFileId":"3ca8fe46-0d21-4e4d-a062-bc9704c14783","createdByUserId":"1e405eec-350b-4e28-8721-599f3ad9e32d"}'

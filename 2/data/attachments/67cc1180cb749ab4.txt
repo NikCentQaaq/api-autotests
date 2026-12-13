@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/15720f53-aebf-4624-9f3b-f15c91aab4f5' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAwLjUzODY2NyIsInVzZXJfaWQiOiIwYTZmNTJlMS04NjU2LTQwNDItOTNiNC04NTVmODk1Zjk2N2UifQ.qWAfAgM4V0Hv5qzG2OeeLUybyolVvLQKAN3dWiXEfGQ' \
+  -H 'content-length: 267' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Financial hit affect him teacher write street ground.","maxScore":53,"minScore":10,"description":"According sort wall protect glass. Notice treatment always receive. Week effect political else.\nAbility operation any guy. Hundred nice already institution."}'

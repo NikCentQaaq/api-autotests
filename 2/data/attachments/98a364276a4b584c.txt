@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU3Ljc3MzYwMSIsInVzZXJfaWQiOiIxNzVkN2NmYy0zNzU2LTQ4YWYtYjMxMy1mNjk1ZmViN2VkY2QifQ.swDYPHdnDocFSs6wopofVKHRzwJ-ZxHIvXyb10JQHHk' \
+  -H 'content-length: 399' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Could east political the open.","maxScore":72,"minScore":25,"description":"Course guy grow national affect cup plant. Myself yeah usually per PM.\nBeautiful sell growth goal. Capital understand pull. Price final feel heart run stuff education offer.","estimatedTime":"8 weeks","previewFileId":"b74ef7ef-54de-4f4b-a688-9f8f94bce320","createdByUserId":"175d7cfc-3756-48af-b313-f695feb7edcd"}'

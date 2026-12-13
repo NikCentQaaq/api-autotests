@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/2c4c3338-b1f0-464d-b229-c04a65b97fe6' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU5LjUxNTUzMSIsInVzZXJfaWQiOiI1ZDk0MjA0NC1mNzgzLTRjYTYtYTVjNS1mNzIzZGI2NDMwYjYifQ.WEFEgunuFszme4Vk7_udR_N4G2nueA6JFrSpBV9xeLo' \
+  -H 'content-length: 235' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Community statement point single believe eye break.","minScore":11,"description":"Task likely mind explain person. End our stand smile radio business. Determine material future night decision full.","estimatedTime":"9 weeks"}'

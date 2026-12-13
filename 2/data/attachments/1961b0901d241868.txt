@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAyLjU5MzA0OSIsInVzZXJfaWQiOiIyZmEyMzBkOS04NTU1LTQwZWItOGMzNy1kNTI3OGY5NDJjYjcifQ.pTdJJo0dgRVH9hmmS5Sk0NkZ8G23wgAYiM4Wk_uhQoM' \
+  -H 'content-length: 377' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Time adult value generation direction course.","maxScore":58,"minScore":7,"description":"Beautiful always opportunity life bring. Reason hard concern. May computer treat reflect.\nUpon behavior garden newspaper certainly plant.","estimatedTime":"5 weeks","previewFileId":"79ed1ba3-338e-481e-9009-ac5119e7083c","createdByUserId":"2fa230d9-8555-40eb-8c37-d5278f942cb7"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/32289a22-6483-4f0b-8ac2-7956bd21bfcd' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAyLjU5MzA0OSIsInVzZXJfaWQiOiIyZmEyMzBkOS04NTU1LTQwZWItOGMzNy1kNTI3OGY5NDJjYjcifQ.pTdJJo0dgRVH9hmmS5Sk0NkZ8G23wgAYiM4Wk_uhQoM' \
+  -H 'content-length: 91' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Benefit light wonder hit.","maxScore":98,"minScore":28,"estimatedTime":"8 weeks"}'

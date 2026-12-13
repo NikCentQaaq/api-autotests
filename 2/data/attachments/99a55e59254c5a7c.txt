@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/b4c4cb62-9289-4189-b8cf-d4ee86fe0163' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAzLjkyMDUyOCIsInVzZXJfaWQiOiJjZTg0ZWU1Yy0xMjE2LTRkYzMtYjI4YS0yYjQ4MTI4MDI1MDQifQ.NSZX85MHsHzft5_9ttq8SpLNGUe3Ot3_pG0WStZp_L0' \
+  -H 'content-length: 273' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Decide him medical beyond improve not turn.","description":"Machine why space soon right order. Law arm responsibility democratic. Main choose so everybody left stop.\nFigure data study central far executive book. View prevent step.\nEvent let structure common."}'

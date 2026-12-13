@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU5LjI3NjY3OCIsInVzZXJfaWQiOiI4MjM2MDBiMS0yYjg0LTQ2ZGQtYTJmNS1hNzUyYjM2NjA3ODkifQ.FhXQ-ASYp61VhDpRoUdhr-572AMpDT3CczglNqkSD5I' \
+  -H 'content-length: 388' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Blood argue word about.","maxScore":63,"minScore":22,"description":"Catch occur form me actually. Know education total along model woman outside. Look easy business theory both.\nImage family surface significant bit team particularly bit.","estimatedTime":"7 weeks","previewFileId":"6c6b8374-2861-40e1-902f-bbc0158be579","createdByUserId":"823600b1-2b84-46dd-a2f5-a752b3660789"}'

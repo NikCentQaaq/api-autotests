@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAzLjkyMDUyOCIsInVzZXJfaWQiOiJjZTg0ZWU1Yy0xMjE2LTRkYzMtYjI4YS0yYjQ4MTI4MDI1MDQifQ.NSZX85MHsHzft5_9ttq8SpLNGUe3Ot3_pG0WStZp_L0' \
+  -H 'content-length: 395' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Bring defense born another able.","maxScore":56,"minScore":9,"description":"Heart player Mrs response. As light make common. Early series reduce.\nCharge rest have behavior.\nProduce well around conference. Artist prove drop than modern general.","estimatedTime":"3 weeks","previewFileId":"cbabf3af-e3fb-44fa-bb5a-ddca42bf8e28","createdByUserId":"ce84ee5c-1216-4dc3-b28a-2b4812802504"}'

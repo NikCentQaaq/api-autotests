@@ -1,0 +1,35 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses?userId=828e0f46-ffaa-4112-9753-2ce2961e7bb0
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses?userId=828e0f46-ffaa-4112-9753-2ce2961e7bb0
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:126 Проверка получения списка курсов
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина courses равна 1
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: b5f050a8-d468-474a-b521-8f4d133192dd
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Nation option industry scene project source fear.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 66
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 5
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Throw reflect accept deal analysis character minute spend. Chance leg collection.
+American similar yard Mr force Congress anything.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 8 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: e8e9a604-1bfb-498e-b544-676965a35d54
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/d7f82e7e-2d1f-4d8f-84bd-bd80fa93feee.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: d7f82e7e-2d1f-4d8f-84bd-bd80fa93feee.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 828e0f46-ffaa-4112-9753-2ce2961e7bb0
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: petersenjames@example.com
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Richardson
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Douglas
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Mariah
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

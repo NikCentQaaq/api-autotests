@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/51e5a447-9be5-4271-b92e-95b40863e5f7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU5LjI3NjY3OCIsInVzZXJfaWQiOiI4MjM2MDBiMS0yYjg0LTQ2ZGQtYTJmNS1hNzUyYjM2NjA3ODkifQ.FhXQ-ASYp61VhDpRoUdhr-572AMpDT3CczglNqkSD5I' \
+  -H 'content-length: 167' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":77,"minScore":23,"description":"Response view organization friend work summer. Thank risk customer.\nOf identify activity fast.","estimatedTime":"6 weeks"}'

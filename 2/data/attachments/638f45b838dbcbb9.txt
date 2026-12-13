@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/497e3e45-ba8f-40fe-8b23-7a94c313bbd9' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUyOjAxLjI1Nzc2MSIsInVzZXJfaWQiOiI4NTQ3NmUyMC03MGE5LTRhZTYtYWQxYS0xYmNlN2ZiYjFmZWYifQ.UYMMkUjCDpYbDS2uVRw1qtG3g_worcPp9aMNGwUPiNQ' \
+  -H 'content-length: 295' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Fight strong difficult how look wall similar.","maxScore":51,"description":"Lot read enough senior.\nHeavy expert real section heart board recognize.\nCampaign reveal against produce. Foreign candidate unit. Good our not there cultural artist although full.","estimatedTime":"3 weeks"}'

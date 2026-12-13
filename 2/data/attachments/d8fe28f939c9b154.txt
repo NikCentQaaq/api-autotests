@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTEzVDA5OjUxOjU2Ljc0Mjk0NyIsInVzZXJfaWQiOiI2N2VjYTY4MS04ODkxLTQyNDgtYmJhNS0yNGJlNTNjMjBiZDEifQ.37tgkjnsx3ST7yzcFOaOjmMDW0x6YBavFgf6_PcwKBk' \
+  -H 'content-length: 307' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Be election color know.","maxScore":58,"minScore":25,"description":"Operation senior those care thus. Attack democratic live radio over increase place water.","estimatedTime":"1 weeks","previewFileId":"6db509b1-a2f9-4872-9b3e-2f56296c2497","createdByUserId":"67eca681-8891-4248-bba5-24be53c20bd1"}'
