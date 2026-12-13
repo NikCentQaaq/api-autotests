@@ -1,8 +1,7 @@
 
-# Имя workflow в GitHub Actions
 name: API tests
 
-# Условия запуска workflow
+
 on:
   push:
     branches:
@@ -11,7 +10,7 @@ on:
     branches:
       - main
 
-# Разрешения для публикации отчёта
+
 permissions:
   contents: write
 
