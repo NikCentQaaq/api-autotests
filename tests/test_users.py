@@ -23,7 +23,9 @@ from tools.json_schema import validate_json_schema
 @allure.severity(Severity.BLOCKER)
 class TestUsers:
 
-    @allure.story(AllureStory.LOGIN)
+    @allure.title('Создание пользователя')
+    @allure.story(AllureStory.CREATE_ENTITY)
+    @allure.severity(Severity.BLOCKER)
     def test_create_user(self, public_users_client):
 
         request = CreateUserRequestSchema()

@@ -26,7 +26,8 @@ jobs:
           python-version: '3.12'
 
       - name: Clone test server repository
-        run: git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-course.git
+        run: |
+          git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-course.git
 
       - name: Install test server dependencies
         run: |
@@ -101,6 +102,7 @@ jobs:
           path: coverage.html
           if-no-files-found: warn
 
+      # Загружаем результаты Allure
       - name: Upload Allure results
         if: always()
         uses: actions/upload-artifact@v4
@@ -115,17 +117,30 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Получаем предыдущую историю Allure
+      - name: Get Allure history
+        uses: actions/checkout@v4
+        if: always()
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: gh-pages
+
+      # Скачиваем результаты тестов
       - name: Download Allure results
         uses: actions/download-artifact@v4
         with:
           name: allure-results
           path: allure-results
 
+      # Генерируем Allure отчет с историей
       - name: Generate Allure Report with history
-        uses: simple-elf/allure-report-action@v1.12
+        uses: simple-elf/allure-report-action@v1.15
         if: always()
         with:
           allure_results: allure-results
+          gh_pages: gh-pages
+          allure_report: allure-report
           allure_history: allure-history
 
       # Скачиваем отчет о покрытии
@@ -135,15 +150,14 @@ jobs:
           name: coverage-report
           path: coverage-report
 
-      # Добавляем отчет о покрытии в GitHub Pages
+      # Добавляем отчет о покрытии к Allure
       - name: Add Coverage report to Allure Pages
         run: |
-          mkdir -p ./allure-history/coverage
-          cp coverage-report/coverage.html ./allure-history/coverage/index.html
+          mkdir -p allure-history/coverage
+          cp coverage-report/coverage.html allure-history/coverage/index.html
 
       # Публикуем оба отчета
       - name: Deploy reports to GitHub Pages
-        if: always()
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

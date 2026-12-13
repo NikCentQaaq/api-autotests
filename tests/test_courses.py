@@ -137,10 +137,9 @@ class TestCourses:
 
         validate_json_schema(response.json(), response_data.model_json_schema())
 
-
-
-
-
+    @allure.title('Удаление курса')
+    @allure.story(AllureStory.DELETE_ENTITY)
+    @allure.severity(Severity.NORMAL)
     def test_delete_course(
             self,
             courses_client: CoursesClient,
