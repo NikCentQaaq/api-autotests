@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjIzLjgxMTY3NyIsInVzZXJfaWQiOiIwYmQ4MjlhNS0zNTE1LTRlMjAtOWQwNy05MzkzMWMwN2U1NmEifQ.EVDZQfTRhpvGtp2grsgxMo0fg4qyhGYBDyXMyYNWrs8' \
+  -H 'content-length: 333' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Why trip fall exactly from live.","maxScore":72,"minScore":30,"description":"Follow eight show nation line. Quite rest short hand threat meeting weight. Remember garden talk increase.","estimatedTime":"3 weeks","previewFileId":"4762fb08-930a-4551-9700-2bf37b89a4a8","createdByUserId":"0bd829a5-3515-4e20-9d07-93931c07e56a"}'

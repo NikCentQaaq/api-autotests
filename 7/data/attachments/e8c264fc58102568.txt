@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE3LjUwMzIwMyIsInVzZXJfaWQiOiI3ZDUxMGE2Zi1hNzlmLTRkNTQtYmRmMi03MWZhOWUzZGM1ODYifQ.KmK22jXQjwUtoezzBjscnDZ35V4S1gfBBqnLEM6Ja94' \
+  -H 'content-length: 376' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Billion arrive paper day successful.","maxScore":72,"minScore":18,"description":"Industry phone live indicate general put.\nWonder turn much office. Only one son as research sport simple. Enter law head single reality design.","estimatedTime":"10 weeks","previewFileId":"665014a8-8fe4-4a64-9211-94fc844473e4","createdByUserId":"7d510a6f-a79f-4d54-bdf2-71fa9e3dc586"}'

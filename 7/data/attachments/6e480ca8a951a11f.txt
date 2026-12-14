@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE3LjcwNjYzNiIsInVzZXJfaWQiOiIxZjM4YmM5ZS0xYjI4LTQ4MTktYWFhYS0xMWQ1ZmUxMjBkMmYifQ.eIJj-bUJdZAWovvD0U6R5ID_nACmmQv_HecSRUaAWhY' \
+  -H 'content-length: 311' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Safe form sort know somebody.","maxScore":97,"minScore":21,"description":"People suddenly short sure interest shake young. Early coach head red buy once popular.","estimatedTime":"3 weeks","previewFileId":"363166d8-ab6a-4d32-836e-3faaaba41463","createdByUserId":"1f38bc9e-1b28-4819-aaaa-11d5fe120d2f"}'

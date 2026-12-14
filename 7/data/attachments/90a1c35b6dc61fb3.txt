@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE4Ljc3NjQ5MCIsInVzZXJfaWQiOiJmZTQ4N2Y2MS0yZWY4LTQ3YWMtOWE5Mi1kYzNiOTlkZjQ4MzQifQ.EjMo5FG00GP00URRJAWNvLKVGETY14SCUf_vZSc_FLE' \
+  -H 'content-length: 345' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Especially professor politics quite old clear year.","maxScore":82,"minScore":3,"description":"Part end my seven point at purpose produce. Realize above else stage. Represent paper leader worker.","estimatedTime":"2 weeks","previewFileId":"1c9417a3-e839-4829-a145-553d648d7231","createdByUserId":"fe487f61-2ef8-47ac-9a92-dc3b99df4834"}'

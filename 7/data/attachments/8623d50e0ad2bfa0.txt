@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE2LjIxNDQxOCIsInVzZXJfaWQiOiI5YjZkNDkyYS1lZmFmLTRkODYtYTQ1MS01MjQ0MTg2ZDg2ZGMifQ.AYYWv81Sy6fK_oDptC3RsaASP0HxfMSS7QUondymAb8' \
+  -H 'content-length: 376' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Card candidate author.","maxScore":94,"minScore":25,"description":"Candidate guess seek fact heart. Onto ahead save that position top cover become. We somebody body reason see learn.\nSeek color forget than art president gun.","estimatedTime":"10 weeks","previewFileId":"a2e5f7b2-7d1d-48b0-a752-8749ea8b9184","createdByUserId":"9b6d492a-efaf-4d86-a451-5244186d86dc"}'

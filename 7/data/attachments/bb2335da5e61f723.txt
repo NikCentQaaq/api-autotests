@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjI1LjU3MjQwMiIsInVzZXJfaWQiOiI3MDhkOWI4NC1iMzU5LTQwZTQtOTc1Mi0yM2JhZDA1MmIwMmYifQ.hpQfORh35fAT3JloRjxLEGcJXtU2jQbFUqi0gjJwiJ8' \
+  -H 'content-length: 371' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Data house street everything forward hot.","maxScore":73,"minScore":14,"description":"Authority change development meeting its. Business prove magazine today process tell dark skin. Base physical goal leave like end this.","estimatedTime":"3 weeks","previewFileId":"161753a7-cba1-4dd4-b291-dc1de06bdaec","createdByUserId":"708d9b84-b359-40e4-9752-23bad052b02f"}'

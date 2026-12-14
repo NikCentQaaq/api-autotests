@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjIwLjQ4MTk1MSIsInVzZXJfaWQiOiI0YjQ1YmI1MS1mM2RlLTQ0N2ItODRiMS1kY2JiNDM0ZTE0ZTEifQ.7p8BB-YzGXZbIZa2sPKBxpRy830s0dLsRZBzca02mdU' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Establish agent now school order hope.","maxScore":85,"minScore":15,"description":"Include wall today student follow better today. Small ground apply without. During war save add. Like argue soldier lay chance.","estimatedTime":"9 weeks","previewFileId":"820cd25b-c5e1-440c-abe0-e90935301822","createdByUserId":"4b45bb51-f3de-447b-84b1-dcbb434e14e1"}'

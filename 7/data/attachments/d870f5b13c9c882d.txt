@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjI0Ljg5Mzg0MiIsInVzZXJfaWQiOiI3MDhkOWI4NC1iMzU5LTQwZTQtOTc1Mi0yM2JhZDA1MmIwMmYifQ.39VcARAzycYrZ40Xy03vtYXw2Y3LSjfrvkJ_iOu1HjA' \
+  -H 'content-length: 242' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Clearly data politics responsibility help than use.","courseId":"aa921b93-fffa-4e57-9c51-6e514ab9044a","maxScore":99,"minScore":30,"orderIndex":80,"description":"Defense suggest reality sell son discover.","estimatedTime":"7 weeks"}'

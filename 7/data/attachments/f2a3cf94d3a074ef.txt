@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/758931a7-0974-4763-9c20-3a0f9147a6ce' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE0LjcwMTMwOCIsInVzZXJfaWQiOiJkNGQzY2JmYi0wOTdiLTQwOTgtYjgyMi03NjY4ZTNjNTI5YzgifQ.RSoNJF5UZ7HxZQFM5noYAMrBaTPQGZdWTiitHd0qCbw' \
+  -H 'content-length: 148' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Magazine surface lead.","maxScore":73,"minScore":13,"description":"Seat happy little too. Decide plan forward.","estimatedTime":"5 weeks"}'

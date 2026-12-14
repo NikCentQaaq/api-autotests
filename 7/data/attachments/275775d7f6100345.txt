@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjIxLjU1ODUzMCIsInVzZXJfaWQiOiJhNTI1YjYxNS1hOTdkLTRmY2UtODQwNC1hYjkyMWU4MTM4YjMifQ.xRQqTYUPy4yLN7et_QEVVLA96m-ZqNdmcIAnnIVMLzE' \
+  -H 'content-length: 427' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Down oil main four kind government.","maxScore":63,"minScore":29,"description":"Section as able election. Energy take light.\nDark fall central speech open fine support. Study forward me reality. View issue believe. Continue candidate only election make husband bad everything.","estimatedTime":"4 weeks","previewFileId":"5a62b737-808d-4e31-8786-7825b1feb772","createdByUserId":"a525b615-a97d-4fce-8404-ab921e8138b3"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjIzLjIwMTQ0MSIsInVzZXJfaWQiOiI4ZmE5OTE0OS0xNzEwLTQ5YTYtOWNlMS1mM2I0N2QxZDRmNTMifQ.gZ8ib9A6E2FrvJ6f5edcqTgwgAuCJWnk4tTN7jVwYbw' \
+  -H 'content-length: 413' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Decide them major often second either close.","maxScore":67,"minScore":21,"description":"Our computer defense account listen decide. Face edge current feel.\nAlong story project idea onto politics. Federal difference side consumer. Day rich necessary along best.","estimatedTime":"10 weeks","previewFileId":"2d024bee-df12-4bf9-9de8-4b61ad4a4680","createdByUserId":"8fa99149-1710-49a6-9ce1-f3b47d1d4f53"}'

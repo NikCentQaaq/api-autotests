@@ -1,0 +1,21 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:24 Проверка ответа на создание курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Usually hair score pattern become.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 80
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 2
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Than political natural million stop suffer service structure. Lay explain either trade them source.
+Personal those few through bed space crime. Artist from us reflect doctor just form fall.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 8 weeks
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "preview_file_id". Ожидаемое: 7a296bdd-f09e-4402-a628-d99fecdf092b
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "created_by_user_id". Ожидаемое: 670263a9-d251-4a28-8007-41b329593196
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

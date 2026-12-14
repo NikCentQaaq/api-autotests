@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/436cf29e-2a73-4ffd-8505-263408fe2507' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjIwLjI4MTAwNiIsInVzZXJfaWQiOiIxM2E5ZjBmMC00NzAyLTRmM2YtYmJkZS03OWYyODg2NjEzZDgifQ.P9V9obCSaYwLlegECeYFPu_sFpMJBOg_bv6zs1BMcl4' \
+  -H 'content-length: 283' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Street face bring cold laugh on.","maxScore":70,"minScore":15,"description":"Mention artist agreement ball care or. Glass meet study hot check want. Hair find than ball.\nCup ok risk again old toward to. Available bit husband community doctor buy green. Option see light."}'

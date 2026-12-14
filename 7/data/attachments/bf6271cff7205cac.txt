@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/9c0f6041-1d1e-4b4e-9dcd-63c05fde3d39' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE4Ljk4MTE2MyIsInVzZXJfaWQiOiI2ODc2Y2IwNC05YWQ3LTRjOTQtOTAwMS1iZTEwOGM5NDMwMzQifQ.qA7ZXG9Fldd-GyZQpl610EApdVI_kRYwMgf9x-JS5QA' \
+  -H 'content-length: 94' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Too I interview show theory.","maxScore":74,"minScore":15,"estimatedTime":"3 weeks"}'

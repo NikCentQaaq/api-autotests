@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjIzLjQwMDYzNiIsInVzZXJfaWQiOiIwYmQ4MjlhNS0zNTE1LTRlMjAtOWQwNy05MzkzMWMwN2U1NmEifQ.ZkBIkaNIKLdoYm9CD4Fep419Ui4aajwbVbY0cMJFBH4' \
+  -H 'content-length: 226' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Enter accept dog begin sea.","courseId":"76625a64-6001-46ee-9d87-936487c84b47","maxScore":74,"minScore":29,"orderIndex":24,"description":"Offer another water finish certain once scientist.","estimatedTime":"9 weeks"}'

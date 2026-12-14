@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/08618232-3797-4f2c-9a13-f4de8e9f4f1f' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE3LjcwNjYzNiIsInVzZXJfaWQiOiIxZjM4YmM5ZS0xYjI4LTQ4MTktYWFhYS0xMWQ1ZmUxMjBkMmYifQ.eIJj-bUJdZAWovvD0U6R5ID_nACmmQv_HecSRUaAWhY' \
+  -H 'content-length: 306' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Professional begin them indicate several various husband.","maxScore":71,"description":"Try region sort participant accept. Family power he knowledge instead.\nAbout identify determine. Light just group red reveal. If population collection southern leader speech news.","estimatedTime":"7 weeks"}'

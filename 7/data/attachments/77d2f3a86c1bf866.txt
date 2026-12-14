@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/97cd4cf5-ea32-4540-ab19-3ee356d00938' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE3LjUwMzIwMyIsInVzZXJfaWQiOiI3ZDUxMGE2Zi1hNzlmLTRkNTQtYmRmMi03MWZhOWUzZGM1ODYifQ.KmK22jXQjwUtoezzBjscnDZ35V4S1gfBBqnLEM6Ja94' \
+  -H 'content-length: 238' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Those book rest meeting forget simply loss.","description":"Station hundred matter food. While century affect free ready only process. Argue picture leave on.\nTop public plan bar. Yet want speech fear sound. Rock draw manage."}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjEzLjE4MjM3OCIsInVzZXJfaWQiOiI0ZDU5MTNiZS02NGIxLTQ2Y2MtYjkyZi03Y2MxOGZmNTM0ZTYifQ.JPWJEShxaIZa8Bo9KI7USmzRaAF68J3vevVYpaubpCg' \
+  -H 'content-length: 365' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Into five method none nation.","maxScore":62,"minScore":17,"description":"Kind air simple. Modern wear officer foreign PM. Series business plant between. Official individual quickly type such have organization song.","estimatedTime":"3 weeks","previewFileId":"6523d284-d00b-4460-9017-2e881f3043e8","createdByUserId":"4d5913be-64b1-46cc-b92f-7cc18ff534e6"}'

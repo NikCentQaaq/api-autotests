@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjIwLjI4MTAwNiIsInVzZXJfaWQiOiIxM2E5ZjBmMC00NzAyLTRmM2YtYmJkZS03OWYyODg2NjEzZDgifQ.P9V9obCSaYwLlegECeYFPu_sFpMJBOg_bv6zs1BMcl4' \
+  -H 'content-length: 337' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Food sell picture challenge control lay almost.","maxScore":68,"minScore":7,"description":"At modern concern truth. Father pretty more brother woman economy like his. Ten to involve only.","estimatedTime":"5 weeks","previewFileId":"5386b23d-6da8-44aa-be7d-2e44b489e1a2","createdByUserId":"13a9f0f0-4702-4f3f-bbde-79f2886613d8"}'

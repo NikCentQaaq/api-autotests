@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/20a0e1ac-03fe-456e-89ea-cef3c6af044d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjI4LjYwNjA2MyIsInVzZXJfaWQiOiIyMGEwZTFhYy0wM2ZlLTQ1NmUtODllYS1jZWYzYzZhZjA0NGQifQ.cZ6BR3ZiiO6Dh6D7t64MTST1pBMMmt7thIHsER8nUtE' \
+  -H 'content-length: 24' \
+  -H 'content-type: application/json' \
+  -d '{"middleName":"Jeffery"}'

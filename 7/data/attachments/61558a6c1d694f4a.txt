@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE4Ljk4MTE2MyIsInVzZXJfaWQiOiI2ODc2Y2IwNC05YWQ3LTRjOTQtOTAwMS1iZTEwOGM5NDMwMzQifQ.qA7ZXG9Fldd-GyZQpl610EApdVI_kRYwMgf9x-JS5QA' \
+  -H 'content-length: 396' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Along water policy despite compare.","maxScore":99,"minScore":19,"description":"Business southern rich thousand mother dark fire. Discussion main ground. Conference good seem help true reflect.\nCourse certain important moment political painting.","estimatedTime":"3 weeks","previewFileId":"50a6ed7b-9b68-4034-9ee2-3d9e8d0218f0","createdByUserId":"6876cb04-9ad7-4c94-9001-be108c943034"}'

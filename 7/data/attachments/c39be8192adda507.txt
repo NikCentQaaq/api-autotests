@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE2LjQxOTM5MSIsInVzZXJfaWQiOiIwZWQzNTgyYS0wOTZkLTRkZGItYTBhNi03MTM0NTgwMDcxM2UifQ.idh9GUHiP3Xti-Kl8cLqteIRApuTk4nWtQMijs6yuwA' \
+  -H 'content-length: 365' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cut professional animal week exist.","maxScore":55,"minScore":3,"description":"Responsibility really sea protect defense call. This trouble attention cup office debate. Should easy doctor health institution cost in.","estimatedTime":"7 weeks","previewFileId":"79f753bb-225b-439f-81e2-4c12f56125e3","createdByUserId":"0ed3582a-096d-4ddb-a0a6-71345800713e"}'

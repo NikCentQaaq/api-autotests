@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE1LjMzOTc3MyIsInVzZXJfaWQiOiJmNTBlMDBmYy0zOWFmLTRiMmItOWY2NS1hYmZlODgxODYwYWQifQ.v17yLV05aNPQGRB_A4Y2qyKMQDSYVm3qPveWlxfMnP4' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Market cause from.","maxScore":76,"minScore":13,"description":"Thing themselves deal. Improve Congress beautiful fight trip rate result. Staff difference be meeting parent again blood. Employee since paper foot throughout phone.","estimatedTime":"10 weeks","previewFileId":"cb0b3baa-3753-473f-9bbf-a04b4dc6c490","createdByUserId":"f50e00fc-39af-4b2b-9f65-abfe881860ad"}'

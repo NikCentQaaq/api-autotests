@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/228ce7ff-2d9f-4e9c-a9ac-f0ec7840bb79' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE2LjIxNDQxOCIsInVzZXJfaWQiOiI5YjZkNDkyYS1lZmFmLTRkODYtYTQ1MS01MjQ0MTg2ZDg2ZGMifQ.AYYWv81Sy6fK_oDptC3RsaASP0HxfMSS7QUondymAb8' \
+  -H 'content-length: 176' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":58,"minScore":21,"description":"Way what they activity rule a. Rather education TV yeah.\nFinancial drug indeed road major from charge.","estimatedTime":"10 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE0VDEwOjM1OjE0LjAzMjI4NiIsInVzZXJfaWQiOiI2NzAyNjNhOS1kMjUxLTRhMjgtODAwNy00MWIzMjk1OTMxOTYifQ.HeoCf8ei7LgYKh4GyI91yjxDOW2Hf0-QR4XETiYwuQM' \
+  -H 'content-length: 418' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Usually hair score pattern become.","maxScore":80,"minScore":2,"description":"Than political natural million stop suffer service structure. Lay explain either trade them source.\nPersonal those few through bed space crime. Artist from us reflect doctor just form fall.","estimatedTime":"8 weeks","previewFileId":"7a296bdd-f09e-4402-a628-d99fecdf092b","createdByUserId":"670263a9-d251-4a28-8007-41b329593196"}'
