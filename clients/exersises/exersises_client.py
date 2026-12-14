@@ -24,7 +24,7 @@ class ExercisesClient(APIClient):
         """
         return self.get(APIRoutes.EXERCISES, params=query.model_dump(by_alias=True))
 
-    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}'
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     @allure.step('Получение задания по id {exercise_id}')
     def get_exercise_api(self, exercise_id: str) -> Response:
         """
