@@ -25,6 +25,9 @@ class AuthenticationClient(APIClient):
 
         return self.post(f"{APIRoutes.AUTHENTICATION}/login", json=request.model_dump(by_alias=True))
 
+
+
+
     @tracker.track_coverage_httpx(f"{APIRoutes.AUTHENTICATION}/refresh")
     @allure.step('Обновление токена аутентификации')
     def refresh_api(self, request: RefreshRequestSchema) -> Response:
