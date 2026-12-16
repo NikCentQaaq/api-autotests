@@ -1,0 +1,19 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/courses/01f0e3d2-b0d1-4783-9170-fc1698007ace
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/01f0e3d2-b0d1-4783-9170-fc1698007ace
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:89 Проверка обновления курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Wish group seat kid.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 14
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Young animal charge between. Break reach item seat. Town customer with party state. Indicate rest industry similar benefit their establish success.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 8 weeks
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

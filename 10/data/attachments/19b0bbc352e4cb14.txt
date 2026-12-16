@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjIzLjE3MDE0MSIsInVzZXJfaWQiOiJhNTBiN2U4MC02NjgxLTRjMjEtYjI1ZC1iZGZjZDRiYTMxNzYifQ.ccIZg5eVb-dqxZ0b37jdd_Kprg6DQaqjnG_11THxnJc' \
+  -H 'content-length: 212' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Agree anyone move decision worry.","courseId":"82c89614-332f-4f8d-b016-f9593e09f65c","maxScore":69,"minScore":19,"orderIndex":36,"description":"Eye four where oil lawyer him.","estimatedTime":"3 weeks"}'

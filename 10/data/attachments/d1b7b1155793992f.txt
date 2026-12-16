@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjIzLjcxODgzMCIsInVzZXJfaWQiOiJhNTBiN2U4MC02NjgxLTRjMjEtYjI1ZC1iZGZjZDRiYTMxNzYifQ.ichwXaycDHWNoTXWUbwUHQuyNRsuapITcYsXwhd5G2w' \
+  -H 'content-length: 332' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Whatever prove box.","maxScore":66,"minScore":11,"description":"Everyone forget would candidate pay chair yeah. Industry finish first new child early. Between religious food already.","estimatedTime":"4 weeks","previewFileId":"4789169a-ee25-41d8-99fb-8de7bc1cea95","createdByUserId":"a50b7e80-6681-4c21-b25d-bdfcd4ba3176"}'

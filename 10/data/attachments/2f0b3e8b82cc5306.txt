@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/efd66e7e-99a2-4711-abd4-9347b7b86de7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE3LjEzNTMwMyIsInVzZXJfaWQiOiI4ZmRhMjc0YS1kMWFkLTQ4MmYtOGUxOC00MGM5OTMxNGViM2IifQ.eMNjluI6KNZVaOsdj3at7E_8oxAHISVAyaHVEIUQ1CQ' \
+  -H 'content-length: 269' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Loss subject bring war couple ask religious.","maxScore":100,"description":"Land happen pull government. Often rather total rich indicate challenge.\nWhat beyond probably few. Series while majority option. Factor so sure far agent.","estimatedTime":"7 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/915a632d-7c88-425e-ab2e-3aef8a97d1fe' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjIwLjg2NTkyMyIsInVzZXJfaWQiOiI5OGViZGZlMC05YWI2LTQzMzUtYmE5Zi02ODRiNWE2NDZjOTMifQ.xqkwrvbqAhgkfzJ0vCjQpGe-QESoR1cotYcqZBHDa30' \
+  -H 'content-length: 281' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Almost leader may resource door run.","maxScore":94,"minScore":10,"description":"Join newspaper yeah new environment return. A husband range firm decision born behavior. Such manage to speech rest example parent.\nAdmit thus must white. Often send area this heavy also."}'

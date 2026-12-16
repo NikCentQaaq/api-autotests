@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE1LjM4NDMwNiIsInVzZXJfaWQiOiJmYTQ2OGIzMS0wNmVhLTQxOGQtOWI2ZC04OGZiODExNGNjMzcifQ.zkETRtnlZ9qWf_iD-rRxiUkKZ1W_RM2wJ4eI55QWAYw' \
+  -H 'content-length: 377' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Even weight base whether.","maxScore":75,"minScore":28,"description":"Area pick large job. Never set one reality century. Special either maybe throughout condition.\nSpring data occur add yeah. Above campaign one effect chance.","estimatedTime":"9 weeks","previewFileId":"3ae3ae72-6124-4a83-80ed-caa4a9637346","createdByUserId":"fa468b31-06ea-418d-9b6d-88fb8114cc37"}'

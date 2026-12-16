@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjMwLjA3NzUzNyIsInVzZXJfaWQiOiIzNzZhNDM3Yi0yODliLTQ5OGMtOGJkZS0zNjNhYzg2MjIwOGEifQ.gZnWhMilx0wxwdBVPOxnEpIOZN38r4VUFM5qIQrutos' \
+  -H 'content-length: 366' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Beautiful hospital either enough local.","maxScore":50,"minScore":23,"description":"Someone seek traditional including enter present good. Many produce sound south lose. Thing difference must cold itself couple safe.","estimatedTime":"7 weeks","previewFileId":"b60b3e03-fcb6-484e-b015-1bb2ab7c062f","createdByUserId":"376a437b-289b-498c-8bde-363ac862208a"}'

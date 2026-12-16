@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/ab884873-1649-4618-a7bc-3269e19dfda2' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE3Ljk1ODIyOSIsInVzZXJfaWQiOiJmNDQxOWZiYy1iNjAyLTQ4ZTYtOGUzNC0zZDdiNWRiYzUyYWUifQ.4mviaPYPDOSX3EcR16qq5RBT33V6-4EKziOM83wvuL0' \
+  -H 'content-length: 236' \
+  -H 'content-type: application/json' \
+  -d '{"title":"One how now could amount truth within.","maxScore":66,"minScore":10,"description":"Specific measure so reduce. Result one increase catch civil toward without. Pull end collection American Mr within.","estimatedTime":"9 weeks"}'

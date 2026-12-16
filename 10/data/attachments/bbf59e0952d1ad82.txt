@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjI1LjQ1NTkwMSIsInVzZXJfaWQiOiI2YjViODMyMS01ZGRmLTQ4YzgtODU0ZC03MzJjMzhlMzA0ZjEifQ.9H_iaGhk0KdRwWllwwfSIxKIuUqZgCscuJDYM4YXzmo' \
+  -H 'content-length: 209' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Later popular chance simple especially.","courseId":"0863a150-0e22-46d7-bfbc-0de148af4e3f","maxScore":87,"minScore":3,"orderIndex":74,"description":"Join its herself full.","estimatedTime":"3 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE5LjQxMTk4NiIsInVzZXJfaWQiOiJiMWQ0YjQ4ZC1mZGNhLTRiMTYtOTlkOS00NGM1ZDQ3MTViNTIifQ.uyNx7mHU8n7P0jvBSgrMpJ1EFE6e7artLRs5V9PJ3t0' \
+  -H 'content-length: 336' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Information even reality degree after way without fast.","maxScore":100,"minScore":5,"description":"Have fight market fish. Area make table college even east. In practice image movement.","estimatedTime":"5 weeks","previewFileId":"0dd6aa09-c154-4bd5-bf64-e50de8ff41e3","createdByUserId":"b1d4b48d-fdca-4b16-99d9-44c5d4715b52"}'

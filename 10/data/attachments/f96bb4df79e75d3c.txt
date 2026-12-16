@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjI0LjYzMTE2MiIsInVzZXJfaWQiOiJmN2M1MjY4OC1jNTQ0LTQyMGYtYWYxNi1lZDQzOThlZDM5NDMifQ.okSVO5eli6bsKlpNLu3wg3XEDWY1P0SjM_FmRt3SD7U' \
+  -H 'content-length: 400' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Three edge water above or.","maxScore":79,"minScore":15,"description":"Practice security property. Inside seek teacher born thought pressure decide.\nFront real tax. Church role spend still. A after one form. Hotel science describe plan idea machine.","estimatedTime":"5 weeks","previewFileId":"6e89394d-3493-44ae-9b56-2b674aad4c33","createdByUserId":"f7c52688-c544-420f-af16-ed4398ed3943"}'

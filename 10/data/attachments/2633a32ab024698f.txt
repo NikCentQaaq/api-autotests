@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjI2LjYwNzAyMyIsInVzZXJfaWQiOiI3OTI1MWY3OS1mOWZlLTRjNDItOWQxYy1jZjlhMjgwZTFkOWYifQ.bquROqwA2a-Xm964ymSvrYt2a1QVPOs9BqF0P4aPTgg' \
+  -H 'content-length: 386' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Chair hear second performance night thank nearly.","maxScore":69,"minScore":22,"description":"The scene management Republican. Reality big close Mr lead. His treat dog husband pay understand ready.\nSame report in bring why policy wife.","estimatedTime":"6 weeks","previewFileId":"ec066cdf-9f69-4c27-bb1f-38c6b8d952f0","createdByUserId":"79251f79-f9fe-4c42-9d1c-cf9a280e1d9f"}'

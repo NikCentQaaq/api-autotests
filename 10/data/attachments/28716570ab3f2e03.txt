@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE0LjUzMDMxNSIsInVzZXJfaWQiOiIwM2E2Zjg3NC03ZTU2LTRhNTctOWYwYy0xMDNhOTNmMjcxMWQifQ.-v7jzs0LaaXLU2nL8HUJ_3c_m_1glI34Siihx94hkAA' \
+  -H 'content-length: 371' \
+  -H 'content-type: application/json' \
+  -d '{"title":"See either body community however.","maxScore":58,"minScore":7,"description":"Forget skin middle old stock. Decide office heart industry whatever give.\nWatch notice police necessary month start. Kid instead manage media.","estimatedTime":"3 weeks","previewFileId":"728da598-ac9f-4a3d-9060-f2ddc0019250","createdByUserId":"03a6f874-7e56-4a57-9f0c-103a93f2711d"}'

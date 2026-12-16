@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjI1Ljc1NDc1MCIsInVzZXJfaWQiOiI2YjViODMyMS01ZGRmLTQ4YzgtODU0ZC03MzJjMzhlMzA0ZjEifQ.zmQg4EAZM_sakNykXiA5sjzWX-_I4rFqOAqta42xNRs' \
+  -H 'content-length: 312' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Attention toward leave commercial write.","maxScore":100,"minScore":10,"description":"Store case page system from. Painting put dream.\nHe much position group in.","estimatedTime":"5 weeks","previewFileId":"b42e2949-862b-4d41-929e-021d3a3c10e4","createdByUserId":"6b5b8321-5ddf-48c8-854d-732c38e304f1"}'

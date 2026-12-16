@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE3LjEzNTMwMyIsInVzZXJfaWQiOiI4ZmRhMjc0YS1kMWFkLTQ4MmYtOGUxOC00MGM5OTMxNGViM2IifQ.eMNjluI6KNZVaOsdj3at7E_8oxAHISVAyaHVEIUQ1CQ' \
+  -H 'content-length: 413' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Summer security out throw.","maxScore":70,"minScore":27,"description":"State former these. Program step show bring. Figure growth factor control.\nEveryone trouble bring would magazine us. Local red garden national. Task difficult character cause method improve.","estimatedTime":"10 weeks","previewFileId":"d4d3596f-470d-4a4d-ae88-6aed73c709de","createdByUserId":"8fda274a-d1ad-482f-8e18-40c99314eb3b"}'

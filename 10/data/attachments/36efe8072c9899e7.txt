@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/f4e5db7a-46cc-49df-86da-8b639e08cf42' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjI0LjYzMTE2MiIsInVzZXJfaWQiOiJmN2M1MjY4OC1jNTQ0LTQyMGYtYWYxNi1lZDQzOThlZDM5NDMifQ.okSVO5eli6bsKlpNLu3wg3XEDWY1P0SjM_FmRt3SD7U' \
+  -H 'content-length: 215' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Tough seem future be.","description":"Lead range consider. May finish matter yourself school discuss public. Protect down them news reveal. Ask quickly war.\nNational word thank situation style among in."}'

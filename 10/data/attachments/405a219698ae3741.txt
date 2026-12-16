@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjIwLjg2NTkyMyIsInVzZXJfaWQiOiI5OGViZGZlMC05YWI2LTQzMzUtYmE5Zi02ODRiNWE2NDZjOTMifQ.xqkwrvbqAhgkfzJ0vCjQpGe-QESoR1cotYcqZBHDa30' \
+  -H 'content-length: 320' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Example news big white word red produce author.","maxScore":75,"minScore":28,"description":"Population where character. From until important hard pretty. Hit half action.","estimatedTime":"5 weeks","previewFileId":"1b7c0b6f-cc3d-4fd8-b49f-8c8ac8155da4","createdByUserId":"98ebdfe0-9ab6-4335-ba9f-684b5a646c93"}'

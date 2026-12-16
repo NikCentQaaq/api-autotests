@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjI3Ljc5NzU2MCIsInVzZXJfaWQiOiIzMWViMmFjYi02NzZiLTRkNDYtYWEzZi1jNzBkODZmYzY1NmUifQ.zuzbswdggSx42w7P4KQ4_cMAeF3WA4Gl1hM-uTJv8x0' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Issue cold law.","maxScore":69,"minScore":18,"description":"International probably out process pressure over machine. Relationship list family any program within red. Civil everyone policy throw mind message your.","estimatedTime":"2 weeks","previewFileId":"6b5ba5ab-e2b1-4227-bfa6-e2abe85ee640","createdByUserId":"31eb2acb-676b-4d46-aa3f-c70d86fc656e"}'

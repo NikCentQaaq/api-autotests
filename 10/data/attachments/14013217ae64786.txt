@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/01f0e3d2-b0d1-4783-9170-fc1698007ace' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE1LjM4NDMwNiIsInVzZXJfaWQiOiJmYTQ2OGIzMS0wNmVhLTQxOGQtOWI2ZC04OGZiODExNGNjMzcifQ.zkETRtnlZ9qWf_iD-rRxiUkKZ1W_RM2wJ4eI55QWAYw' \
+  -H 'content-length: 236' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Wish group seat kid.","minScore":14,"description":"Young animal charge between. Break reach item seat. Town customer with party state. Indicate rest industry similar benefit their establish success.","estimatedTime":"8 weeks"}'

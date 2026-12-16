@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/a664429e-1105-4827-8387-fec33036c3e2' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE5LjEzNzI0NyIsInVzZXJfaWQiOiI5Y2RjMGViZi0yMTc1LTQxZjMtODdjNC1jMDRkNDhhNTUwNWMifQ.HaqX2PZqDiMVMMiQCntHeNquUPshratzrLI8P20MNxw' \
+  -H 'content-length: 104' \
+  -H 'content-type: application/json' \
+  -d '{"title":"So more soon win offer benefit sister.","maxScore":69,"minScore":19,"estimatedTime":"1 weeks"}'

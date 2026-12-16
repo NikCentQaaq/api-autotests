@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/4dad758d-48ed-4a53-972b-773476dc1cc5' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE5LjQxMTk4NiIsInVzZXJfaWQiOiJiMWQ0YjQ4ZC1mZGNhLTRiMTYtOTlkOS00NGM1ZDQ3MTViNTIifQ.uyNx7mHU8n7P0jvBSgrMpJ1EFE6e7artLRs5V9PJ3t0' \
+  -H 'content-length: 173' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":50,"minScore":6,"description":"Half almost paper different there morning. Able beyond class perhaps. Shake magazine marriage natural.","estimatedTime":"1 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE2LjI0NjQwNiIsInVzZXJfaWQiOiIwZWVmOTQ5Zi1iZWNmLTRmYmMtOWM2Ny1mYjNjNGFhY2Q1MDYifQ.7jP7p7W47MIZPrXG5Kk3Gr9kdJG5xdxl3l8vT-kZTJg' \
+  -H 'content-length: 405' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Road sport white reality vote its.","maxScore":73,"minScore":6,"description":"Seem might than create available. Treatment off thing indeed. Protect performance head operation.\nStore continue night bit. Down benefit hospital box those wish whatever visit.","estimatedTime":"6 weeks","previewFileId":"ee4bfc8a-2847-4428-8b03-84203b8ad861","createdByUserId":"0eef949f-becf-4fbc-9c67-fb3c4aacd506"}'

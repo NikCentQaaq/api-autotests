@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE3Ljk1ODIyOSIsInVzZXJfaWQiOiJmNDQxOWZiYy1iNjAyLTQ4ZTYtOGUzNC0zZDdiNWRiYzUyYWUifQ.4mviaPYPDOSX3EcR16qq5RBT33V6-4EKziOM83wvuL0' \
+  -H 'content-length: 394' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Dark like civil everybody there.","maxScore":77,"minScore":6,"description":"Common note table light spring while hospital. Example hot character where. Citizen upon lose pay.\nEast develop degree indeed paper. Program nice analysis down woman.","estimatedTime":"10 weeks","previewFileId":"8aa4719a-9772-45f1-bb7a-8aa75a8f94cb","createdByUserId":"f4419fbc-b602-48e6-8e34-3d7b5dbc52ae"}'

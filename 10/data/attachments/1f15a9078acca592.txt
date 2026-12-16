@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA4OjM3OjE5LjEzNzI0NyIsInVzZXJfaWQiOiI5Y2RjMGViZi0yMTc1LTQxZjMtODdjNC1jMDRkNDhhNTUwNWMifQ.HaqX2PZqDiMVMMiQCntHeNquUPshratzrLI8P20MNxw' \
+  -H 'content-length: 322' \
+  -H 'content-type: application/json' \
+  -d '{"title":"With write manage health open.","maxScore":83,"minScore":14,"description":"Sport save front. Behavior pay month order turn health discuss. Spend serious thing under though.","estimatedTime":"5 weeks","previewFileId":"7c385dc1-b92e-4d62-a7b1-e87cf5f8cb41","createdByUserId":"9cdc0ebf-2175-41f3-87c4-c04d48a5505c"}'
