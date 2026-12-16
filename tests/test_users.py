@@ -9,10 +9,11 @@ from clients.users.public_users_client import PublicUsersClient
 from clients.users.users_schema import CreateUserRequestSchema, CreateUserResponseSchema, GetUserResponseSchema, \
     UpdateUserRequestSchema, UpdateUserResponseSchema, UserSchema
 from fixtures.users import UsersFixture
+from tests.test_data.users import INVALID_UUID_CASES
 from tools.allure_enum import AllureEpic, AllureFeature, AllureStory
 from tools.assertions.base import assert_status_code
 from tools.assertions.errors import assert_error_response, assert_validation_error_response
-from tools.assertions.reaponse import assert_response_401_unauthorized
+from tools.assertions.response import assert_response_401_unauthorized, assert_response_422_invalid_uuid
 from tools.assertions.users import assert_create_user_response, assert_get_user_response, assert_update_user_response
 from tools.faker import Fake, fake
 from tools.json_schema import validate_json_schema
@@ -531,14 +532,81 @@ class TestUsers:
         assert_response_401_unauthorized(response)
 
 
-    def test_(self):
-        ...
+
+
+ # ПАРАМЕТРИЗАЦИЮ ДОСТАЕМ ИЗ test_data.users !!!
+    @allure.title('Получение пользователя с невалидным ID')
+    @pytest.mark.negative
+    @allure.story(AllureStory.GET_ENTITY)
+    @pytest.mark.parametrize(
+        'user_id, expected_message, expected_context',
+        INVALID_UUID_CASES)
+    def test_get_user_with_invalid_id(
+            self,
+            user_id: str,
+            expected_message: str,
+            expected_context: str,
+            private_users_client: PrivateUsersClient
+    ):
+        response = private_users_client.get_user_api(user_id=user_id)
+
+        assert_response_422_invalid_uuid(response, user_id, expected_message, expected_context)
+
+
+    @allure.title('Обновление пользователя с невалидным ID')
+    @pytest.mark.negative
+    @allure.story(AllureStory.UPDATE_ENTITY)
+    @pytest.mark.parametrize(
+        'user_id, expected_message, expected_context',
+        INVALID_UUID_CASES)
+    def test_update_user_with_invalid_id(
+            self,
+            user_id: str,
+            expected_message: str,
+            expected_context: str,
+            private_users_client: PrivateUsersClient
+    ):
+
+        request = UpdateUserRequestSchema()
+        response = private_users_client.update_user_api(user_id=user_id, request=request)
+
+        assert_response_422_invalid_uuid(response, user_id, expected_message, expected_context)
+
+    @allure.title('Удаление пользователя с невалидным ID')
+    @pytest.mark.negative
+    @allure.story(AllureStory.DELETE_ENTITY)
+    @pytest.mark.parametrize(
+        'user_id, expected_message, expected_context',
+        INVALID_UUID_CASES)
+    def test_delete_user_with_invalid_id(
+            self,
+            user_id: str,
+            expected_message: str,
+            expected_context: str,
+            private_users_client: PrivateUsersClient
+    ):
+        response = private_users_client.delete_user_api(user_id=user_id)
+
+        assert_response_422_invalid_uuid(response, user_id, expected_message, expected_context)
 
 
 
 
 
 
+
+
+
+
+
+"""
+дописать!!!!!!
+
+id ВАЛИДНЫЕ НО НЕ СУЩЕСТВУЮТ В БД
+
+УДАЛЕНИЕ УЖЕ УДАЛЕННОГО
+
+"""
 
 
 
