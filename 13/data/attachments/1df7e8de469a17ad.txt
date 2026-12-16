@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIzLjMwNDQwMSIsInVzZXJfaWQiOiI5YWZjODAzOS1lM2E5LTQ5MGUtYmE3Yi0xMDA1M2VlYzAyNjMifQ.bBs9G1AzQ7_GLi31T4-fWR9m6KcNVMN8gXlHXz45mhU' \
+  -H 'content-length: 366' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Change music rock mother everyone feeling.","maxScore":67,"minScore":29,"description":"Player born prove thus. Position the full it Mrs door its.\nIt south full measure thus week mind. Family hold situation cultural.","estimatedTime":"8 weeks","previewFileId":"82622fd8-9046-4e68-948a-b8e340a76d84","createdByUserId":"9afc8039-e3a9-490e-ba7b-10053eec0263"}'

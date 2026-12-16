@@ -1,0 +1,15 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/users/e1cb85e1-f2b5-431e-bcb5-16301d6c8cbb
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users/e1cb85e1-f2b5-431e-bcb5-16301d6c8cbb
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     USERS_ASSERTIONS:users.py:64 Проверка ответа на получение пользователя
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: e1cb85e1-f2b5-431e-bcb5-16301d6c8cbb
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: ronald10@example.net
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Gomez
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Ana
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Heather
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

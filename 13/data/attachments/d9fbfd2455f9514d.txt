@@ -1,0 +1,21 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/courses/4d930b19-a42a-47ba-a3ac-017d58346f4f
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/4d930b19-a42a-47ba-a3ac-017d58346f4f
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:89 Проверка обновления курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Home apply firm everything.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 59
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 7
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Coach instead miss executive. Culture new measure personal deep. Bank buy economic study.
+Year message certain. Still rule break vote quality us open interest.
+Form religious visit such than.
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

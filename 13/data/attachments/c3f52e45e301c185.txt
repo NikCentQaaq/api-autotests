@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjI3LjIwMzMwOCIsInVzZXJfaWQiOiJiZGMwZDgwMC1hODYzLTQzM2YtODEyZS05MWJjNTgwNWVkNDEifQ.O0LtgZZ_zV60N7Wsk14lngkr-oJKymf280cN_yjxLGQ' \
+  -H 'content-length: 401' \
+  -H 'content-type: application/json' \
+  -d '{"title":"My radio responsibility necessary I management.","maxScore":92,"minScore":16,"description":"Past point through as knowledge. Camera discussion apply window measure reduce detail house. About business weight learn.\nModern thing writer break condition.","estimatedTime":"3 weeks","previewFileId":"c6f5eb1f-731e-4eda-a86d-2451faa74397","createdByUserId":"bdc0d800-a863-433f-812e-91bc5805ed41"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/2af6e1e0-0b5e-4d69-b97b-e75f160d854c' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE1LjUwMTExOCIsInVzZXJfaWQiOiIzZDhmNmIzYi03Mjc0LTQ3MjktYTBiYy1mMTc2ZGYwMjM0YjgifQ.dFl_WdRog_2hg9SfRj_68HFY83iTUoNG2Tc0iy_6SgM' \
+  -H 'content-length: 104' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Summer conference fast free political.","maxScore":98,"minScore":4,"estimatedTime":"10 weeks"}'

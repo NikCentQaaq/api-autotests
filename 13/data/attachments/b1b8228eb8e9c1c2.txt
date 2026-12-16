@@ -1,0 +1,18 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/courses/6ffb2034-d53f-4035-9473-f4023e33e73d
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/6ffb2034-d53f-4035-9473-f4023e33e73d
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:89 Проверка обновления курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Begin single fine run.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Take several too near live. Light prove mother most century risk. View family adult with.
+Result laugh ability us red book new. Sport now painting number various.
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

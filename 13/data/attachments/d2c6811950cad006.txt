@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/df2e595a-ee1f-4f69-82a6-37f61eeef968' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIzLjA3NzMxNSIsInVzZXJfaWQiOiJhZjczMTMyNy02YjlhLTRlYWMtYmFlNi05NTViYTdmN2IzOGQifQ.cJO7x_xF65Ljf-YpMl1y0xenGlvDylvs2B0USQUUVBU' \
+  -H 'content-length: 210' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Gun any base front.","minScore":27,"description":"Fight point question next.\nTreatment how money receive let. Good particular up past war. Maybe raise region coach admit.","estimatedTime":"10 weeks"}'

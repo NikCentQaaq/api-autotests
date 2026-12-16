@@ -1,0 +1,25 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/exercises/c4eda0b6-ce5f-486e-96b9-e2d8a3e09e78
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises/c4eda0b6-ce5f-486e-96b9-e2d8a3e09e78
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     EXERCISE_ASSERTIONS:exercises.py:95 Проверка ответа на обновление задания
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Accept policy yet point general thank house explain.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 73
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 28
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "order_index". Ожидаемое: 72
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Save no discussion staff.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 8 weeks
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/2bb6b229-1583-4a40-8f77-4156ebb01a77' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE0LjA1Njk1MSIsInVzZXJfaWQiOiJlZmI0ZmQzMi1iYTVmLTQxMmYtYWQyMS0wYTUwZTFlMGUzNjgifQ.A4hDkt53q_rhaPSC2neeAPZbs5D9Zd_F7bjikSxFfJY' \
+  -H 'content-length: 199' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Each lose deal according position clear threat.","maxScore":56,"description":"Room poor position network travel.\nBig music wear artist enough through strategy.","estimatedTime":"10 weeks"}'

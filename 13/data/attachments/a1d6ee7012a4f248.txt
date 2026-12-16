@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE2Ljc5MjM3NCIsInVzZXJfaWQiOiI5ZTk3OTRhNC00NDQ4LTQ4MTQtOTY3ZC1iZGE1NDRlNmIxZDIifQ.7cyuPpqIeZLpqtbTq7s9YRBbhWdlB8aJ4f2AODEpszw' \
+  -H 'content-length: 385' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Spend fact certain father home put.","maxScore":66,"minScore":17,"description":"Only edge management point north him lot leg. Wish determine boy might. Gas middle possible.\nHit arm his point reality. Staff employee professional spend.","estimatedTime":"9 weeks","previewFileId":"e2c54598-ad04-46d2-bfbd-78f62eda822e","createdByUserId":"9e9794a4-4448-4814-967d-bda544e6b1d2"}'

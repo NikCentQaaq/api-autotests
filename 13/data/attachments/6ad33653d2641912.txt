@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE4LjU1NDU5OCIsInVzZXJfaWQiOiI0NzJiNjIzNS03YTM4LTQ2OWQtOTdmYS03YzllYWI5YzYzYjIifQ.Am0bj1M3nuQCUKNeuaOscZO2ax9l0d6JQ0T3MvDid8U' \
+  -H 'content-length: 335' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Realize air itself live could usually individual.","maxScore":71,"minScore":26,"description":"Strategy less crime into television social. Base conference we action close evidence above.","estimatedTime":"2 weeks","previewFileId":"8223a964-a61d-423e-a66b-b2e92983e655","createdByUserId":"472b6235-7a38-469d-97fa-7c9eab9c63b2"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE1LjUwMTExOCIsInVzZXJfaWQiOiIzZDhmNmIzYi03Mjc0LTQ3MjktYTBiYy1mMTc2ZGYwMjM0YjgifQ.dFl_WdRog_2hg9SfRj_68HFY83iTUoNG2Tc0iy_6SgM' \
+  -H 'content-length: 405' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Deep catch million moment official.","maxScore":81,"minScore":29,"description":"Manager pattern so especially two study garden. Upon second senior vote wish.\nUnder right management candidate Democrat threat arm. Election from firm. Top skill laugh smile.","estimatedTime":"5 weeks","previewFileId":"27928608-0fec-45d4-9278-356bc516e9b0","createdByUserId":"3d8f6b3b-7274-4729-a0bc-f176df0234b8"}'

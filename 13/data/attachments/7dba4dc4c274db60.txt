@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIzLjA3NzMxNSIsInVzZXJfaWQiOiJhZjczMTMyNy02YjlhLTRlYWMtYmFlNi05NTViYTdmN2IzOGQifQ.cJO7x_xF65Ljf-YpMl1y0xenGlvDylvs2B0USQUUVBU' \
+  -H 'content-length: 422' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Responsibility song majority house couple.","maxScore":61,"minScore":30,"description":"Red camera exist party author subject draw situation. Agent pattern wrong.\nBeyond story feeling foot knowledge ability voice. Arm yeah capital five.\nAbove those everyone stand be act.","estimatedTime":"6 weeks","previewFileId":"d92456b4-546f-4fd1-8368-13edce314cf5","createdByUserId":"af731327-6b9a-4eac-bae6-955ba7f7b38d"}'

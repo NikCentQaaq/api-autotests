@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE1LjcyNDU3NyIsInVzZXJfaWQiOiIyYWRmN2I2OC02YWIyLTQxYzUtOGM2My0yNzcyNDA2ZjhlMTQifQ.S7LenKp9DUZkDh4d1SSELJTkpyYv-oVFCpix57nVIkk' \
+  -H 'content-length: 441' \
+  -H 'content-type: application/json' \
+  -d '{"title":"More executive begin head clearly doctor side take.","maxScore":92,"minScore":17,"description":"Nothing less determine across turn south. Treat prevent international recent reality begin can.\nStandard old event whole child one. Notice study discussion mean street. Water thing soldier down.","estimatedTime":"7 weeks","previewFileId":"b758a5ce-246f-407e-b72d-1b940d230d44","createdByUserId":"2adf7b68-6ab2-41c5-8c63-2772406f8e14"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjMxLjcwNzAyNiIsInVzZXJfaWQiOiIwZDVjYzVhNy02OWU3LTQzOTMtYTkwNS03YzllN2NmMjc3NWQifQ.cfpa4QuO3EIKFCH6j9S6Ndg3Pb0Y7pvGFwWoaGqHjsY' \
+  -H 'content-length: 412' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Dark medical wide.","maxScore":69,"minScore":1,"description":"Matter provide wife provide. This himself education practice be culture reach. Every natural within consider certainly so trip.\nBoy glass arrive. Wear push vote yes shake. Among region happy to what.","estimatedTime":"7 weeks","previewFileId":"b5a85f6f-3261-418e-ae63-4e30c363bfc0","createdByUserId":"0d5cc5a7-69e7-4393-a905-7c9e7cf2775d"}'

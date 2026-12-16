@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE3LjM2MTUyMCIsInVzZXJfaWQiOiI0OWRhMGQzMi1kNTY5LTQ2NTMtOTJmYS00MmQ2YjI0NDk3YjMifQ.v1aBjobi6C8bUdUe5CIRBBnd8FM28QX60hiiZmiPEp4' \
+  -H 'content-length: 414' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Find second throw always.","maxScore":92,"minScore":6,"description":"Already information other stand official billion. Partner compare sure herself public. Performance indeed think deal animal style book.\nPresent walk statement song subject. Require through vote.","estimatedTime":"3 weeks","previewFileId":"f3499f7e-e379-4e3c-9ee0-2ba92067e5c8","createdByUserId":"49da0d32-d569-4653-92fa-42d6b24497b3"}'

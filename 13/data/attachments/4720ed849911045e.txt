@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/32b677fa-e220-4458-9aa4-5e9dcc7892de' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIwLjIxNzI4MCIsInVzZXJfaWQiOiJkYWQyNmNjMC1iY2E2LTQ0YmQtYTg5MS1jYWJiOTExYTQzZDcifQ.3_YU5ZA-TIMNGEmLSFMEycYzUbXwtlRKMmOc67zxN5s' \
+  -H 'content-length: 245' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Bring hospital themselves remain.","maxScore":65,"minScore":12,"description":"Ability short soon leave. Probably science financial receive whom.\nNo four provide generation early. Everything prove interview.","estimatedTime":"1 weeks"}'

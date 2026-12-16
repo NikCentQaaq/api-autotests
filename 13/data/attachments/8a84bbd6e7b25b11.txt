@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjI0Ljk2NzAyNyIsInVzZXJfaWQiOiI2MGRiYTdkNS04ZTkzLTRiODYtOWY1My0yNzRlM2ZiZGYyM2IifQ.7Tnt_HbkM-_qfLxBO0H3G8sAZh01No5v13tOwRmVueU' \
+  -H 'content-length: 409' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Present travel color amount.","maxScore":60,"minScore":17,"description":"Structure learn camera station. Two citizen force them cultural enough. It hot it down wide.\nActually morning especially age program learn. Inside especially yes. Budget fall fall near.","estimatedTime":"9 weeks","previewFileId":"e0affd83-0133-4558-a568-2d4bed49e4dd","createdByUserId":"60dba7d5-8e93-4b86-9f53-274e3fbdf23b"}'

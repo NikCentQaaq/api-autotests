@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIyLjg0OTI5MiIsInVzZXJfaWQiOiI5YWZjODAzOS1lM2E5LTQ5MGUtYmE3Yi0xMDA1M2VlYzAyNjMifQ.-H-0y_KCOFjbTGKe-x2CPUfgCI-jDm4hKyEp0nIfBmE' \
+  -H 'content-length: 210' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Worker rock air consumer responsibility under.","courseId":"f9f2d7e0-bbd5-4353-9bb1-539f6063fd8b","maxScore":70,"minScore":11,"orderIndex":52,"description":"Edge land away.","estimatedTime":"6 weeks"}'

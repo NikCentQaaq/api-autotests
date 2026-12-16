@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE0LjA1Njk1MSIsInVzZXJfaWQiOiJlZmI0ZmQzMi1iYTVmLTQxMmYtYWQyMS0wYTUwZTFlMGUzNjgifQ.A4hDkt53q_rhaPSC2neeAPZbs5D9Zd_F7bjikSxFfJY' \
+  -H 'content-length: 382' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Peace husband then natural start agency democratic.","maxScore":51,"minScore":20,"description":"Policy child I. Again movie bag none third write.\nHundred pass company despite.\nCollege image own water draw notice left professional.","estimatedTime":"3 weeks","previewFileId":"71aef261-bf85-49d9-9acd-0a9d3fda4b4d","createdByUserId":"efb4fd32-ba5f-412f-ad21-0a50e1e0e368"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/c4eda0b6-ce5f-486e-96b9-e2d8a3e09e78' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjI2LjkzNzAxMiIsInVzZXJfaWQiOiJiZGMwZDgwMC1hODYzLTQzM2YtODEyZS05MWJjNTgwNWVkNDEifQ.4dBzePlC2bo6wC5_tza0qeLYG3eLMd-MyBzdRN-dRsU' \
+  -H 'content-length: 176' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Accept policy yet point general thank house explain.","maxScore":73,"minScore":28,"orderIndex":72,"description":"Save no discussion staff.","estimatedTime":"8 weeks"}'

@@ -1,0 +1,10 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/56794019-53b6-418b-a19e-eccf8dadb12f' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'content-length: 91' \
+  -H 'content-type: application/json' \
+  -d '{"email":"omccall@example.com","lastName":"Ward","firstName":"Ashley","middleName":"Ricky"}'

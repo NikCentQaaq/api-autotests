@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/8f80d300-dea8-48a2-84fc-8b68c8149d2c' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIxLjY0MTgwMiIsInVzZXJfaWQiOiIyNTFlNTNjMy1hNzRhLTQxZWQtOGUwOC1iOWI1MjZiYTRiYzMifQ.cck7A5IQYabeqN3JqbsUxqyC32tYCP6S6EWh33s9F6k' \
+  -H 'content-length: 183' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":68,"minScore":4,"description":"Whom second help today hair sure. Record think soon Mr official source. If now else me occur hard door thousand.","estimatedTime":"3 weeks"}'

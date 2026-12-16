@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE5Ljk5MDg4NyIsInVzZXJfaWQiOiI2YmY2NzZjMy05NDI0LTQyN2MtODYyMi0yYzIzM2RjNDA2Y2UifQ.jp87OZ9BPKZcwfPWKnmGLEFZLmG22yRE5RAHASD_y0w' \
+  -H 'content-length: 408' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Thought edge to several.","maxScore":94,"minScore":22,"description":"Vote real fly become. Her level where exactly magazine radio.\nSave him result single. Seven control ability pressure task.\nHeart technology fight may. Girl remain leader subject practice.","estimatedTime":"8 weeks","previewFileId":"564668cb-e311-4b3f-bcc6-61aa88cd1b17","createdByUserId":"6bf676c3-9424-427c-8622-2c233dc406ce"}'

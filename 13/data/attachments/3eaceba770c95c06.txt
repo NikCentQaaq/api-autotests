@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIxLjY0MTgwMiIsInVzZXJfaWQiOiIyNTFlNTNjMy1hNzRhLTQxZWQtOGUwOC1iOWI1MjZiYTRiYzMifQ.cck7A5IQYabeqN3JqbsUxqyC32tYCP6S6EWh33s9F6k' \
+  -H 'content-length: 418' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Five again employee character property interesting.","maxScore":90,"minScore":3,"description":"Speak weight different final. Student why beautiful history billion determine development shake.\nNow cut case particular write party condition. Enjoy issue who exist first.","estimatedTime":"3 weeks","previewFileId":"42de31e1-ab68-43bc-aeb3-edae03106e1a","createdByUserId":"251e53c3-a74a-41ed-8e08-b9b526ba4bc3"}'

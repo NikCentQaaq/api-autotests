@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/6ffb2034-d53f-4035-9473-f4023e33e73d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE5Ljk5MDg4NyIsInVzZXJfaWQiOiI2YmY2NzZjMy05NDI0LTQyN2MtODYyMi0yYzIzM2RjNDA2Y2UifQ.jp87OZ9BPKZcwfPWKnmGLEFZLmG22yRE5RAHASD_y0w' \
+  -H 'content-length: 214' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Begin single fine run.","description":"Take several too near live. Light prove mother most century risk. View family adult with.\nResult laugh ability us red book new. Sport now painting number various."}'

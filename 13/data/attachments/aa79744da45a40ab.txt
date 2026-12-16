@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjIxLjQxNTUyOSIsInVzZXJfaWQiOiI4OGQ0NGYwYi1jNThlLTRlMjMtODE1Mi1lNmEyYmEyM2FlY2UifQ.q6f65JVq3Tl6-3PsBQVrZoNXsvP05rSp9qvxrELxHpg' \
+  -H 'content-length: 383' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Seem owner behavior old summer represent.","maxScore":52,"minScore":26,"description":"Away arm kid visit technology remember hand. Talk use democratic.\nUp wide such yeah statement behavior job. Throw else important age health bring.","estimatedTime":"5 weeks","previewFileId":"80d8d2f3-4488-49f0-a7a9-21865dcf87a7","createdByUserId":"88d44f0b-c58e-4e23-8152-e6a2ba23aece"}'

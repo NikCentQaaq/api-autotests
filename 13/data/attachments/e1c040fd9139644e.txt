@@ -1,0 +1,8 @@
+curl -X 'DELETE' \
+  'http://localhost:8000/api/v1/users/invalid-id' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjQ0Ljc4MTQwNCIsInVzZXJfaWQiOiJjNzk1ZTE2OC0xZGUyLTQ3ZTYtOTNiNy1mN2RiOWI1NGMzYTkifQ.UIGNIDOfmzGEQXucWTFEYYAapBY8Ruzr898Rua5rz4s'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/invalid-id' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjQzLjgzMTY2MiIsInVzZXJfaWQiOiJjNGIyYjY2YS0zZTU2LTQxZDItOGUzYS1kYWI4ZTIzMTg4NjQifQ.Zg97GcCUaAi2nk5nSs0DCcoguiIqiV3a6DMLNpVP-rc' \
+  -H 'content-length: 100' \
+  -H 'content-type: application/json' \
+  -d '{"email":"curtiscrawford@example.net","lastName":"Hodges","firstName":"Lori","middleName":"Carolyn"}'

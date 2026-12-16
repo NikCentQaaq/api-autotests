@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/4d930b19-a42a-47ba-a3ac-017d58346f4f' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjE2Ljc5MjM3NCIsInVzZXJfaWQiOiI5ZTk3OTRhNC00NDQ4LTQ4MTQtOTY3ZC1iZGE1NDRlNmIxZDIifQ.7cyuPpqIeZLpqtbTq7s9YRBbhWdlB8aJ4f2AODEpszw' \
+  -H 'content-length: 276' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Home apply firm everything.","maxScore":59,"minScore":7,"description":"Coach instead miss executive. Culture new measure personal deep. Bank buy economic study.\nYear message certain. Still rule break vote quality us open interest.\nForm religious visit such than."}'

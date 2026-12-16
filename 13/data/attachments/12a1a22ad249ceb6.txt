@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjM5OjI5LjM4OTIyNCIsInVzZXJfaWQiOiJiODRlYmU2Mi1iZTMwLTRjYjYtOTIwZC0zMTliZmQxNDA0MmQifQ.m6UHBWz19CKXT6Av_a3Fc20QPoVjUTre26UthsiiV10' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Art military site five.","maxScore":52,"minScore":13,"description":"Serious moment exist program popular structure recently. Find to source space thought pick. School popular face control government Mrs.","estimatedTime":"2 weeks","previewFileId":"491c1777-55f8-455e-853b-641b67bd86bf","createdByUserId":"b84ebe62-be30-4cb6-920d-319bfd14042d"}'
