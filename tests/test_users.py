@@ -511,7 +511,10 @@ class TestUsers:
             unauth_private_client: PrivateUsersClient,
             function_user: UsersFixture
     ):
-        response = unauth_private_client.update_user_api(user_id=function_user.user_id)
+
+        request = UpdateUserRequestSchema()
+
+        response = unauth_private_client.update_user_api(user_id=function_user.user_id, request=request)
         assert_response_401_unauthorized(response)
 
 
@@ -526,33 +529,6 @@ class TestUsers:
     ):
         response = unauth_private_client.delete_user_api(user_id=function_user.user_id)
         assert_response_401_unauthorized(response)
-
-    """
-Можно собрать 4 теста в 1 параметризированный тест 
-
-    @pytest.mark.parametrize(
-        'rout',
-        [pytest.param('get_user_me_api', id='get user me'),
-        pytest.param('get_user_api', id='get user'),
-        pytest.param('update_user_api', id='update user'),
-        pytest.param('delete_user_api', id='delete user')])
-    def test_user_without_authentication(
-            self,
-            unauth_private_client: PrivateUsersClient,
-            function_user: UsersFixture,
-            rout: str
-    ):
-
-        if rout == 'get_user_me_api':
-            response = getattr(unauth_private_client, rout)()
-        # вызов метода у клиента по Названию 
-        
-        else:
-            response = getattr(unauth_private_client, rout)(user_id=function_user.user_id)
-
-        assert_response_401_unauthorized(response)
-    """
-
 
 
     def test_(self):
