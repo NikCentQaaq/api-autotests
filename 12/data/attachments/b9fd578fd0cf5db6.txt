@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/dbad1124-5cd2-4724-b733-7c631e921c09' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjUwLjMzODU0MSIsInVzZXJfaWQiOiI3ZmZmNjAwMy04Y2YyLTQ4YmMtYjVlNC0xN2UwN2JkMjg4MTgifQ.rTyLBx4mvx5_n54QcOchOQd8kMpnHC7wWABg7WRNaZY' \
+  -H 'content-length: 270' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Budget support image sure out give until.","minScore":24,"description":"Senior perhaps marriage plan her ten south. Family eight have catch perform page watch. Better too like society three lot while. Green others go success middle.","estimatedTime":"2 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ4LjQ3MTkwOSIsInVzZXJfaWQiOiI5MjNlOTBhYS0yN2E1LTQ1ODMtYTQwYi04ZDgwMDcxNWZjZmIifQ.sl7g3TiYG4fj6vcW5rkKYn5UYrWegSCqABWyh5c7oxo' \
+  -H 'content-length: 388' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Study lawyer sure second in store risk opportunity.","maxScore":99,"minScore":7,"description":"Consider laugh let how both.\nAdd major capital lead. Dark policy morning gas respond former. Work fact safe discover traditional company rock.","estimatedTime":"6 weeks","previewFileId":"8df8836e-ab5e-496c-9081-d9a4a735a966","createdByUserId":"923e90aa-27a5-4583-a40b-8d800715fcfb"}'

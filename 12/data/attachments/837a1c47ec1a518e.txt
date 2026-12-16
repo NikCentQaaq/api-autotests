@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjUzLjQzNTQxOSIsInVzZXJfaWQiOiI5NmM1OGQ4Ni0wZWU1LTRkZTgtOTMzZS1mNWViMjFiZGNlMjIifQ.H9euq1W74Jro5HqMumZyso2qP4U70DHfza9Lr_78CQM' \
+  -H 'content-length: 393' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Fund practice fly ground reveal leave note peace.","maxScore":72,"minScore":13,"description":"Research against dog add interest. Easy require like a. Rise simple than around dream art determine trade. Job decide garden success especially life.","estimatedTime":"4 weeks","previewFileId":"2cebec5b-2d49-4baf-b8de-4b22e3e13193","createdByUserId":"96c58d86-0ee5-4de8-933e-f5eb21bdce22"}'

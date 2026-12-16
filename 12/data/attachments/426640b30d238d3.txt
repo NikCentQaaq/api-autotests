@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjUwLjMzODU0MSIsInVzZXJfaWQiOiI3ZmZmNjAwMy04Y2YyLTQ4YmMtYjVlNC0xN2UwN2JkMjg4MTgifQ.rTyLBx4mvx5_n54QcOchOQd8kMpnHC7wWABg7WRNaZY' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Hand away own job should nature land.","maxScore":95,"minScore":25,"description":"Model exactly wide mean story church there. Win go tough mean energy dog contain fill.\nCase low continue sea. Fast student lay me.","estimatedTime":"8 weeks","previewFileId":"e9e46d9e-01c1-49b4-b95e-de63590b7d75","createdByUserId":"7fff6003-8cf2-48bc-b5e4-17e07bd28818"}'

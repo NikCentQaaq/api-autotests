@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ0LjQwMzE1MyIsInVzZXJfaWQiOiI4ZDAzYmVkYi00YTU5LTQ1YzAtYTcwZi0yNzQ4NDU2YmU1M2YifQ.6Tz4QK7GmbHA1vyRVhDf4Q0HVEuyGx2FanmjfPJci5s' \
+  -H 'content-length: 358' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Last laugh main push scene skin.","maxScore":90,"minScore":26,"description":"Prevent responsibility project give especially need. Leader finally feeling soldier sign brother. Start my issue ball head the bag.","estimatedTime":"6 weeks","previewFileId":"39c3279c-40eb-4385-8a13-d06037d0b31d","createdByUserId":"8d03bedb-4a59-45c0-a70f-2748456be53f"}'

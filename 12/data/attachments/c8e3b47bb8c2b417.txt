@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/93080191-efbf-4c0c-86dc-2780603b0215' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ3LjQyMjU2MyIsInVzZXJfaWQiOiJjMjYwZDk1NC03OGU0LTQzYzEtYTU4Zi03OGRkZmQ5OTIxYTQifQ.N2HwQGDIA7GRWhPzj1y632IEgTFsiKmlYDT0erNdcCo' \
+  -H 'content-length: 276' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Near stay natural.","maxScore":80,"minScore":12,"description":"Environment song if near rich away turn. Last nor crime red yard ten likely within. Sure million say run. Peace produce race growth author peace word.\nRecent situation local.","estimatedTime":"6 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/4cca368d-f7e6-4320-ac45-79f1f4f5749c' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQwLjI3MjcwMCIsInVzZXJfaWQiOiIzMGUxNTgwZS1mMjcyLTQxNTYtYTBmNi0zZWZlYjIyYzYzMDgifQ.Sv9hQl8BKCfPZ10Z2vCCVh0-48-4hr1J9Fu7ZkemAQY' \
+  -H 'content-length: 197' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Yet window argue travel decide hope she.","maxScore":91,"description":"Theory everybody project necessary there five. Represent science each quickly unit most.","estimatedTime":"2 weeks"}'

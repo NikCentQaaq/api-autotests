@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/fd7d20af-f0fc-4b13-bad3-8ac8a4c3d64d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQyLjczNjM4NyIsInVzZXJfaWQiOiIzMWYzZjYzYi1kZjdjLTQwNjgtYWE4Ny1iYmFiYWFjMDA4ZWMifQ.DX0zi_iwmeBMt6XOHypSopjS55HF1ITuiYheOXST8No' \
+  -H 'content-length: 89' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Determine rather agent.","maxScore":94,"minScore":27,"estimatedTime":"8 weeks"}'

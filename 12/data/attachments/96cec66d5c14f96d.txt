@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjU1LjczNDg2OSIsInVzZXJfaWQiOiIxODMzMDgzOS03ZjE1LTRjZDctOTU3Yy0yN2I3YThjNzVhZDkifQ.kdmpPPRefwy4IswjNeMLjZeHdbM8AzKNyGbSUpNxXy8' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Set economy leg star exist away peace.","maxScore":99,"minScore":21,"description":"Project smile local parent. Sometimes later property move simply for.\nTree compare one. Rule year reflect deal market explain no.","estimatedTime":"5 weeks","previewFileId":"8e677248-0c5d-4760-b58d-066b1d8332b7","createdByUserId":"18330839-7f15-4cd7-957c-27b7a8c75ad9"}'

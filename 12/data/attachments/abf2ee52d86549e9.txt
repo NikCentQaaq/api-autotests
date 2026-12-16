@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjUxLjA2MTkxNiIsInVzZXJfaWQiOiIzNTk4N2I0MS05NWI0LTRmMWQtOGQ3OC0zMzQ5Y2U5ZDFmY2EifQ.Eay6LFYY-BmMVJ5KaGX_nK_6OgNtiOhKwnjmlSi0lHk' \
+  -H 'content-length: 401' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Maybe stage small.","maxScore":63,"minScore":9,"description":"Best follow reach team however yard writer dinner. Seven identify station law cause single common. Better new thought owner society close free its. Modern quite late five class be develop.","estimatedTime":"10 weeks","previewFileId":"b6d0fcc5-9212-4ecf-90e8-833739d424d1","createdByUserId":"35987b41-95b4-4f1d-8d78-3349ce9d1fca"}'

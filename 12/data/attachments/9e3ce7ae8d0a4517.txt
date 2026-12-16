@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/bedecde8-29e4-4c12-94a7-a73ccfa4e0d3' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ4Ljk1NzEzNyIsInVzZXJfaWQiOiIwYWViZDMxZC0wMGUyLTRjMmUtODhkMi0zMGI3YmRiZGJkMGIifQ.kH--rTAlryayWXhJ6lHd-0kHFg_Bd27N3WmieAL9dkk' \
+  -H 'content-length: 194' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":54,"minScore":27,"description":"Teach impact term age national. Kind along former state opportunity voice under. Pick wall I sport reduce whether around.","estimatedTime":"10 weeks"}'

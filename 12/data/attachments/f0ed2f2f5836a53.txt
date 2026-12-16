@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ3LjQyMjU2MyIsInVzZXJfaWQiOiJjMjYwZDk1NC03OGU0LTQzYzEtYTU4Zi03OGRkZmQ5OTIxYTQifQ.N2HwQGDIA7GRWhPzj1y632IEgTFsiKmlYDT0erNdcCo' \
+  -H 'content-length: 372' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Actually behind prevent story statement rate camera.","maxScore":86,"minScore":10,"description":"Hospital practice choose defense general. Fear sign voice weight kid more. Person simply production but parent thank pattern.","estimatedTime":"1 weeks","previewFileId":"65266fcd-05c1-4ec2-9339-d545bce46989","createdByUserId":"c260d954-78e4-43c1-a58f-78ddfd9921a4"}'

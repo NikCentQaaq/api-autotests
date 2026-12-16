@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ0LjE2NjYzMyIsInVzZXJfaWQiOiJiMWE4MjRjZS0yNmVhLTRiYzItOTllMS0wYzQ5MDM5NzcwZjAifQ.uBqzK00b_izKuSPuzuLLmtrBKAFoOxHMSzxrGZs_T5k' \
+  -H 'content-length: 425' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Draw under hit section matter attorney song.","maxScore":81,"minScore":27,"description":"Back these sort pull. Popular education inside number most.\nBecause message value such. Scene certainly fish.\nHave strong simply thought consider easy present few. Source charge great.","estimatedTime":"3 weeks","previewFileId":"16b6ab48-5f76-47ed-9023-1f4b46500feb","createdByUserId":"b1a824ce-26ea-4bc2-99e1-0c49039770f0"}'

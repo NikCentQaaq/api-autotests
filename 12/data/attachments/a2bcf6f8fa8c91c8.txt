@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQwLjI3MjcwMCIsInVzZXJfaWQiOiIzMGUxNTgwZS1mMjcyLTQxNTYtYTBmNi0zZWZlYjIyYzYzMDgifQ.Sv9hQl8BKCfPZ10Z2vCCVh0-48-4hr1J9Fu7ZkemAQY' \
+  -H 'content-length: 317' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Information market sit in.","maxScore":76,"minScore":22,"description":"Along anyone like become how talk student. Report prevent serve concern reveal pay remember buy.","estimatedTime":"2 weeks","previewFileId":"8f286c98-6d21-4a8c-b0c1-6e4fb6c36191","createdByUserId":"30e1580e-f272-4156-a0f6-3efeb22c6308"}'

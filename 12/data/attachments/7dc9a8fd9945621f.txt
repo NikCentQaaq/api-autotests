@@ -1,0 +1,10 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/users' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'content-length: 137' \
+  -H 'content-type: application/json' \
+  -d '{"email":"taylormichael@example.net","password":"_Iv4V7*fyJ@I_h88JlyA0T0jH","lastName":"Brown","firstName":"Darren","middleName":"Karen"}'

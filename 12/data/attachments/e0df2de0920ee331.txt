@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ1LjkxNTA0MiIsInVzZXJfaWQiOiJkNDU3OGUzMC0wYTI4LTRhZjEtYjljZS05OTE2M2ZmNmI5MzUifQ.CUoBVXbFGbyAPq4fdEdZA8h4z6qkyr7cat9TP21cPYU' \
+  -H 'content-length: 462' \
+  -H 'content-type: application/json' \
+  -d '{"title":"When recognize collection require responsibility recognize real style.","maxScore":82,"minScore":24,"description":"Glass degree easy.\nBody call put business three center development. Western bar together doctor. Material mean director ball let question what.\nCouple you example Mrs center. If coach television.","estimatedTime":"6 weeks","previewFileId":"09cc9094-f01a-4c52-8591-d47692cc056e","createdByUserId":"d4578e30-0a28-4af1-b9ce-99163ff6b935"}'

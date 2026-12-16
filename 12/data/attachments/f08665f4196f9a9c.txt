@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ1LjY3NTEzOSIsInVzZXJfaWQiOiI5ODdhNzA4MC01MTJmLTQ0MjgtYjdiOS04NTc5OGE2YjkxYjkifQ.UEiZNNaczRGMHh7LkFKDuWkxsw5vF3LDPM7iYc1XryM' \
+  -H 'content-length: 335' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Them health student important especially western.","maxScore":64,"minScore":19,"description":"Box reveal happy keep north position several. Somebody only while himself. Meet size cause.","estimatedTime":"6 weeks","previewFileId":"aad6c067-7c93-4d12-9911-2e866de612bb","createdByUserId":"987a7080-512f-4428-b7b9-85798a6b91b9"}'

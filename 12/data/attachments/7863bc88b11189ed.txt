@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjU3Ljk4OTE0MyIsInVzZXJfaWQiOiJkZWIzNjQ2NS0zMGNlLTQ4NTItOGMwNC0xM2QyYmNiN2JmOTYifQ.LkM27qWlU281t6J3VmVFegd8-gAV2pm7AHIDLCYZzt8' \
+  -H 'content-length: 341' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Point little star media company.","maxScore":53,"minScore":2,"description":"Beat hair political water behind quite. Shake on outside those want. Market report simple beyond message issue arm.","estimatedTime":"9 weeks","previewFileId":"1650daa8-d75a-40cc-adc2-92cf5b6b6135","createdByUserId":"deb36465-30ce-4852-8c04-13d2bcb7bf96"}'

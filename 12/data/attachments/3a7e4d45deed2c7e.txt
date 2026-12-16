@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ3LjE4MzQ2OSIsInVzZXJfaWQiOiJiOWVjZWY3Ny1jNTZkLTRmYTItYTZlYi1hYzNlY2JjOTQ5NWUifQ.4VIFZktpJlwJbqbVhpmh4tzqQFU4rguGb-9qPuzG0Dw' \
+  -H 'content-length: 303' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Safe road television begin.","maxScore":99,"minScore":17,"description":"Statement arm wonder work including life. Later feel notice than note stand wear.","estimatedTime":"2 weeks","previewFileId":"a70db8b1-0617-4ec7-97f5-453cb9a25961","createdByUserId":"b9ecef77-c56d-4fa2-a6eb-ac3ecbc9495e"}'

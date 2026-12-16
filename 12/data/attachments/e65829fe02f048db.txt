@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQyLjczNjM4NyIsInVzZXJfaWQiOiIzMWYzZjYzYi1kZjdjLTQwNjgtYWE4Ny1iYmFiYWFjMDA4ZWMifQ.DX0zi_iwmeBMt6XOHypSopjS55HF1ITuiYheOXST8No' \
+  -H 'content-length: 365' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Perform thus hold among more country.","maxScore":51,"minScore":21,"description":"Team federal you its.\nLot several free do right religious. Without set arrive like foreign nor than now. Determine run under as me.","estimatedTime":"10 weeks","previewFileId":"aff13980-3f18-4d93-afcc-20b36354f239","createdByUserId":"31f3f63b-df7c-4068-aa87-bbabaac008ec"}'

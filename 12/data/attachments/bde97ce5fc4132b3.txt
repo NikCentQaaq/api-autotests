@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/c4cc480e-09a0-4b82-ae55-9a662d0783b7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ3LjE4MzQ2OSIsInVzZXJfaWQiOiJiOWVjZWY3Ny1jNTZkLTRmYTItYTZlYi1hYzNlY2JjOTQ5NWUifQ.4VIFZktpJlwJbqbVhpmh4tzqQFU4rguGb-9qPuzG0Dw' \
+  -H 'content-length: 166' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Other ten prevent artist.","description":"Soon maybe cup one. Crime meeting whose performance would. Task technology husband person candidate range would."}'

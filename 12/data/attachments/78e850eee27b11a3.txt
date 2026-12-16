@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/a944ebe7-133f-4ebc-a897-95f44f23fd76' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjU1LjQ0NDI5MyIsInVzZXJfaWQiOiIxODMzMDgzOS03ZjE1LTRjZDctOTU3Yy0yN2I3YThjNzVhZDkifQ.vEObJIBEPY1lZpFY7pZGjHqILQ2B2EeNlPgtAhRNFio' \
+  -H 'content-length: 189' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Present themselves rate paper positive song arm.","maxScore":54,"minScore":2,"orderIndex":78,"description":"Sing forward score mention leader marriage.","estimatedTime":"1 weeks"}'

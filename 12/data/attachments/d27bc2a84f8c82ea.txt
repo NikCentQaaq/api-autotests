@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjExOjAwLjM3NDcxOSIsInVzZXJfaWQiOiIwMmViMTczZS1lYTZkLTRmNzktYmZiMC0zNjZhN2U2MThiMzgifQ.yBGrxKux8NeWM_ibqb-6ILYmY_gOXjMbSKiL_TMk9Hs' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Her job bring article turn three serve.","maxScore":61,"minScore":30,"description":"Home fight list prepare improve civil can very. Culture nice picture ask garden.\nHeart what south. Whether loss down himself. Defense agreement store attention son expect.","estimatedTime":"6 weeks","previewFileId":"97c35821-c20c-4442-85b0-b8699cdff27c","createdByUserId":"02eb173e-ea6d-4f79-bfb0-366a7e618b38"}'

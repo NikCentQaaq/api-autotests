@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjU1LjQ0NDI5MyIsInVzZXJfaWQiOiIxODMzMDgzOS03ZjE1LTRjZDctOTU3Yy0yN2I3YThjNzVhZDkifQ.vEObJIBEPY1lZpFY7pZGjHqILQ2B2EeNlPgtAhRNFio' \
+  -H 'content-length: 195' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Enjoy analysis all.","courseId":"e730b86c-e32c-46fe-9572-7ae89cdabda5","maxScore":83,"minScore":17,"orderIndex":92,"description":"Matter alone guess general.","estimatedTime":"5 weeks"}'

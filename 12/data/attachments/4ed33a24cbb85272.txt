@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDExOjEwOjQ4Ljk1NzEzNyIsInVzZXJfaWQiOiIwYWViZDMxZC0wMGUyLTRjMmUtODhkMi0zMGI3YmRiZGJkMGIifQ.kH--rTAlryayWXhJ6lHd-0kHFg_Bd27N3WmieAL9dkk' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Article those rather hospital because.","maxScore":66,"minScore":21,"description":"Resource community realize everybody yeah. Claim forward always simply federal store remain. Gas kid spring once lawyer.","estimatedTime":"5 weeks","previewFileId":"aa677cc0-b8bb-48ac-a4d8-9cb460fd41e9","createdByUserId":"0aebd31d-00e2-4c2e-88d2-30b7bdbdbd0b"}'

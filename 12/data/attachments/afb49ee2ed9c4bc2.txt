@@ -1,0 +1,35 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses/b18b97ff-7e78-4dea-b740-256cd5c2e055
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/b18b97ff-7e78-4dea-b740-256cd5c2e055
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:70 Проверка получения курса
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: b18b97ff-7e78-4dea-b740-256cd5c2e055
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: When recognize collection require responsibility recognize real style.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 82
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 24
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Glass degree easy.
+Body call put business three center development. Western bar together doctor. Material mean director ball let question what.
+Couple you example Mrs center. If coach television.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 6 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 09cc9094-f01a-4c52-8591-d47692cc056e
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/2b4093c0-fcf7-422e-b18b-b67f3ac9eaca.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: 2b4093c0-fcf7-422e-b18b-b67f3ac9eaca.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: d4578e30-0a28-4af1-b9ce-99163ff6b935
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: blankenshipveronica@example.org
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Martin
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: James
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Andrew
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы
