@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/bd6b66f8-720e-43b2-9501-11efb864ee58' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQyLjc1MzMxNyIsInVzZXJfaWQiOiI4OGNmNzhkNi0wNzdiLTQ4MDctOGQwMi1mMDcwYjAxMjIwODEifQ.DeXSrVvnGW69gGRLQx1ppia7RYErgjtGhlNIANUR7Zg' \
+  -H 'content-length: 202' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":66,"minScore":13,"description":"Matter gas third each find my. Ground relationship game available. Few factor any chair recognize election.\nSpeech economic fund.","estimatedTime":"9 weeks"}'

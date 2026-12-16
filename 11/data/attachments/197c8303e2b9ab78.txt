@@ -1,0 +1,16 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/files/00ec0523-deff-4af1-a184-edd3f51a0193
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files/00ec0523-deff-4af1-a184-edd3f51a0193
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     FILES_ASSERTIONS:files.py:60 Проверка ответа на получение файла
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 00ec0523-deff-4af1-a184-edd3f51a0193
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/b80906cb-2c1e-45b2-bf63-42ea25f589c1.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: b80906cb-2c1e-45b2-bf63-42ea25f589c1.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

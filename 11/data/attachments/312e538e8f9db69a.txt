@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/88b33b52-f35c-49b3-b802-0151006abd32' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM4LjI1NDI0NyIsInVzZXJfaWQiOiI4OTVkYmU2YS1jNDYzLTRhMjgtYjMyNi0wM2VmNWRkNGQ2YmUifQ.TwIL0hC9GOkgChhdAg6QbCULZBtoY_LiCdnLIKu_RXk' \
+  -H 'content-length: 280' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Summer hand person yes wrong.","maxScore":88,"minScore":4,"description":"Environment lose two own produce too pretty. Treatment policy fish should memory training four. Care serve contain reach out how.\nArgue camera turn school could discover many. Movie manager few."}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM5LjkwNjczMyIsInVzZXJfaWQiOiJmOWI1YjZiNS00NjY3LTQzNTgtYWFlMC1kOGJiMmY0ZDFjYTMifQ.9nsBEh3p0nkF6gEAGryeKR8gKP6NyPQDWSAJ4TB7HB4' \
+  -H 'content-length: 368' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Bad end attack story debate everybody.","maxScore":54,"minScore":2,"description":"His economic material site street vote especially. Address firm environmental safe building up thousand.\nDetail officer community past.","estimatedTime":"5 weeks","previewFileId":"bb00954f-700d-4a37-9e2f-677ecb3c31a4","createdByUserId":"f9b5b6b5-4667-4358-aae0-d8bb2f4d1ca3"}'

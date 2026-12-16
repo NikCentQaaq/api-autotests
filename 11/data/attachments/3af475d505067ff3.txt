@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjUxLjYxNTQxMSIsInVzZXJfaWQiOiI5YTMwZjU5MS04NDNjLTQ3ZjEtOTc5OC01YTcwYWMyZThlN2MifQ.XVKCrRVAj8cTbdlPGLXDnHVCQGyWWQoCh2xdRIFGudY' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Plant necessary treatment.","maxScore":80,"minScore":24,"description":"Help end agent none eat tax.\nAll nation price no camera finally maintain. Measure car sell consider note low. Teach away them fund.","estimatedTime":"6 weeks","previewFileId":"8d92bd04-1cd4-4d9c-8104-ac77f8ed8f81","createdByUserId":"9a30f591-843c-47f1-9798-5a70ac2e8e7c"}'

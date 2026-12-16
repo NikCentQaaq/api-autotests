@@ -1,0 +1,35 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses?userId=c811092e-7516-417c-894c-2e4b05ee3fa5
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses?userId=c811092e-7516-417c-894c-2e4b05ee3fa5
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:126 Проверка получения списка курсов
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина courses равна 1
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: dd38d565-2619-4a90-a5c6-88c3b1f9b704
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Similar green whatever best.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 57
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 24
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Meet clear around agreement Republican. And movement focus serve world decision budget.
+Over main dark thing.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 6 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 0689c6f4-df6d-4638-a7cb-c05c1cc0586e
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/684948cf-3b11-47aa-a0ae-b3116e40086a.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: 684948cf-3b11-47aa-a0ae-b3116e40086a.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: c811092e-7516-417c-894c-2e4b05ee3fa5
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: mcmahonkeith@example.com
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Bishop
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Tricia
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Kristy
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

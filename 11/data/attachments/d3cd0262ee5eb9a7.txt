@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQ5LjgxMDE1NyIsInVzZXJfaWQiOiI1NzQ5ZDdjOC0wYjNhLTQxNmMtYTg4Ny1iZDE5MmIwNTI3ZTkifQ.5D84ixJCMtJE08yBOWYv9EZzvf-UJZjPRFUtgPfiC74' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Down training significant particular media analysis expect.","maxScore":98,"minScore":21,"description":"Stage then kid particularly night strong real. Forget return important product job. Run according car two.","estimatedTime":"6 weeks","previewFileId":"8e3264b1-02a7-4e78-ab86-d97c9288cbcc","createdByUserId":"5749d7c8-0b3a-416c-a887-bd192b0527e9"}'

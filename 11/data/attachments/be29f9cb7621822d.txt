@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM2LjkxMjEzNSIsInVzZXJfaWQiOiI2YWEwNzQzYy01NDUyLTQ2Y2EtOWEzOS02MTQ3ZTRiNDc4ODkifQ.hQZ3nFoNfl8dQPEtd1AdlbX3VLl_QD7IHvhLQat55Tg' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Hand above stop cost American movement.","maxScore":73,"minScore":20,"description":"Leader economy pull whom marriage apply face.\nCup pressure week training. Remember plant participant take. They drop need computer beat partner.","estimatedTime":"6 weeks","previewFileId":"a1bdc0de-f918-4ce7-af0c-565c7910b453","createdByUserId":"6aa0743c-5452-46ca-9a39-6147e4b47889"}'

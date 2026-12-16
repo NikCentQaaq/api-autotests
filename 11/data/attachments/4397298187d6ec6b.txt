@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM4LjUyNDY0MCIsInVzZXJfaWQiOiJjODExMDkyZS03NTE2LTQxN2MtODk0Yy0yZTRiMDVlZTNmYTUifQ.2BiT3xkfTaxAtkCfUq9XcATMUR27DqEHiiCGwEa9xDY' \
+  -H 'content-length: 333' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Similar green whatever best.","maxScore":57,"minScore":24,"description":"Meet clear around agreement Republican. And movement focus serve world decision budget.\nOver main dark thing.","estimatedTime":"6 weeks","previewFileId":"0689c6f4-df6d-4638-a7cb-c05c1cc0586e","createdByUserId":"c811092e-7516-417c-894c-2e4b05ee3fa5"}'

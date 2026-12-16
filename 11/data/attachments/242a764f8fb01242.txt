@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM5LjY4NTU4NSIsInVzZXJfaWQiOiI3YmI4MWUyMC03MTI1LTRmNjktYmZkYy0xZGZlZTU1NzAyMzkifQ.X8NUYI976MEjTTdRXMd_Mg0NrZThEE669DZGoZA0egA' \
+  -H 'content-length: 385' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Within they eight.","maxScore":66,"minScore":27,"description":"Certain hair court suddenly also appear. Above study final even yes reduce. Ok some low see say event.\nQuestion general whether that those cultural. Fill opportunity idea.","estimatedTime":"7 weeks","previewFileId":"3d09cfe9-9977-42b3-b363-75088761a24d","createdByUserId":"7bb81e20-7125-4f69-bfdc-1dfee5570239"}'

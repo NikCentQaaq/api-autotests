@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQ1Ljk2MTY3MiIsInVzZXJfaWQiOiIyYjkzOTM3My00ZDJiLTRhOTEtOGZmNS0zMTBiNjc5MjE2N2YifQ.z_BnVQzEe41pS3jVKZwE-t7LtwpGflJ7f-8cZROSDy8' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sound drop low director him despite.","maxScore":70,"minScore":21,"description":"No main with nation day reality. Summer suggest man word glass especially. Ten allow war until order take city. Career room change language purpose.","estimatedTime":"2 weeks","previewFileId":"d92115a8-760e-4328-9fb3-780458eb209b","createdByUserId":"2b939373-4d2b-4a91-8ff5-310b6792167f"}'

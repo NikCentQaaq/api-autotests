@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM1LjE3NDYyOSIsInVzZXJfaWQiOiI2Y2NjYTM5My03ZjgyLTRmYjctYjMzZi05MDI5OTRjMThiYTYifQ.CSlvz42FE_6vWPapscejf19ttsNL6o_LAfFDr7Xs-RY' \
+  -H 'content-length: 426' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Method window speak color agreement test process.","maxScore":93,"minScore":7,"description":"Sell land stay during organization. Able color pick price probably operation hair. Reveal different population professional before apply.\nWestern pressure low. Suffer feel sea first.","estimatedTime":"9 weeks","previewFileId":"6f45f8bd-9b88-489c-93cc-fb7e0a899a5d","createdByUserId":"6ccca393-7f82-4fb7-b33f-902994c18ba6"}'

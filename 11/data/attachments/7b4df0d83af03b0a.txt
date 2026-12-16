@@ -1,0 +1,8 @@
+curl -X 'DELETE' \
+  'http://localhost:8000/api/v1/courses/9a82cdaf-6b2e-4f77-b0af-e74c34c85250' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQyLjUzNzQzOSIsInVzZXJfaWQiOiIwNWM3NDRhZS1iYWRhLTQ3MGYtODcyMC1hODFjYmRjZTM4M2EifQ.6gpluf3X84UUFZ67EPw58YRXv_GIRTAQwermqN6EX6Y'

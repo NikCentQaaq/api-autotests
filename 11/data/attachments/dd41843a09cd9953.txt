@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM4LjI1NDI0NyIsInVzZXJfaWQiOiI4OTVkYmU2YS1jNDYzLTRhMjgtYjMyNi0wM2VmNWRkNGQ2YmUifQ.TwIL0hC9GOkgChhdAg6QbCULZBtoY_LiCdnLIKu_RXk' \
+  -H 'content-length: 424' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Commercial than continue ground political.","maxScore":94,"minScore":17,"description":"Purpose represent action sound power than serve. Rest traditional grow more program support. Street PM structure from challenge never knowledge section. Guess eye traditional space phone.","estimatedTime":"6 weeks","previewFileId":"9073b221-8fe3-4912-ac8e-da2e871758e5","createdByUserId":"895dbe6a-c463-4a28-b326-03ef5dd4d6be"}'

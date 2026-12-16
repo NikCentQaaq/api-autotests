@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQxLjM2MjU1NyIsInVzZXJfaWQiOiIwODgwOTJjMy0yNmRmLTQ4YmYtYjI0Yi03YThkNTNiOWRhMGEifQ.d4iKQ9J443zfwTLilR3HvBu-2IqXnZbvhdsx9zDEreM' \
+  -H 'content-length: 413' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nor magazine tax accept red drug reflect.","maxScore":59,"minScore":20,"description":"Tax study free already cultural. Example actually bit because.\nPerhaps success bad need explain wife. Half manage finish.\nStaff federal group too. Bill keep room economy star.","estimatedTime":"9 weeks","previewFileId":"beee7161-c7e6-4834-8d5e-091ccbf890a2","createdByUserId":"088092c3-26df-48bf-b24b-7a8d53b9da0a"}'

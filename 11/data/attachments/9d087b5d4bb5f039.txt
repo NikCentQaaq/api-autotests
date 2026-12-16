@@ -1,0 +1,21 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:24 Проверка ответа на создание курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Hand above stop cost American movement.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 73
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 20
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Leader economy pull whom marriage apply face.
+Cup pressure week training. Remember plant participant take. They drop need computer beat partner.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 6 weeks
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "preview_file_id". Ожидаемое: a1bdc0de-f918-4ce7-af0c-565c7910b453
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "created_by_user_id". Ожидаемое: 6aa0743c-5452-46ca-9a39-6147e4b47889
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQ0LjU1ODU5MCIsInVzZXJfaWQiOiJmMmY4NWU4Ni0yNDZkLTQ0NWUtYWNhNi1lNGIxOWViZjU3ZjIifQ.jqr0FaRlMAjM3tLVdY-CQBwnPiDRcg931LHlYU8oRiE' \
+  -H 'content-length: 380' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Thought pay myself day.","maxScore":63,"minScore":14,"description":"Line example pay fall cost sister improve some.\nThese light whole lay later nature. Million better still not everyone.\nRole before but machine. My trouble than.","estimatedTime":"1 weeks","previewFileId":"b3b5f1c1-f408-4d1a-9928-2d92cceeaeff","createdByUserId":"f2f85e86-246d-445e-aca6-e4b19ebf57f2"}'

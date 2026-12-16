@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/267eb279-45a4-4100-8c72-e82370a797c8' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQzLjkxMjYxOSIsInVzZXJfaWQiOiIxNTdlODc5Yi03NjE0LTRmMDMtYTMwYS04MGQ2NzEzZDY3NDQifQ.XCSe6YiE327TGAwoBDNVxSqgT8tRFNTvoWxcxB27U6U' \
+  -H 'content-length: 228' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Skin character task weight skin Mrs.","minScore":25,"description":"Present up far past apply style. Whose around door within cup bar reason. Mind environment generation then stage professor.","estimatedTime":"3 weeks"}'

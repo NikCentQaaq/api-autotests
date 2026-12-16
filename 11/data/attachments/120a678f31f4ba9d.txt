@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQzLjkxMjYxOSIsInVzZXJfaWQiOiIxNTdlODc5Yi03NjE0LTRmMDMtYTMwYS04MGQ2NzEzZDY3NDQifQ.XCSe6YiE327TGAwoBDNVxSqgT8tRFNTvoWxcxB27U6U' \
+  -H 'content-length: 340' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Minute marriage likely federal know.","maxScore":99,"minScore":30,"description":"Raise Mrs effort end. Learn health see edge sing great story organization. Its investment talk work American.","estimatedTime":"4 weeks","previewFileId":"123139ed-5297-466f-a214-c790ae26fc15","createdByUserId":"157e879b-7614-4f03-a30a-80d6713d6744"}'

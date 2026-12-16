@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/11db455f-7666-4781-b221-c65671a9afcf' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQxLjE0NjUwMiIsInVzZXJfaWQiOiJiNzFmMWRhYy00ZjQyLTRlNTItYTE2ZC1hMzYzZWFhZGI4NWQifQ.eMNtJyEnlQTrnF9sL-ciLRWQpacFv2BJsKKFCjnYju8' \
+  -H 'content-length: 182' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Term wrong kitchen thank contain policy stay.","description":"Let home until success bank majority. Seek hope hour ready. Development western life fly hospital night law."}'

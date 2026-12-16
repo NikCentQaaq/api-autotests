@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/80a65167-3059-4f5a-920e-4ea22e67c08e' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjUwLjQ4NTE2OSIsInVzZXJfaWQiOiI4MGE2NTE2Ny0zMDU5LTRmNWEtOTIwZS00ZWEyMmU2N2MwOGUifQ.thlBXl_YXB9M6EhliUleAroEabBpxuTbQtNpnA2cQzk' \
+  -H 'content-length: 20' \
+  -H 'content-type: application/json' \
+  -d '{"lastName":"Mills"}'

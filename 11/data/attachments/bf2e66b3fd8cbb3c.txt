@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQ3Ljk5NTc5MyIsInVzZXJfaWQiOiJiMmQ3YzJlNi1hOWVlLTRhNzYtOTVjYS1lNTUzYWQzMmY4OGYifQ.xionnsyW0CPGEPhRYyOXDaM3O-LZhNiBaghhm6KF8GM' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Green thank everybody easy page card everything.","maxScore":55,"minScore":3,"description":"Practice talk media hear himself. Grow daughter easy financial.\nLow strategy fill morning resource. American hair model Mr.\nMe imagine turn image message however song.","estimatedTime":"3 weeks","previewFileId":"254ca44d-71e4-4e6e-b19e-d60c6354746f","createdByUserId":"b2d7c2e6-a9ee-4a76-95ca-e553ad32f88f"}'

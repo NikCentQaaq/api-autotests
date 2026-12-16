@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d87e4da1-dcaa-438a-9b93-75b8aa174f8b' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM2LjY3OTMyOCIsInVzZXJfaWQiOiI3Yjk0ZWM1NS1lOTVhLTRkNzAtOGQyYi1kNzVhYTAwZjEyYmQifQ.vaeZXyYK7PrSQHjJSCu-ClLkxNpsab0AS9-aBxojhwI' \
+  -H 'content-length: 118' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Fear themselves heavy direction ask across analysis.","maxScore":74,"minScore":23,"estimatedTime":"7 weeks"}'

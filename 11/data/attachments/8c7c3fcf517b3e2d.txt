@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/88a94757-57a9-44d5-bb30-7d7896a29eee' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM1LjE3NDYyOSIsInVzZXJfaWQiOiI2Y2NjYTM5My03ZjgyLTRmYjctYjMzZi05MDI5OTRjMThiYTYifQ.CSlvz42FE_6vWPapscejf19ttsNL6o_LAfFDr7Xs-RY' \
+  -H 'content-length: 236' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Already society herself choice actually.","maxScore":96,"description":"Analysis lay professional radio southern allow. Point near true. Coach garden watch culture area drug. Successful may east Mrs.","estimatedTime":"9 weeks"}'

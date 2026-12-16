@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjM2LjY3OTMyOCIsInVzZXJfaWQiOiI3Yjk0ZWM1NS1lOTVhLTRkNzAtOGQyYi1kNzVhYTAwZjEyYmQifQ.vaeZXyYK7PrSQHjJSCu-ClLkxNpsab0AS9-aBxojhwI' \
+  -H 'content-length: 372' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Chair station themselves item every less rise.","maxScore":56,"minScore":24,"description":"What four impact apply traditional level. Much former team build order should southern. Money when rule cell improve myself doctor.","estimatedTime":"2 weeks","previewFileId":"0140cb10-77fc-4e8a-be3a-01b469ce57ea","createdByUserId":"7b94ec55-e95a-4d70-8d2b-d75aa00f12bd"}'

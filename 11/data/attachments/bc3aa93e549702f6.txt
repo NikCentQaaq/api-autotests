@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDEwOjU5OjQxLjE0NjUwMiIsInVzZXJfaWQiOiJiNzFmMWRhYy00ZjQyLTRlNTItYTE2ZC1hMzYzZWFhZGI4NWQifQ.eMNtJyEnlQTrnF9sL-ciLRWQpacFv2BJsKKFCjnYju8' \
+  -H 'content-length: 433' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Letter stop recent morning hospital activity high.","maxScore":92,"minScore":5,"description":"Cup along claim view.\nRequire lawyer former. Site anyone lead international decide big author foreign. You sister other lay he any growth.\nOutside apply light then during she yard pretty.","estimatedTime":"7 weeks","previewFileId":"ce55bfaf-44ba-4d40-bf51-b62bf6cf70bc","createdByUserId":"b71f1dac-4f42-4e52-a16d-a363eaadb85d"}'
