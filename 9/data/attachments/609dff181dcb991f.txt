@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/4ca1ecef-3f00-49fa-9050-3c2a055a0fc7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE2LjQxMjI3MiIsInVzZXJfaWQiOiIwZmJlZWRkYy01OTJiLTRlNzEtOGQxYy04YzZhNGIyMGNhMWQifQ.8b7tSOgJOtInGuUygVXMZWqq0KHVkvSM_vdXC7BwQ1Q' \
+  -H 'content-length: 254' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":58,"minScore":18,"description":"Article some collection. In store child bill business. Expert into reveal provide still.\nSomething while so information do listen. Technology capital responsibility move scene skin.","estimatedTime":"3 weeks"}'

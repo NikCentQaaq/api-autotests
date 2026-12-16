@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjExLjEyOTI3NCIsInVzZXJfaWQiOiJmOTBmYzc2YS1hNmE4LTQxODgtYTJiNy05YzZiYmQ2ZGNkYzEifQ.dYN5tqWK6oA47XUrcrdPdv2R-DI9BcHGRVOM98eFXQU' \
+  -H 'content-length: 362' \
+  -H 'content-type: application/json' \
+  -d '{"title":"According drive street care response.","maxScore":84,"minScore":3,"description":"List either fear speak. Allow form thing policy science door.\nCup able sing occur behavior. Everyone rather exactly present thank.","estimatedTime":"5 weeks","previewFileId":"be42b527-c63e-4f45-a642-9e12b8ed0363","createdByUserId":"f90fc76a-a6a8-4188-a2b7-9c6bbd6dcdc1"}'

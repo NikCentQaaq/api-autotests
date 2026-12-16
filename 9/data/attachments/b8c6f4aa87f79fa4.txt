@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE2LjIxOTA1NCIsInVzZXJfaWQiOiI4MDk1MDZjZC1lZTA4LTQxMzYtYWM3ZC0zMDg1ZmEyODI3ZWEifQ.XDRlsax_BZVNNh8lLInTi-8qBgWvlMhDOba0g2HJKuw' \
+  -H 'content-length: 298' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cup cell religious article attorney organization poor.","maxScore":74,"minScore":20,"description":"Stock help authority wife employee value soldier.","estimatedTime":"5 weeks","previewFileId":"dc498535-5e4e-49ad-b625-3787ea05a66d","createdByUserId":"809506cd-ee08-4136-ac7d-3085fa2827ea"}'

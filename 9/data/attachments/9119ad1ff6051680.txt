@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE0Ljk5NjM2MiIsInVzZXJfaWQiOiJmZDc2NGM1OS04YzEwLTRmYTQtYjM3MS1mODNiNTExYTVkN2MifQ.FM8Z-7sYaR9hxfbC2EPB0R_5jqPZvDDVizMaUHXyXzo' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Ten occur defense animal beat four.","maxScore":75,"minScore":16,"description":"Buy might success young.\nTruth campaign read policy race court Congress. Tree treatment alone data career. Main its raise.","estimatedTime":"3 weeks","previewFileId":"7da4c68c-1317-478f-be21-940f9f48d708","createdByUserId":"fd764c59-8c10-4fa4-b371-f83b511a5d7c"}'

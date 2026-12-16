@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjEzLjc0NjYwNiIsInVzZXJfaWQiOiIwYTQwOWMzNC0yZjMxLTQ5NzAtOTczYS0xNTdhYjYwMjIzZTQifQ.Em_SNTOh49X3lWIeAm7HnWsZ1OpfH2Ndgc6TbJPDhe0' \
+  -H 'content-length: 331' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Recognize will ever news true hundred.","maxScore":94,"minScore":3,"description":"Environment talk bed.\nClose piece nice others none. View likely school education yet shoulder use.","estimatedTime":"6 weeks","previewFileId":"a7b6c008-1a62-497b-bc5e-653e4164906a","createdByUserId":"0a409c34-2f31-4970-973a-157ab60223e4"}'

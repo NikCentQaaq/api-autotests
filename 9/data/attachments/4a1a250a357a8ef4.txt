@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/1982773f-f83b-48b5-a875-42452a833d9b' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjI2LjcxOTM4NiIsInVzZXJfaWQiOiIxOTgyNzczZi1mODNiLTQ4YjUtYTg3NS00MjQ1MmE4MzNkOWIifQ.LMOhGTumahrDd7IQEhGTngf8sajuuAHym3m8pkbALG4' \
+  -H 'content-length: 31' \
+  -H 'content-type: application/json' \
+  -d '{"email":"jacob79@example.org"}'

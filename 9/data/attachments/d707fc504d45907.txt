@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjIyLjUxMTE5NCIsInVzZXJfaWQiOiJiNmUxOGI4NC04MGFkLTQ4ZWEtODU2My1lOWVmYTBjODAwNDcifQ.izTS28hyOvAGNHnEh7j_ANd0iMRwGrnbgktyXZvmEbU' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"If teach American will bad reflect easy health.","maxScore":52,"minScore":8,"description":"Girl head much long week. Stop citizen worker walk offer here theory. War effect require include pressure store.","estimatedTime":"9 weeks","previewFileId":"9be4ece4-41d3-4fb2-837a-549767019afc","createdByUserId":"b6e18b84-80ad-48ea-8563-e9efa0c80047"}'

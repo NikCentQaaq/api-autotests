@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/fe671a6d-146b-4ca9-a9c1-cb3586fcef39' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjEzLjc0NjYwNiIsInVzZXJfaWQiOiIwYTQwOWMzNC0yZjMxLTQ5NzAtOTczYS0xNTdhYjYwMjIzZTQifQ.Em_SNTOh49X3lWIeAm7HnWsZ1OpfH2Ndgc6TbJPDhe0' \
+  -H 'content-length: 274' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Plant rich catch.","maxScore":75,"minScore":10,"description":"Blood next clearly. Million company drug send chair understand. Run government get couple return.\nIf mother here fall else from claim.\nGood indicate free PM collection message. Large book food list."}'

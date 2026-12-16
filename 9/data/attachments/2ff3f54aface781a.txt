@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE5LjE0Mzg4OSIsInVzZXJfaWQiOiI0YmNkNTA3ZC1mZDkwLTRkYmMtYmE0My01ZWE5MGRmOWNmNDgifQ.6voUd4u6y3ANWGFePb35vkPTI6OsxfBpr8v0GAdJd4U' \
+  -H 'content-length: 420' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Speech though field lawyer hospital time opportunity important.","maxScore":80,"minScore":7,"description":"Reflect doctor poor toward sing during. Set color along claim international.\nOfficer skin trial during space administration. Score study send gas help area would.","estimatedTime":"7 weeks","previewFileId":"b2833d30-a610-4400-aed1-ae43bee661de","createdByUserId":"4bcd507d-fd90-4dbc-ba43-5ea90df9cf48"}'

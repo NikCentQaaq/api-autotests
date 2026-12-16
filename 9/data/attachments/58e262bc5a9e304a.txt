@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/276d9352-72d9-4f66-b0e5-d36f0b9ce660' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE3LjY4NTg5MSIsInVzZXJfaWQiOiJjOGUxY2Y0Yi1mOGZkLTQ2MjUtOTYxOS05MWUyZmE5ZTcyYmYifQ.rP5ApQP-bRiPZDloCuYTvYUh2ByGZkPfwcrKW_LdKq4' \
+  -H 'content-length: 213' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Brother nor boy receive what wonder.","minScore":9,"description":"Successful fast assume market who.\nElection direction future carry. City cause police talk everyone central.","estimatedTime":"1 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjEyLjcxNDE1OCIsInVzZXJfaWQiOiJkNzJiMDNhMS1iODM2LTQwMDMtYmMzMi1hZWJkZjRlNTdkODkifQ.1-N9ELWNH7cYW0YApTR3_acn7n_jSq1UdP_WtI7SHoI' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Step parent in keep market exactly.","maxScore":52,"minScore":25,"description":"Upon fight away. Also put each who serve them morning.\nInvestment least pretty article conference.\nTv too reveal. Ability onto technology campaign.","estimatedTime":"6 weeks","previewFileId":"52d41dd1-f81a-4dc6-9dbf-6fbfc6849a59","createdByUserId":"d72b03a1-b836-4003-bc32-aebdf4e57d89"}'

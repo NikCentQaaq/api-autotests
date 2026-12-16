@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/5ea6baed-b2c4-4dfe-b137-e9b42ce71878' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE1LjE4ODY1NiIsInVzZXJfaWQiOiI1Nzg5ZDJjNS0wMThiLTQzMTEtYTk1Ny0wM2I1ZTc0YTExODAifQ.8Il-emVrK0XuJ1wWMKGYXIoP7h2ngo3akUh3NDtUd2A' \
+  -H 'content-length: 251' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Somebody there recent home system.","maxScore":75,"minScore":20,"description":"Professor fear year anyone evidence design. Prepare continue often land easy politics. Concern buy scientist true company free expert.","estimatedTime":"1 weeks"}'

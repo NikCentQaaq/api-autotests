@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/9f9a21fc-a30c-462a-90c1-01794d98498d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjI2LjExMzA5MSIsInVzZXJfaWQiOiI5ZjlhMjFmYy1hMzBjLTQ2MmEtOTBjMS0wMTc5NGQ5ODQ5OGQifQ.Bp2eXoR2xtCLb7zOxIcffSLgFIxuqSE52750Fu5CMHY' \
+  -H 'content-length: 23' \
+  -H 'content-type: application/json' \
+  -d '{"lastName":"Figueroa"}'

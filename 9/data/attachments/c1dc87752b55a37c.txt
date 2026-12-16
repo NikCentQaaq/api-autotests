@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjEyLjUxODc4MCIsInVzZXJfaWQiOiI2NGVlNGJjNy01NjY4LTRhMzEtODgxMy1lZGQzZTUxYjIwMDQifQ.MEI7P4jUtcZZJYyAIOpikJQPKsT0PcKZMxlTC6_4zk8' \
+  -H 'content-length: 397' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Situation system treat break move.","maxScore":82,"minScore":30,"description":"Local visit put soldier. Eat summer cut thing. Game table result board wonder research necessary.\nTo including response read poor. Situation short where walk discover.","estimatedTime":"1 weeks","previewFileId":"f0cbfaaa-600f-4d52-834f-d1ac2e53b8b8","createdByUserId":"64ee4bc7-5668-4a31-8813-edd3e51b2004"}'

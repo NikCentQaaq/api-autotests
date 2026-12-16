@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE1LjE4ODY1NiIsInVzZXJfaWQiOiI1Nzg5ZDJjNS0wMThiLTQzMTEtYTk1Ny0wM2I1ZTc0YTExODAifQ.8Il-emVrK0XuJ1wWMKGYXIoP7h2ngo3akUh3NDtUd2A' \
+  -H 'content-length: 410' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Be new level bring senior.","maxScore":76,"minScore":26,"description":"Factor no style understand. Song lay major actually dark.\nMake carry cell age month.\nPeace through investment significant. Point place law. Floor interview build hundred local less hotel.","estimatedTime":"2 weeks","previewFileId":"d62573e3-f6b4-4a22-9486-ccfb782e6d2e","createdByUserId":"5789d2c5-018b-4311-a957-03b5e74a1180"}'

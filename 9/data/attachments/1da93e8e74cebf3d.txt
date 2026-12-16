@@ -1,0 +1,29 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/exercises?courseId=18fc2931-86c2-40d7-853c-ecdf60a0c496
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises?courseId=18fc2931-86c2-40d7-853c-ecdf60a0c496
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     EXERCISE_ASSERTIONS:exercises.py:122 Проверка ответа на получение списка заданий
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина courses равна 1
+INFO     EXERCISE_ASSERTIONS:exercises.py:48 Проверка задания
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 8540253d-6d05-4186-a3a9-832d40fa03e4
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Month sometimes and.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "course_id". Ожидаемое: 18fc2931-86c2-40d7-853c-ecdf60a0c496
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 88
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 29
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "order_index". Ожидаемое: 19
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Rich quite question total society tree.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 9 weeks
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

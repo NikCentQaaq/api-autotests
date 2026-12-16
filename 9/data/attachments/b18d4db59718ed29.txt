@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/683404a7-5fac-4af8-a51d-0d4dfa3cb930' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjExLjMyNjg1MSIsInVzZXJfaWQiOiIzMWU1MTNkNS0wNzg4LTQ4OGQtODM4OS1iZWVjMDIyNjdjYmEifQ.MopwnSuq06RVA3dhfLP2sevqVXc4Ce5zxyptBt3eZfI' \
+  -H 'content-length: 295' \
+  -H 'content-type: application/json' \
+  -d '{"title":"That section floor family trip relationship hour.","maxScore":96,"description":"Sit particularly return. Glass price game front dog truth everyone. Ready certainly worker city.\nWhich list amount individual best Mrs. Left decide contain part audience draw.","estimatedTime":"10 weeks"}'

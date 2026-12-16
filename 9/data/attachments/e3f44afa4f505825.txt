@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE5LjM1MTM1NCIsInVzZXJfaWQiOiI2ZTQ5YjQzOC00MjYwLTQ3ZDEtYjQ3NC05YzM1ZDFkODk5YWMifQ.a1kW5EIppSfKAjguLTKUzTtMFahYXmo0CFRRfnSmZvo' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"What president prove card arrive.","maxScore":54,"minScore":19,"description":"Wonder defense before describe.\nTree enter wife fish. Attack security organization. About idea husband according follow compare north.","estimatedTime":"5 weeks","previewFileId":"41ba4a8c-6ecc-4e98-8732-c42451db7c74","createdByUserId":"6e49b438-4260-47d1-b474-9c35d1d899ac"}'

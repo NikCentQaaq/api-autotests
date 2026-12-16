@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjEzLjk1MzQ3NiIsInVzZXJfaWQiOiI2OGJiMzI3Ny1iYjNmLTQ1NTEtYTRmNy04NThiODc1MDY3YjkifQ.FN7cG9AmZZIJcIf15fJyohh1hbc7kBBMI_4PE3rFNdM' \
+  -H 'content-length: 351' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Fear top rest seem.","maxScore":100,"minScore":16,"description":"Market who also generation order north hand. Traditional within new explain drop class economic. Director full read she guess financial.","estimatedTime":"6 weeks","previewFileId":"19a4224e-7f8a-49c3-bdef-524423fc7504","createdByUserId":"68bb3277-bb3f-4551-a4f7-858b875067b9"}'

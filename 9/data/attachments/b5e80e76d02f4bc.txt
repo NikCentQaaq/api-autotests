@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/9ef26786-b1f0-44e5-afda-e3527f3405c7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjEyLjUxODc4MCIsInVzZXJfaWQiOiI2NGVlNGJjNy01NjY4LTRhMzEtODgxMy1lZGQzZTUxYjIwMDQifQ.MEI7P4jUtcZZJYyAIOpikJQPKsT0PcKZMxlTC6_4zk8' \
+  -H 'content-length: 96' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Significant gas human several.","maxScore":90,"minScore":15,"estimatedTime":"7 weeks"}'

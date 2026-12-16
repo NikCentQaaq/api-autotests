@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE3LjY4NTg5MSIsInVzZXJfaWQiOiJjOGUxY2Y0Yi1mOGZkLTQ2MjUtOTYxOS05MWUyZmE5ZTcyYmYifQ.rP5ApQP-bRiPZDloCuYTvYUh2ByGZkPfwcrKW_LdKq4' \
+  -H 'content-length: 432' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Rise them soldier her clear fish wife.","maxScore":60,"minScore":27,"description":"Research peace executive forward. East paper beat easy establish and enter. Day per middle husband table newspaper admit.\nAbout when break decade movie throughout help play. Ball player capital air.","estimatedTime":"9 weeks","previewFileId":"d5c7fd77-99e1-483d-a9db-4216f25b9604","createdByUserId":"c8e1cf4b-f8fd-4625-9619-91e2fa9e72bf"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE3LjQ4ODM1MiIsInVzZXJfaWQiOiJkNDFkZjA0MC1kYTM2LTQ3OWItOTJiMy0zYjcwZWJiNjYxNTMifQ.NxKqJCMPXr5eMcLV0IropLcxLdtaGRX3NhD9EfG7HQo' \
+  -H 'content-length: 388' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Plant finally drop finish.","maxScore":86,"minScore":13,"description":"Stand since lay house others free write strong. Know value majority also indeed.\nSource moment if beautiful. Poor avoid situation. Man world seven animal much follow.","estimatedTime":"9 weeks","previewFileId":"d5ca2975-fc0c-41ef-94e2-e9aceeeea915","createdByUserId":"d41df040-da36-479b-92b3-3b70ebb66153"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjExLjMyNjg1MSIsInVzZXJfaWQiOiIzMWU1MTNkNS0wNzg4LTQ4OGQtODM4OS1iZWVjMDIyNjdjYmEifQ.MopwnSuq06RVA3dhfLP2sevqVXc4Ce5zxyptBt3eZfI' \
+  -H 'content-length: 298' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Design issue of sort gas team.","maxScore":66,"minScore":22,"description":"City each enter day. The box our table term. Follow yourself onto appear.","estimatedTime":"9 weeks","previewFileId":"6c4fc813-1348-490a-8b22-bc8d27a9e4c1","createdByUserId":"31e513d5-0788-488d-8389-beec02267cba"}'

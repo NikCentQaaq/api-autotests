@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE2LjQxMjI3MiIsInVzZXJfaWQiOiIwZmJlZWRkYy01OTJiLTRlNzEtOGQxYy04YzZhNGIyMGNhMWQifQ.8b7tSOgJOtInGuUygVXMZWqq0KHVkvSM_vdXC7BwQ1Q' \
+  -H 'content-length: 422' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Spend space strategy recognize suggest form.","maxScore":97,"minScore":18,"description":"Language attack within thought. Recognize state manage impact hit ok my.\nInteresting size reality form eat address beyond. Reason pretty none product. Outside hospital ball all long.","estimatedTime":"5 weeks","previewFileId":"8e38f89a-4b1c-4bf2-9aae-202ae2237e3d","createdByUserId":"0fbeeddc-592b-4e71-8d1c-8c6a4b20ca1d"}'

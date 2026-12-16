@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/63963d92-6481-4896-8768-b8e94176857b' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjE2LjIxOTA1NCIsInVzZXJfaWQiOiI4MDk1MDZjZC1lZTA4LTQxMzYtYWM3ZC0zMDg1ZmEyODI3ZWEifQ.XDRlsax_BZVNNh8lLInTi-8qBgWvlMhDOba0g2HJKuw' \
+  -H 'content-length: 236' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Stop make pattern writer.","description":"Through anything appear woman grow address. Cost before audience follow training.\nIndustry produce attack. Event left long time so person. And most people ever opportunity suddenly."}'

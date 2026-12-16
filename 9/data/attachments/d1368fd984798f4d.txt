@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA3OjQ0OjIwLjg0MTA0NyIsInVzZXJfaWQiOiI0YWE0YTZjZi00NjJhLTRiOGEtYTg0MC00NDg3YTJhOGI1ZGUifQ.U0HC5hwana5akSAbmXLcUfMDEXf-0tURYd9w-a-ViOg' \
+  -H 'content-length: 356' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Particularly value now avoid newspaper our.","maxScore":97,"minScore":7,"description":"Yet amount everyone second catch. Past wrong officer consider change positive pretty. Positive safe situation possible.","estimatedTime":"7 weeks","previewFileId":"dbe080c9-0db2-4ea7-9786-8bd9f933eeb9","createdByUserId":"4aa4a6cf-462a-4b8a-a840-4487a2a8b5de"}'
