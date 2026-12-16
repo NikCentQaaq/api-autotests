@@ -22,6 +22,10 @@ from tools.routes import APIRoutes
 @allure.feature(AllureFeature.AUTHENTICATION)
 class TestAuthentication:
 
+    AUTH_URL = f"{APIRoutes.AUTHENTICATION}/login"
+
+
+
     @allure.title('Авторизация с корректными email и паролем')
     @allure.story(AllureStory.LOGIN)
     def test_success_login(
@@ -44,7 +48,9 @@ class TestAuthentication:
 
 
 
-
+    """ --------------------------------------------------------------------------
+                       НЕГАТИВНЫЕ ТЕСТЫ
+    --------------------------------------------------------------------------- """
 
 
     @allure.title('Авторизация с некорректными данными')
@@ -136,7 +142,7 @@ class TestAuthentication:
             missing_field: str,
             auth_client: AuthenticationClient
     ):
-        response = auth_client.post(f"{APIRoutes.AUTHENTICATION}/login", json=request_data)
+        response = auth_client.login_api(request=request_data)
 
         assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
 

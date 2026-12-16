@@ -1,3 +1,5 @@
+from typing import Any
+
 import allure
 from httpx import Response
 
@@ -15,15 +17,25 @@ class AuthenticationClient(APIClient):
 
     @tracker.track_coverage_httpx(f"{APIRoutes.AUTHENTICATION}/login")
     @allure.step('Авторизация пользователя')
-    def login_api(self, request: LoginRequestSchema) -> Response:
+    def login_api(self, request: LoginRequestSchema | dict[str, Any]) -> Response:
         """
         Метод выполняет аутентификацию пользователя.
 
-        :param request: Словарь с email и password.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        Принимает Pydantic-модель или словарь с данными запроса.
+
+        :param request: Модель или словарь с данными пользователя.
+        :return: Ответ от сервера в виде объекта httpx.Response.
         """
 
-        return self.post(f"{APIRoutes.AUTHENTICATION}/login", json=request.model_dump(by_alias=True))
+        # если request= модель, конвертируем в json
+        if isinstance(request, LoginRequestSchema):
+            request_data = request.model_dump(by_alias=True)
+
+        else:
+            request_data = request
+            # Сразу передаем словарь
+
+        return self.post(f"{APIRoutes.AUTHENTICATION}/login", json=request_data)
 
 
 

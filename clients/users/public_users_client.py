@@ -1,3 +1,5 @@
+from typing import Any
+
 import allure
 
 from clients.api_client import APIClient
@@ -16,16 +18,25 @@ class PublicUsersClient(APIClient):
 
     @tracker.track_coverage_httpx(APIRoutes.USERS)
     @allure.step('Создание пользователя')
-    def create_user_api(self, request: CreateUserRequestSchema) -> Response:
+    def create_user_api(self, request: CreateUserRequestSchema | dict[str, Any]) -> Response:
         """
         Метод создает пользователя.
+        Принимает Pydantic-модель или словарь с данными запроса.
 
-        :param request: Словарь с email, password, lastName, firstName, middleName.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Модель или словарь с данными пользователя.
+        :return: Ответ от сервера в виде объекта httpx.Response.
         """
+        # если request= модель, конвертируем в json
+        if isinstance(request, CreateUserRequestSchema):
+            request_data = request.model_dump(by_alias=True)
 
-        return self.post(APIRoutes.USERS, json=request.model_dump(by_alias=True))
-                                                # Конвертируем Модель в json, который вложится в API
+        else:
+            request_data = request
+            # Сразу передаем словарь
+
+
+        return self.post(APIRoutes.USERS, json=request_data)
+
 
 
     def create_user(self, request: CreateUserRequestSchema) -> CreateUserResponseSchema:
