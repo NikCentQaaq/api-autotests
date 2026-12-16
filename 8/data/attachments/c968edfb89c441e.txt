@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQ1LjM0NzAwOSIsInVzZXJfaWQiOiIzMDBmOWJjNS0yNzAyLTRiNWYtYWJkMC1hMWE3MjEwZmE4YzIifQ.aM503dSd1Uf1MYS5FP7Tr0N_us5XMNqbmGfGkh7ssuU' \
+  -H 'content-length: 380' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Stop second century week these season car maybe.","maxScore":68,"minScore":20,"description":"Cost successful manage including. Thing nearly similar fact little live site. Agreement area role day able read. Reach statement another.","estimatedTime":"7 weeks","previewFileId":"948da5a0-2c08-4b37-bff2-e97142f30355","createdByUserId":"300f9bc5-2702-4b5f-abd0-a1a7210fa8c2"}'

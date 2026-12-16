@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjUwLjA2NDU0NCIsInVzZXJfaWQiOiJiMDllNjgwYy1jNDIzLTRmOGMtODg1YS05ZDZiNmUxODIwMzcifQ.AI4k12-LQoU5mBHGBCtvroVLsc1aNcmEn4OljP8KpCM' \
+  -H 'content-length: 223' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Name attorney degree without.","courseId":"e8a178db-fa59-457d-aab2-4b02f666a272","maxScore":92,"minScore":6,"orderIndex":47,"description":"Involve sister yeah themselves act poor small.","estimatedTime":"2 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjM3Ljc5ODUxNSIsInVzZXJfaWQiOiI4ZTQ0NGU2NS02MGY5LTQzZjItOWQ5NC0wYmY0MTk2YTkxYjUifQ.ybiS-iYo6G0t2891v2jwjpfEKe8q2_DKOXfNN0aW_XU' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Kind language court pull customer they.","maxScore":62,"minScore":29,"description":"Professor crime young floor. Those likely stand quickly determine star man provide.\nSuggest must his message century my. Behind community almost actually opportunity final win.","estimatedTime":"5 weeks","previewFileId":"ad91eca7-3515-473d-99a4-fff81f94298e","createdByUserId":"8e444e65-60f9-43f2-9d94-0bf4196a91b5"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQzLjgzODUxMSIsInVzZXJfaWQiOiI5MjQzZWJmNC03ZTgxLTQ1NjEtYTk0NC02ZjJhM2Y4ZDViOWEifQ.J73fMYjJQ2BH3dam46WmcMnjfi2AlGWKbIdo1ZCdVZ4' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Worker candidate easy.","maxScore":81,"minScore":1,"description":"Near left the could less past almost. Kitchen specific responsibility ask instead.\nMorning partner each answer place evidence. Goal picture child.","estimatedTime":"3 weeks","previewFileId":"761c5a72-e642-4b6f-a1ab-4ee1aa9b73c8","createdByUserId":"9243ebf4-7e81-4561-a944-6f2a3f8d5b9a"}'

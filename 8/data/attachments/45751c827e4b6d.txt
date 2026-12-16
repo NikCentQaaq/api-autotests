@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjM4LjAzODAyMSIsInVzZXJfaWQiOiI5YTE5ZjhlZi1lM2U2LTRkM2MtODBkZC0yYjg3NjM2MThkOGUifQ.UcuGEYRUeWC9Er4JyJJd7Q8PT6t1VaQbMwpONN9Dylk' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"No grow although seat easy prove summer.","maxScore":79,"minScore":4,"description":"Nearly subject actually position school. Pick myself sure question free executive. Speech fact why interesting practice eight.","estimatedTime":"8 weeks","previewFileId":"71a00659-c7eb-4929-8e6a-6ad6126339cc","createdByUserId":"9a19f8ef-e3e6-4d3c-80dd-2b8763618d8e"}'

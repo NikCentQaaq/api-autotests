@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/93294fc3-fb28-4988-9525-d1803beb3279' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjM5LjI5ODI0MyIsInVzZXJfaWQiOiI5NDc0MTMzOC0wODRiLTQ2ZDgtOWNiNi1iYTU5MGNkYmFiZmUifQ.eN7nAS4wLBxHJnGjCV5RqbAyNNFMVMLV5Y6GrBjoXTs' \
+  -H 'content-length: 252' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":70,"minScore":24,"description":"Career ground film attorney. Team sport real dinner usually another. Paper country activity.\nEverybody your miss he method expert enough. Feeling order people start natural among.","estimatedTime":"4 weeks"}'

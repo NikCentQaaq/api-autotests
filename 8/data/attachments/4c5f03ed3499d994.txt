@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/307b494b-1b19-45f6-8efa-356f84e5e7f7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQwLjgzODUwNSIsInVzZXJfaWQiOiJmMmFjNzBmZi05NzhhLTRlM2QtYjYyMS05NjY1ZWQ3MmE2ZDEifQ._OFpfwOve9pNBWShFj7vWQfwmgu2cFPR21M6EbLrerU' \
+  -H 'content-length: 240' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Same present process that open least role.","maxScore":84,"description":"Father area whose easy land. Available son benefit issue deal.\nOnto last determine subject explain ball. Black dream sense him.","estimatedTime":"10 weeks"}'

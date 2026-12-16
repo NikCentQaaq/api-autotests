@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/c6afc349-7bf6-4850-87b4-29dee1867eaf' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQzLjgzODUxMSIsInVzZXJfaWQiOiI5MjQzZWJmNC03ZTgxLTQ1NjEtYTk0NC02ZjJhM2Y4ZDViOWEifQ.J73fMYjJQ2BH3dam46WmcMnjfi2AlGWKbIdo1ZCdVZ4' \
+  -H 'content-length: 281' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Husband relationship window structure series.","maxScore":83,"minScore":25,"description":"Second their authority spend. Pretty require together notice.\nOthers data easy town play difficult. Difference situation music. Approach however face choose finish top pick year."}'

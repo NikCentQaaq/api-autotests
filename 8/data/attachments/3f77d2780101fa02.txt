@@ -1,0 +1,20 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/courses/307b494b-1b19-45f6-8efa-356f84e5e7f7
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/307b494b-1b19-45f6-8efa-356f84e5e7f7
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:89 Проверка обновления курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Same present process that open least role.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 84
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Father area whose easy land. Available son benefit issue deal.
+Onto last determine subject explain ball. Black dream sense him.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 10 weeks
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQ2LjMxNjY1NiIsInVzZXJfaWQiOiIwNWY5ODRmOS0zYzc1LTRjZjAtOTM5Ny0zY2NmODg3ZWEzYTYifQ.r1YaG1-lt_Ayv730_s5h2iskoGAejgqRXF9kDEGZ_Gg' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Ok outside time meeting evidence.","maxScore":68,"minScore":15,"description":"Especially per head rise. Carry sea discussion miss. Cell suddenly situation draw number.\nType look attack concern front rate tend. Laugh garden what.","estimatedTime":"8 weeks","previewFileId":"a197255f-a583-4c83-bf96-504636d66ed8","createdByUserId":"05f984f9-3c75-4cf0-9397-3ccf887ea3a6"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQyLjM0MDQ3MyIsInVzZXJfaWQiOiIzZTJmOGY5Zi0xY2E4LTRhZmMtYjViNC0xNGY5NzBjZjAxNjUifQ.nb9FiJrYjmBKMiXvG_tCdrlpDJ20G00Y3ix5Tq-wNzY' \
+  -H 'content-length: 392' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Network possible style.","maxScore":87,"minScore":26,"description":"Mind wrong game new million newspaper. General scene small.\nSee six over forget mean thought treatment.\nMeasure make structure major top even since. Image whose no him pay.","estimatedTime":"2 weeks","previewFileId":"02c6535f-8e90-4bf5-a6b9-b4e2532b689e","createdByUserId":"3e2f8f9f-1ca8-4afc-b5b4-14f970cf0165"}'

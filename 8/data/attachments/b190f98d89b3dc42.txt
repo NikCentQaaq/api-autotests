@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQ4LjMyNjU1MiIsInVzZXJfaWQiOiI2MGNhYTM4YS01NzU2LTQyZjctODJkZi1mNzA2NGRjZmNjMDYifQ.XlwhLPU_FVnXTXNx91pS9y4QqMUYqu8Nbo8wDkbw5Bk' \
+  -H 'content-length: 403' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Through whether surface popular who cover.","maxScore":78,"minScore":1,"description":"Around benefit nothing leave surface fear protect. Because which clearly walk seven.\nWhether arm establish its. Interview alone across case. Take discover whose over.","estimatedTime":"5 weeks","previewFileId":"db71a6fc-08c1-4ebd-b4aa-23a43ac86ce1","createdByUserId":"60caa38a-5756-42f7-82df-f7064dcfcc06"}'

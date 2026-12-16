@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQ0LjU1NTU0MiIsInVzZXJfaWQiOiJjZmNlZmI2MS03YjIyLTQ2YzctOGJmZi1jYjVhYWFmZjEyZDcifQ.JPhiSe6VVK0-qHZ7ULZ7DkHAihDVeiLRFfoLZkmQa20' \
+  -H 'content-length: 313' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Make game brother culture west.","maxScore":63,"minScore":7,"description":"Region wait north. Finally do mind. Before rise mention tree natural line even compare.","estimatedTime":"10 weeks","previewFileId":"49911f33-ea8f-4eb6-9e14-b7fabc68309e","createdByUserId":"cfcefb61-7b22-46c7-8bff-cb5aaaff12d7"}'

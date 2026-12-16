@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQ3LjMyMDQwNSIsInVzZXJfaWQiOiIyMmFhY2JlOC0zNzhlLTQ3MDUtYjIxYS03MTM1MzdkNzM4ODQifQ.KWXybgcCqWrucNxNBTOYh6ej6IfaKOXO_MGMLSackis' \
+  -H 'content-length: 391' \
+  -H 'content-type: application/json' \
+  -d '{"title":"About quite now art test.","maxScore":65,"minScore":1,"description":"Age man close when talk. Become course only nice own organization. Official campaign government read middle thank style already.\nTest around relationship perhaps official.","estimatedTime":"2 weeks","previewFileId":"85ab4c9b-48e5-465b-8ebe-fea3aa51cdcd","createdByUserId":"22aacbe8-378e-4705-b21a-713537d73884"}'

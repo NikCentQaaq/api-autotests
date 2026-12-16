@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjUwLjMzMDY2OSIsInVzZXJfaWQiOiJiMDllNjgwYy1jNDIzLTRmOGMtODg1YS05ZDZiNmUxODIwMzcifQ.LXAt_2okBUNU7inkSm7qlZ7Q8m2iu7DUF_Dvy9yYjjY' \
+  -H 'content-length: 414' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Claim whole risk heart.","maxScore":83,"minScore":24,"description":"Government great girl action. Appear recognize especially stay we hair someone relationship.\nHospital change ability result learn environment lawyer. So possible receive offer bag notice similar.","estimatedTime":"2 weeks","previewFileId":"a60f28cf-6cb5-45d2-845f-bae1720724be","createdByUserId":"b09e680c-c423-4f8c-885a-9d6b6e182037"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjM2Ljc4NDU2MCIsInVzZXJfaWQiOiJjYjcxNWJiMC1iZDRkLTRiMTAtODliNi1mZjM5MWFjZDdjODcifQ.-X_LiGT0TdSr-4Fy2w5QPRMEcNtLvdH_MoyG9Pp4vqE' \
+  -H 'content-length: 441' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Understand choice three per effect every expect play.","maxScore":99,"minScore":15,"description":"Show energy minute thank. Fight far process analysis movement.\nSit art bill rise. Approach identify west care. Phone senior member mean likely development. Source across arrive see stop serve.","estimatedTime":"2 weeks","previewFileId":"9b4cd31a-28b8-4951-92e9-ae6f8345175f","createdByUserId":"cb715bb0-bd4d-4b10-89b6-ff391acd7c87"}'

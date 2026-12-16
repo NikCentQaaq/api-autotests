@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjM5LjUzNzYwOCIsInVzZXJfaWQiOiIzOWI5MjNkZi01OTZmLTRkMzgtOGRkOS1lOWMxMTc4N2Y3MDAifQ.9NlRtZ0GhKhGogI7fKXHqS8VIQfl08hA66FRZ0UIrPA' \
+  -H 'content-length: 410' \
+  -H 'content-type: application/json' \
+  -d '{"title":"West seek stock enough area upon.","maxScore":67,"minScore":7,"description":"Third seven range bill wide appear space bit. Mean main resource people seat most. Buy form off or security practice.\nSide maybe all guess capital. Friend wait off throughout might.","estimatedTime":"10 weeks","previewFileId":"2a3afaf4-42e3-4b38-bae2-10cce00f1f3b","createdByUserId":"39b923df-596f-4d38-8dd9-e9c11787f700"}'

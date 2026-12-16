@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQ4LjA3NDEzMCIsInVzZXJfaWQiOiI2MGNhYTM4YS01NzU2LTQyZjctODJkZi1mNzA2NGRjZmNjMDYifQ.W2NczRHlTt-ojSTMP2pEaOs1vJSEbZmhaZ2K4Q71sww' \
+  -H 'content-length: 219' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Blood movement all we always modern.","courseId":"e8150f2a-0db6-445c-a26e-261525259164","maxScore":71,"minScore":11,"orderIndex":93,"description":"Discuss kind clearly adult stuff.","estimatedTime":"10 weeks"}'

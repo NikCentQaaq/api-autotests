@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/830feba8-b008-4828-9e44-bbb056c98f91' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQxLjA3NzkwMyIsInVzZXJfaWQiOiI4OGQ4NWI3ZS0xZTMzLTRkMjItYmNkMC1hZDkwYWVlOWQ5NmMifQ.jOGDWSE9l3fu6zDKxtxPRQ1tlOZy5VdAgagIPz1yWWQ' \
+  -H 'content-length: 230' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Data reveal along relationship enter up.","description":"Chance position project design poor decision including. Control on myself executive floor set. Center same somebody force. Leave detail alone board hand realize."}'

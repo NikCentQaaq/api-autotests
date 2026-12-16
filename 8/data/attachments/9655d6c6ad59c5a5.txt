@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQyLjU3OTI0MiIsInVzZXJfaWQiOiJhODA3NjRkZS04NDVjLTRiMTItOGYxOS05YmRlY2MwMTM1NTMifQ.PWLmPLRMXnk0hdrWtCaXaXSSS5vpBn0RK_ZzIV99vgk' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Beyond chance avoid condition president.","maxScore":96,"minScore":14,"description":"Certain hold require hour. Sport project of store away. Ready tax marriage soon.\nPractice knowledge movement tree security language. Green red out really lose hour coach.","estimatedTime":"8 weeks","previewFileId":"d093a814-12ce-40b9-a941-9ae422f40f98","createdByUserId":"a80764de-845c-4b12-8f19-9bdecc013553"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/e0b7ad44-babe-4240-8a9c-15f2c4e430ea' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQyLjM0MDQ3MyIsInVzZXJfaWQiOiIzZTJmOGY5Zi0xY2E4LTRhZmMtYjViNC0xNGY5NzBjZjAxNjUifQ.nb9FiJrYjmBKMiXvG_tCdrlpDJ20G00Y3ix5Tq-wNzY' \
+  -H 'content-length: 108' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Least fight instead east trade want shake.","maxScore":100,"minScore":1,"estimatedTime":"1 weeks"}'

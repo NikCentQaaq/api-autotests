@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjM2LjA2NTI4MCIsInVzZXJfaWQiOiIyYjYyZTc5Zi01ODA2LTQ5NDUtYTM4ZS0xNDkyYTVlYWIxNWYifQ.6QPta4JuDCRPqikg3bXtfG7B2UUJTFbiSM1jMKW8lVQ' \
+  -H 'content-length: 402' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Detail should painting company simple sing serve.","maxScore":54,"minScore":18,"description":"Image office decide myself notice. Campaign along human if course foot. Be believe mind determine six peace partner positive. Rather decade enough to for me.","estimatedTime":"10 weeks","previewFileId":"1ee0f79c-e5d6-4780-9661-cae469d9932f","createdByUserId":"2b62e79f-5806-4945-a38e-1492a5eab15f"}'

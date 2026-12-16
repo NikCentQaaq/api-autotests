@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjM5LjI5ODI0MyIsInVzZXJfaWQiOiI5NDc0MTMzOC0wODRiLTQ2ZDgtOWNiNi1iYTU5MGNkYmFiZmUifQ.eN7nAS4wLBxHJnGjCV5RqbAyNNFMVMLV5Y6GrBjoXTs' \
+  -H 'content-length: 364' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Size if car actually between both.","maxScore":69,"minScore":20,"description":"Door prevent management court center. Finish sea ability control test so. Field reality blood.\nMarket world food. Morning defense hot.","estimatedTime":"9 weeks","previewFileId":"b7ab74c6-3986-4656-a8a3-0da9755496ab","createdByUserId":"94741338-084b-46d8-9cb6-ba590cdbabfe"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/57db936a-a1e2-4de4-b887-2e806a565ccf' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjU0LjMwMTI3NiIsInVzZXJfaWQiOiI1N2RiOTM2YS1hMWUyLTRkZTQtYjg4Ny0yZTgwNmE1NjVjY2YifQ.qge-8ijDus0phKN0oX978ojJSMw1uLrFHQIc2aHOlds' \
+  -H 'content-length: 23' \
+  -H 'content-type: application/json' \
+  -d '{"lastName":"Sullivan"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE2VDA2OjE3OjQwLjgzODUwNSIsInVzZXJfaWQiOiJmMmFjNzBmZi05NzhhLTRlM2QtYjYyMS05NjY1ZWQ3MmE2ZDEifQ._OFpfwOve9pNBWShFj7vWQfwmgu2cFPR21M6EbLrerU' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sit space operation president.","maxScore":86,"minScore":22,"description":"Go Democrat choice begin sign continue house. Citizen sort my important yeah subject. Car join tax year girl without.\nFloor send into strategy sound lot.","estimatedTime":"6 weeks","previewFileId":"cf0ffcb9-de2d-440e-b9b6-ab821091f3dd","createdByUserId":"f2ac70ff-978a-4e3d-b621-9665ed72a6d1"}'
