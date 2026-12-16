@@ -7,12 +7,14 @@ from clients.errors.errors_schema import ErrorResponseSchema, ValidationErrorRes
 from clients.users.private_users_client import PrivateUsersClient
 from clients.users.public_users_client import PublicUsersClient
 from clients.users.users_schema import CreateUserRequestSchema, CreateUserResponseSchema, GetUserResponseSchema, \
-    UpdateUserRequestSchema, UpdateUserResponseSchema
+    UpdateUserRequestSchema, UpdateUserResponseSchema, UserSchema
 from fixtures.users import UsersFixture
 from tools.allure_enum import AllureEpic, AllureFeature, AllureStory
 from tools.assertions.base import assert_status_code
 from tools.assertions.errors import assert_error_response, assert_validation_error_response
+from tools.assertions.reaponse import assert_response_401_unauthorized
 from tools.assertions.users import assert_create_user_response, assert_get_user_response, assert_update_user_response
+from tools.faker import Fake, fake
 from tools.json_schema import validate_json_schema
 
 
@@ -140,6 +142,65 @@ class TestUsers:
 
         response_get = another_private_users_client.get_user_api(user_id=function_user.user_id)
         assert_status_code(response_get.status_code, HTTPStatus.NOT_FOUND) #404
+
+    @allure.title('Создание пользователя с допустимой длиной поля')
+    @allure.story(AllureStory.CREATE_ENTITY)
+    @pytest.mark.parametrize(
+        'field, value',
+        [
+            # Email
+            # swagger 1-250 символов,
+            # НО мы условно возьмем 5-250 (т.к. реальная валидация по маске *@*.*, что очевидно больше "мин. значения" в 1 символ
+            pytest.param('email', 'a@b.c', id='email minimum valid length'),
+            pytest.param('email', 'ab@b.co', id='email minimum valid length + 1'),
+            pytest.param('email', fake.email_length(249), id='email maximum length - 1'),
+            pytest.param('email', fake.email_length(250), id='email maximum length'),
+
+            # Password
+            # 1-250 символов
+            pytest.param('password', 'p', id='password minimum length'),
+            pytest.param('password', 'pa', id='password minimum length + 1'),
+            pytest.param('password', fake.password(length=249), id='password maximum length - 1'),
+            pytest.param('password', fake.password(length=250), id='password maximum length'),
+
+            # Last_name 1-50
+            pytest.param('lastName', fake.last_name(length=1), id='last name minimum length'),
+            pytest.param('lastName', fake.last_name(length=2), id='last name minimum length + 1'),
+            pytest.param('lastName', fake.last_name(length=49), id='last name maximum length - 1'),
+            pytest.param('lastName', fake.last_name(length=50), id='last name maximum length'),
+
+            # First_name 1-50
+            pytest.param('firstName', fake.first_name(length=1), id='first name minimum length'),
+            pytest.param('firstName', fake.first_name(length=2), id='first name minimum length + 1'),
+            pytest.param('firstName', fake.first_name(length=49), id='first name maximum length - 1'),
+            pytest.param('firstName', fake.first_name(length=50), id='first name maximum length'),
+
+            # Middle_name 1-50
+            pytest.param('middleName', fake.middle_name(length=1), id='middle name minimum length'),
+            pytest.param('middleName', fake.middle_name(length=2), id='middle name minimum length + 1'),
+            pytest.param('middleName', fake.middle_name(length=49), id='middle name maximum length - 1'),
+            pytest.param('middleName', fake.middle_name(length=50), id='middle name maximum length')
+        ]
+    )
+    def test_create_user_with_valid_field_length(
+            self,
+            field: str,
+            value: str,
+            public_users_client: PublicUsersClient
+    ):
+        request = CreateUserRequestSchema(field=value)
+
+        response = public_users_client.create_user_api(request=request)
+
+        assert_status_code(response.status_code, HTTPStatus.OK)
+
+        response_data = CreateUserResponseSchema.model_validate_json(response.text)
+
+        assert_create_user_response(request, response_data)
+
+        validate_json_schema(response.json(), response_data.model_json_schema())
+
+
 
 
 
@@ -298,6 +359,205 @@ class TestUsers:
         assert_validation_error_response(response_data, expected_response)
 
         validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+
+
+    @allure.title('Создание пользователя с превышением максимальной длины поля')
+    @allure.story(AllureStory.CREATE_ENTITY)
+    @pytest.mark.parametrize(
+        'field, value, max_len',
+        [   # тест нижней границы (0) - отдельный тест на пустое поле !!!
+
+            pytest.param('email', fake.email_length(251), 250, id='email maximum length + 1'),
+            pytest.param('email', fake.email_length(300), 250,  id='long email'),
+
+            pytest.param('password', fake.password(length=251), 250, id='password maximum length + 1'),
+            pytest.param('password', fake.password(length=300), 250, id='long password'),
+
+            pytest.param('lastName', fake.last_name(length=51), 50, id='last name maximum length + 1'),
+            pytest.param('lastName', fake.last_name(length=75), 50, id='long'),
+
+            pytest.param('firstName', fake.first_name(length=51), 50, id='first name maximum length + 1'),
+            pytest.param('firstName', fake.first_name(length=75), 50, id='long first name'),
+
+            pytest.param('middleName', fake.middle_name(length=51), 50, id='middle name maximum length + 1'),
+            pytest.param('middleName', fake.middle_name(length=75), 50, id='middle name maximum length + 1')
+
+        ]
+    )
+    @pytest.mark.xfail(reason='BUG: Отсутствует валидация длины полей')
+    def test_create_user_with_maximum_field_length(
+            self,
+            field: str,
+            value: str,
+            max_len: int,
+            public_users_client: PublicUsersClient
+    ):
+        request = CreateUserRequestSchema(field=value)
+
+        response = public_users_client.create_user_api(request=request)
+
+        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
+
+        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+
+        expected_response = ValidationErrorResponseSchema(
+            detail=[
+                ValidationErrorSchema(
+                    type='string_too_long',
+                    loc=['body', field],
+                    msg=f'String should have at most {max_len} characters',
+                    input=value
+                )
+            ]
+        )
+
+        assert_validation_error_response(response_data, expected_response)
+
+        validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+
+
+
+
+
+    @allure.title('Создание пользователя с некорректным типом данных')
+    @pytest.mark.negative
+    @allure.story(AllureStory.CREATE_ENTITY)
+    @pytest.mark.parametrize(
+        'field',
+        [
+            pytest.param('email', id='email'),
+            pytest.param('password', id='password'),
+            pytest.param('lastName', id='last name'),
+            pytest.param('firstName', id='first name'),
+            pytest.param('middleName', id='middle name'),
+        ]
+    )
+    @pytest.mark.parametrize(
+        'value',
+        [
+            pytest.param(12345, id='integer'),
+            pytest.param(True, id='boolean'),
+            pytest.param(['test'], id='list'),
+            pytest.param({'value': 'test'}, id='object'),
+        ]
+    )
+    def test_create_user_with_invalid_field_type(
+            self,
+            field: str,
+            value,
+            public_users_client: PublicUsersClient
+    ):
+        request = CreateUserRequestSchema().model_dump(by_alias=True)
+
+        request[field] = value
+        response = public_users_client.create_user_api(request=request)
+
+        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
+
+        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+
+
+        expected_response = ValidationErrorResponseSchema(
+            detail=[
+                ValidationErrorSchema(
+                    type='string_type',
+                    loc=['body', field],
+                    msg='Input should be a valid string',
+                    input=value
+                )
+            ]
+        )
+        assert_validation_error_response(response_data, expected_response)
+
+        validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+    @allure.title('Проверка получения текущего пользователя без авторизации')
+    @allure.feature(AllureFeature.USERS)
+    @allure.story(AllureStory.GET_ENTITY)
+    def test_get_user_me_without_authentication(
+            self,
+            unauth_private_client: PrivateUsersClient
+    ):
+        response = unauth_private_client.get_user_me_api()
+        assert_response_401_unauthorized(response)
+
+
+
+    @allure.title('Проверка получения пользователя по ID без авторизации')
+    @allure.feature(AllureFeature.USERS)
+    @allure.story(AllureStory.GET_ENTITY)
+    def test_get_user_without_authentication(
+            self,
+            unauth_private_client: PrivateUsersClient,
+            function_user: UsersFixture
+    ):
+        response = unauth_private_client.get_user_api(user_id=function_user.user_id)
+        assert_response_401_unauthorized(response)
+
+
+    @allure.title('Проверка обновления пользователя без авторизации')
+    @allure.feature(AllureFeature.USERS)
+    @allure.story(AllureStory.UPDATE_ENTITY)
+    def test_update_user_without_authentication(
+            self,
+            unauth_private_client: PrivateUsersClient,
+            function_user: UsersFixture
+    ):
+        response = unauth_private_client.update_user_api(user_id=function_user.user_id)
+        assert_response_401_unauthorized(response)
+
+
+
+    @allure.title('Проверка удаления пользователя без авторизации')
+    @allure.feature(AllureFeature.USERS)
+    @allure.story(AllureStory.DELETE_ENTITY)
+    def test_delete_user_with_authentication(
+            self,
+            unauth_private_client: PrivateUsersClient,
+            function_user: UsersFixture
+    ):
+        response = unauth_private_client.delete_user_api(user_id=function_user.user_id)
+        assert_response_401_unauthorized(response)
+
+    """
+Можно собрать 4 теста в 1 параметризированный тест 
+
+    @pytest.mark.parametrize(
+        'rout',
+        [pytest.param('get_user_me_api', id='get user me'),
+        pytest.param('get_user_api', id='get user'),
+        pytest.param('update_user_api', id='update user'),
+        pytest.param('delete_user_api', id='delete user')])
+    def test_user_without_authentication(
+            self,
+            unauth_private_client: PrivateUsersClient,
+            function_user: UsersFixture,
+            rout: str
+    ):
+
+        if rout == 'get_user_me_api':
+            response = getattr(unauth_private_client, rout)()
+        # вызов метода у клиента по Названию 
+        
+        else:
+            response = getattr(unauth_private_client, rout)(user_id=function_user.user_id)
+
+        assert_response_401_unauthorized(response)
+    """
+
+
+
+    def test_(self):
+        ...
+
 
 
 

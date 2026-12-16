@@ -4,6 +4,7 @@ import pytest
 from pydantic import BaseModel, EmailStr
 
 from clients.builder.private_builder import AuthenticationUserSchema
+from clients.builder.public_builder import get_public_http_client
 from clients.users.private_users_client import PrivateUsersClient, get_private_users_client
 from clients.users.public_users_client import PublicUsersClient, get_public_users_client
 from clients.users.users_schema import CreateUserResponseSchema, CreateUserRequestSchema
@@ -71,3 +72,20 @@ def another_user(public_users_client: PublicUsersClient
 @pytest.fixture
 def another_private_users_client(another_user: UsersFixture) -> PrivateUsersClient:
     return get_private_users_client(another_user.authentication_user)
+
+
+
+
+
+
+
+"""
+Создаем private_client с его методами, 
+но билдер собирает http-client БЕЗ токена авторизации
+Для негативных тестов 
+"""
+@pytest.fixture
+def unauth_private_client() -> PrivateUsersClient:
+    return PrivateUsersClient(client=get_public_http_client())
+
+

@@ -39,6 +39,17 @@ class Fake:
         return self.faker.email(domain=domain)
 
 
+    def email_length(self, length: int, domain: str = "example.com") -> str:
+        """Генерирует email заданной длины."""
+
+        domain_length = len(domain) + 1  # @ и домен
+        name_length = length - domain_length
+
+        name = self.faker.pystr(min_chars=name_length, max_chars=name_length)
+
+        return f"{name}@{domain}"
+
+
 
     def sentence(self) -> str:
         """
@@ -48,37 +59,50 @@ class Fake:
         """
         return self.faker.sentence()
 
-    def password(self) -> str:
+    def password(self, length: int = 25) -> str:
         """
-        Генерирует случайный пароль.
+        Генерирует случайный пароль заданной длины
 
         :return: Случайный пароль.
         """
-        return self.faker.password()
+        return self.faker.password(length=length)
 
-    def last_name(self) -> str:
+    def last_name(self, length: int | None = None) -> str:
         """
         Генерирует случайную фамилию.
 
         :return: Случайная фамилия.
         """
-        return self.faker.last_name()
+        if length is None:
+             return self.faker.last_name()
 
-    def first_name(self) -> str:
+        return self.faker.pystr(min_chars=length, max_chars=length)
+
+
+    def first_name(self, length: int | None = None) -> str:
         """
         Генерирует случайное имя.
 
         :return: Случайное имя.
         """
-        return self.faker.first_name()
+        if length is None:
+            return self.faker.first_name()
 
-    def middle_name(self) -> str:
+        return self.faker.pystr(min_chars=length, max_chars=length)
+
+
+    def middle_name(self, length: int | None = None) -> str:
         """
         Генерирует случайное отчество/среднее имя.
 
         :return: Случайное отчество.
         """
-        return self.faker.first_name()
+
+        if length is None:
+            return self.faker.first_name()
+
+        return self.faker.pystr(min_chars=length, max_chars=length)
+
 
     def estimated_time(self) -> str:
         """

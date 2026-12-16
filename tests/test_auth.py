@@ -22,9 +22,6 @@ from tools.routes import APIRoutes
 @allure.feature(AllureFeature.AUTHENTICATION)
 class TestAuthentication:
 
-    AUTH_URL = f"{APIRoutes.AUTHENTICATION}/login"
-
-
 
     @allure.title('Авторизация с корректными email и паролем')
     @allure.story(AllureStory.LOGIN)
