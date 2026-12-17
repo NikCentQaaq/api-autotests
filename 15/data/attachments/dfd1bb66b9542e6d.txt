@@ -1,0 +1,15 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос DELETE http://localhost:8000/api/v1/users/f4882831-11d1-44c6-bcf1-6cb5a4e49ec6
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users/f4882831-11d1-44c6-bcf1-6cb5a4e49ec6
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос DELETE http://localhost:8000/api/v1/users/f4882831-11d1-44c6-bcf1-6cb5a4e49ec6
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users/f4882831-11d1-44c6-bcf1-6cb5a4e49ec6
+INFO     RESPONSE_ASSERT:response.py:88 Проверка ответа сервера: 404 User not found
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 404

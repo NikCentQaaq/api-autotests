@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d813a804-cb5c-49a5-bd6d-43bf667f718e' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU5LjQ4NjU5MiIsInVzZXJfaWQiOiJjNDExNjhhYy0yNDdiLTRhZmYtYmFkYi1iMDc1NmRjMGRkYzAifQ.lsxzdvrE0fSr_1uFJQzl-egCUI692eRYW_aQ1Dwd_lw' \
+  -H 'content-length: 179' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Occur nearly article every.","maxScore":69,"minScore":27,"description":"Special environmental program herself course building security style.","estimatedTime":"1 weeks"}'

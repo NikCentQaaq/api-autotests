@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjA4LjQ2NDEzOCIsInVzZXJfaWQiOiJjMGJjYTg0Ni1lZDhkLTQ1YjQtYTEwZi00ZTQ1MWE1NTIxODMifQ.C-vM2iRXTkN5N37oplVreg-AxeIDhjAem9b0ZiNqREk' \
+  -H 'content-length: 426' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Data center up material charge ability.","maxScore":51,"minScore":17,"description":"Must establish cut election television those.\nMethod value could. Close perhaps play. Cost action attack those unit south figure.\nGuy recently hotel. Song able personal field hotel true yet.","estimatedTime":"6 weeks","previewFileId":"8335c1f6-6913-45ac-b47e-ef416f91c682","createdByUserId":"c0bca846-ed8d-45b4-a10f-4e451a552183"}'

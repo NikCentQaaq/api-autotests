@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/23f7c9d0-e27f-4b01-86f6-0ebecc9e32ca' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjA4LjQ2NDEzOCIsInVzZXJfaWQiOiJjMGJjYTg0Ni1lZDhkLTQ1YjQtYTEwZi00ZTQ1MWE1NTIxODMifQ.C-vM2iRXTkN5N37oplVreg-AxeIDhjAem9b0ZiNqREk' \
+  -H 'content-length: 206' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Easy look challenge star mind.","maxScore":53,"minScore":18,"description":"Question certain career certainly. Everybody action never partner. Thought author player crime agreement radio another."}'

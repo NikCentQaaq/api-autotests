@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/3667dfda-25d3-473a-90f2-857e85af08a2' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjA2Ljg4NjM3MSIsInVzZXJfaWQiOiIyMDUzNmUxMi1mYWViLTRmZGQtODMxMi00Y2YxYTY2Yzc2YjQifQ.NjWDJLr2SQif2sOl4DgCuzIxdBqS6oUAhs9S40mj8hs' \
+  -H 'content-length: 93' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Also next itself everybody.","maxScore":91,"minScore":23,"estimatedTime":"4 weeks"}'

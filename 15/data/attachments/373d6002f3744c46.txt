@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/90c9dffd-020a-43ba-a145-44a974a825eb' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjEyLjkxMjU1MiIsInVzZXJfaWQiOiI5MGM5ZGZmZC0wMjBhLTQzYmEtYTE0NS00NGE5NzRhODI1ZWIifQ.iAMBAuthK5vLRdZ6U0fB85_V1IcDF_uoPYkMVhOAS-g' \
+  -H 'content-length: 21' \
+  -H 'content-type: application/json' \
+  -d '{"lastName":"Ibarra"}'

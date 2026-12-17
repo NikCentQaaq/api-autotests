@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU1LjE2NDc0MyIsInVzZXJfaWQiOiI5YWVhY2U2ZS0zOGI3LTQzZmItYmI5NC05ZDU2ZTdlY2MzNWYifQ.WZjciLMMgb-tfd9hwEhIU78ESvXkQFJkpv9eYsuT6B4' \
+  -H 'content-length: 218' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Rest perhaps away phone.","courseId":"f844f4fb-788c-4964-af03-de85c02b7cfd","maxScore":84,"minScore":8,"orderIndex":53,"description":"Read fund city seat response rich him through.","estimatedTime":"7 weeks"}'

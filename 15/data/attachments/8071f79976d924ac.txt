@@ -1,0 +1,12 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/users/bb36c235-33cb-4011-8597-08ee74bfdcc0
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users/bb36c235-33cb-4011-8597-08ee74bfdcc0
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: blakeharper@example.org
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Carrillo
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Lisa
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Jennifer
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

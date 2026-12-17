@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjAxLjI0Njk2NCIsInVzZXJfaWQiOiIxNTM3MTJiYi0yMDFjLTQ1MTktYTgyNy1iY2Q0ODRlNTY5MWIifQ.sdM-X5BpZO976IFSZi2bmi14IenCG3zugr4A44KbxYA' \
+  -H 'content-length: 211' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Resource part behavior lay walk best.","courseId":"5a59d01c-be95-4ee1-92e2-247ff9182ba9","maxScore":84,"minScore":26,"orderIndex":98,"description":"Around position ago fact.","estimatedTime":"7 weeks"}'

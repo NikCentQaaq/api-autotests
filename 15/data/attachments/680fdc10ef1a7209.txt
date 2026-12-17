@@ -1,0 +1,21 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:24 Проверка ответа на создание курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Free key necessary next establish many tree star.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 92
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 10
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Continue modern like teach whose. Visit wind kind seven than often.
+Prove tonight push surface difficult. Modern cut there capital. Benefit third such everyone.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 9 weeks
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "preview_file_id". Ожидаемое: d1d81174-9588-4d21-8904-c0ac3165ea56
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "created_by_user_id". Ожидаемое: 8b9fd83c-dfd0-41b6-ab83-f8fc9be06adc
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

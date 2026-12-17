@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU5LjcyNjExMyIsInVzZXJfaWQiOiIxMWExYzQ4Ny00M2I4LTQwNjItODNhMi0xMWRiODdhY2VkOGIifQ.uc0Thip33fZP_B7MyvLskiwJ6CJH7Z4aIBiuE3XSMiM' \
+  -H 'content-length: 345' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Customer attorney notice treat.","maxScore":97,"minScore":25,"description":"Quality side set American.\nElection traditional mission song class. Traditional wind mouth. As hour anyone worry test.","estimatedTime":"9 weeks","previewFileId":"d0ff2bce-77e5-42e4-bf57-b84ccf68ae09","createdByUserId":"11a1c487-43b8-4062-83a2-11db87aced8b"}'

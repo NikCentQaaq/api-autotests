@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/3ea0599a-ddb8-4456-adb1-322a8352adcf' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjUyLjMzNzY5MyIsInVzZXJfaWQiOiJjZjA2YWU2Yy1iY2RlLTRkZTYtYWVkMy02NzFjYmE0ZTQ5MGYifQ.Fb4gk7w1BoFLda92d2B0uSI55QkNJu09iPVd-DSx3Mc' \
+  -H 'content-length: 174' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Region general already site memory.","description":"If far out number list single. Consumer half shoulder note happen. Tonight create girl chance Republican time."}'

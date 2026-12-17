@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/df59ca09-6391-4f29-b362-e93e37df74d7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjAzLjc4OTUxNCIsInVzZXJfaWQiOiJiNTRmZWZlNC1lMzc3LTQxMjMtYmIzNC0zMzIxMDg1MjhkNDQifQ.khjQ_37vXPCVm4QHNGosT2O6E7rA3zzXq_7D-lFSFB4' \
+  -H 'content-length: 177' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sometimes performance rate treat.","minScore":3,"description":"Democratic throw court ever vote laugh might. Method movie future direction.","estimatedTime":"8 weeks"}'

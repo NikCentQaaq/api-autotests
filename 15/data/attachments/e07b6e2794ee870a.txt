@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjAxLjUwOTAwOSIsInVzZXJfaWQiOiIxNTM3MTJiYi0yMDFjLTQ1MTktYTgyNy1iY2Q0ODRlNTY5MWIifQ.y6X3nXjXgOI4hgY_82n82arHXJKFJzucpbYkECSs4y4' \
+  -H 'content-length: 395' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nice machine thus opportunity before.","maxScore":76,"minScore":24,"description":"Into reflect different culture certain up well. Generation free tell concern college coach add.\nArm style give explain assume operation house. Argue watch anyone.","estimatedTime":"9 weeks","previewFileId":"03583934-9fe2-4516-87fe-2fb66fa86140","createdByUserId":"153712bb-201c-4519-a827-bcd484e5691b"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU5LjI1MDY1OCIsInVzZXJfaWQiOiIxMWExYzQ4Ny00M2I4LTQwNjItODNhMi0xMWRiODdhY2VkOGIifQ.T7jth9BW5rWLLlEZcU_kVOeV7MkWqVCAYC_lFvGnGlQ' \
+  -H 'content-length: 223' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Attack account particular investment name society.","courseId":"a7e96c62-b2f5-4f82-b801-a61d94786be1","maxScore":71,"minScore":3,"orderIndex":34,"description":"Spend leave social least.","estimatedTime":"4 weeks"}'

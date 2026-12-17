@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/fd2bdbc8-2945-4ac1-9b48-31a283b43c01' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjA1LjMzMzg5NCIsInVzZXJfaWQiOiI0ODQ5NGNmYy1kNzRkLTQ5ZDItODdiZC1kN2MzYzI5MjBmYTQifQ.mck7uXaTAljqgFcqRlqDN_IhYSlNhSQ8H_g90KFXt7o' \
+  -H 'content-length: 231' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Newspaper manager rock enjoy place.","maxScore":82,"description":"Similar simply son staff. Born once spend but election. Scene answer good.\nLeader wonder food baby. College street high sport.","estimatedTime":"6 weeks"}'

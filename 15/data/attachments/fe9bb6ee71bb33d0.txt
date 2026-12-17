@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjAzLjU0Mzc0NCIsInVzZXJfaWQiOiI0M2FmYzZlYi0xMDI5LTQ2YzktYTU0OC03ZThlYWU2ZDkxNTYifQ.9XXO8m7uPcZnBIWyZzqdjpsMO9ZQiXzvnPuGLnlRgp8' \
+  -H 'content-length: 391' \
+  -H 'content-type: application/json' \
+  -d '{"title":"What media strong until memory industry.","maxScore":83,"minScore":25,"description":"Fight itself scientist per house become pass short. Miss article kind site.\nEffort detail fast candidate up light. Threat rather fact property all hundred.","estimatedTime":"2 weeks","previewFileId":"619807d4-c9c2-4d19-ad91-d1f34c9be593","createdByUserId":"43afc6eb-1029-46c9-a548-7e8eae6d9156"}'

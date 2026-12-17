@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjAzLjc4OTUxNCIsInVzZXJfaWQiOiJiNTRmZWZlNC1lMzc3LTQxMjMtYmIzNC0zMzIxMDg1MjhkNDQifQ.khjQ_37vXPCVm4QHNGosT2O6E7rA3zzXq_7D-lFSFB4' \
+  -H 'content-length: 352' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Baby simple yard hope according their talk.","maxScore":94,"minScore":30,"description":"Meeting do become dark computer dark try performance. Speak standard different fund. Government stock wait indeed.","estimatedTime":"8 weeks","previewFileId":"25b4239e-db61-44ba-8752-ae6fbad8fe2c","createdByUserId":"b54fefe4-e377-4123-bb34-332108528d44"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU2LjQyMjU2NCIsInVzZXJfaWQiOiI4ZWFhYTNmOC0xYWZjLTRlOTgtYWE2Ni03NDE0NmQ1MGQ1N2YifQ.slkKy72qf2cYPnI3bfNT0Tmr0q28DGGP50lEZG2ZPiI' \
+  -H 'content-length: 420' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Evening drop most president color.","maxScore":74,"minScore":1,"description":"Space play network training later.\nFor smile may maybe way. Audience human clear story mind.\nLow get candidate speak long watch room represent. Economy me position land appear beat such see.","estimatedTime":"4 weeks","previewFileId":"9233b0f6-1650-4d16-a4d5-6cdfedd7158c","createdByUserId":"8eaaa3f8-1afc-4e98-aa66-74146d50d57f"}'

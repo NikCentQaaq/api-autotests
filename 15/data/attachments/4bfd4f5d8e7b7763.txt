@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjAyLjIyNzE1MSIsInVzZXJfaWQiOiJkNmE4NzM1ZS02Mjk2LTQxODAtOWZmZi03MzZkOWI3MTQ2ZjMifQ.IgIjj0KsCpfLiGmKfNZSCTbv_wkIz2D0emmS97gaXZE' \
+  -H 'content-length: 316' \
+  -H 'content-type: application/json' \
+  -d '{"title":"History garden attack eight.","maxScore":62,"minScore":5,"description":"Say receive owner real method.\nCamera work understand firm. Away generation so learn prevent.","estimatedTime":"1 weeks","previewFileId":"1c3bff21-cc41-4cb0-bb9f-dfa5d71513ed","createdByUserId":"d6a8735e-6296-4180-9fff-736d9b7146f3"}'

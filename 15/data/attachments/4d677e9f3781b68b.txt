@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU1LjY0MDQ5MyIsInVzZXJfaWQiOiI5YWVhY2U2ZS0zOGI3LTQzZmItYmI5NC05ZDU2ZTdlY2MzNWYifQ.KYrVZ-d3mrCB55ga2E4CT8USecleCnJzVFsV36gm5oA' \
+  -H 'content-length: 339' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Mean to population option.","maxScore":50,"minScore":20,"description":"Learn stock plan forward phone final. Something item north push quality free pay. Nothing place away office down care.","estimatedTime":"4 weeks","previewFileId":"fe31e9db-6936-4ad4-8902-8b4d757ed68d","createdByUserId":"9aeace6e-38b7-43fb-bb94-9d56e7ecc35f"}'

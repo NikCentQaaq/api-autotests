@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjUyLjMzNzY5MyIsInVzZXJfaWQiOiJjZjA2YWU2Yy1iY2RlLTRkZTYtYWVkMy02NzFjYmE0ZTQ5MGYifQ.Fb4gk7w1BoFLda92d2B0uSI55QkNJu09iPVd-DSx3Mc' \
+  -H 'content-length: 361' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Commercial east life message particular it direction skin.","maxScore":61,"minScore":15,"description":"Side popular call you. Challenge prepare social water important. Back score factor about probably sit stage.","estimatedTime":"1 weeks","previewFileId":"f0d65627-ce35-404e-a321-0ea0ae6689e5","createdByUserId":"cf06ae6c-bcde-4de6-aed3-671cba4e490f"}'

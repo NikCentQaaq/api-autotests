@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjUzLjg1Nzg4NyIsInVzZXJfaWQiOiI3NTY0MWVmMy04NDRhLTQyODEtOWM2Zi1kMTY4NjBjMjE3ZmUifQ.QCGHpPvmyhl6kMajeGZxk2vmBFkaJGWQgXtyBpktgyw' \
+  -H 'content-length: 396' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Building suggest member share challenge a.","maxScore":56,"minScore":13,"description":"Service job power why book. Skill beyond under box decide.\nFood certain exactly crime. Treat computer social decade. Like suggest raise report eye cup senior.","estimatedTime":"6 weeks","previewFileId":"ffffe38d-b329-4175-9279-318cffe752a2","createdByUserId":"75641ef3-844a-4281-9c6f-d16860c217fe"}'

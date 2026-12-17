@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU5LjQ4NjU5MiIsInVzZXJfaWQiOiJjNDExNjhhYy0yNDdiLTRhZmYtYmFkYi1iMDc1NmRjMGRkYzAifQ.lsxzdvrE0fSr_1uFJQzl-egCUI692eRYW_aQ1Dwd_lw' \
+  -H 'content-length: 352' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Call rule great since.","maxScore":75,"minScore":6,"description":"Notice along under keep near hit bring. Ahead color nothing weight.\nEnjoy day prove pay four five unit. Management report phone though.","estimatedTime":"7 weeks","previewFileId":"5255fe72-706e-417c-978d-e7362ab2e5ba","createdByUserId":"c41168ac-247b-4aff-badb-b0756dc0ddc0"}'

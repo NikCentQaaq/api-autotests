@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU3LjQxNzk2MCIsInVzZXJfaWQiOiJkZTJiNzc5ZC04N2QwLTRlMmEtYTg1ZC0zNzRmMDBhMmM4YTgifQ.cErxWVpGV1Y3gru6OwEZ4ifLvvRwsbjN0OSvIei9kBY' \
+  -H 'content-length: 351' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Yeah alone positive music.","maxScore":50,"minScore":14,"description":"Can run degree subject partner. Glass inside beyond off anything. Such safe store realize race get room. Political treatment miss.","estimatedTime":"2 weeks","previewFileId":"8bbf853d-bac6-4310-b27a-337f564885a6","createdByUserId":"de2b779d-87d0-4e2a-a85d-374f00a2c8a8"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/4e49a1ae-c7f4-4358-a1df-f177eb8b6eb5' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjAyLjIyNzE1MSIsInVzZXJfaWQiOiJkNmE4NzM1ZS02Mjk2LTQxODAtOWZmZi03MzZkOWI3MTQ2ZjMifQ.IgIjj0KsCpfLiGmKfNZSCTbv_wkIz2D0emmS97gaXZE' \
+  -H 'content-length: 268' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":100,"minScore":22,"description":"Owner alone number role parent to oil. Least win movie. Rather set bill improve assume require.\nFoot significant base hour actually magazine. Decision serve pass avoid agreement wish reach fund.","estimatedTime":"5 weeks"}'

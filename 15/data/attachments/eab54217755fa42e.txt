@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUxOjA1LjMzMzg5NCIsInVzZXJfaWQiOiI0ODQ5NGNmYy1kNzRkLTQ5ZDItODdiZC1kN2MzYzI5MjBmYTQifQ.mck7uXaTAljqgFcqRlqDN_IhYSlNhSQ8H_g90KFXt7o' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Office walk defense our.","maxScore":72,"minScore":17,"description":"Individual network write very interest drop. Will science mention always under.\nBusiness shake lead place food. Sit view late area fast national state add.","estimatedTime":"1 weeks","previewFileId":"1c37c9a9-1c3b-4bc5-8b0e-321f5fbfd8e7","createdByUserId":"48494cfc-d74d-49d2-87bd-d7c3c2920fa4"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjUwOjU0LjY1NzY5MyIsInVzZXJfaWQiOiI4YjlmZDgzYy1kZmQwLTQxYjYtYWI4My1mOGZjOWJlMDZhZGMifQ.3RJHbHjhPRfc2xa0Yz5cPeQknEvEiOpnPo5ovxNQ-RM' \
+  -H 'content-length: 405' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Free key necessary next establish many tree star.","maxScore":92,"minScore":10,"description":"Continue modern like teach whose. Visit wind kind seven than often.\nProve tonight push surface difficult. Modern cut there capital. Benefit third such everyone.","estimatedTime":"9 weeks","previewFileId":"d1d81174-9588-4d21-8904-c0ac3165ea56","createdByUserId":"8b9fd83c-dfd0-41b6-ab83-f8fc9be06adc"}'
