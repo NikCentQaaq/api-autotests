@@ -41,13 +41,26 @@ class Fake:
 
     def email_length(self, length: int, domain: str = "example.com") -> str:
         """Генерирует email заданной длины."""
+        if length < 5:
+            raise ValueError('Минимальная длина email — 5 символов')
 
-        domain_length = len(domain) + 1  # @ и домен
-        name_length = length - domain_length
+        if length <= 6:
+            local_part = self.faker.lexify(text='?')
+            domain = self.faker.lexify(text='?')
+            tld = self.faker.lexify(text='?' * (length - 4))
 
-        name = self.faker.pystr(min_chars=name_length, max_chars=name_length)
+            return f'{local_part}@{domain}.{tld}'
 
-        return f"{name}@{domain}"
+        local_part = self.faker.lexify(text='?' * 10)
+        remaining_length = length - len(local_part) - len('@') - len('.com')
+
+        labels = []
+        while remaining_length > 0:
+            label_length = min(60, remaining_length)
+            labels.append('a' * label_length)
+            remaining_length -= label_length + 1
+
+        return f'{local_part}@{".".join(labels)}.com'
 
 
 

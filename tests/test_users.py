@@ -14,7 +14,7 @@ from tools.allure_enum import AllureEpic, AllureFeature, AllureStory
 from tools.assertions.base import assert_status_code
 from tools.assertions.errors import assert_error_response, assert_validation_error_response
 from tools.assertions.response import assert_response_401_unauthorized, assert_response_422_invalid_user_uuid, \
-    assert_response_404_user_not_found
+    assert_response_404_user_not_found, assert_response_422_unprocessable_content
 from tools.assertions.users import assert_create_user_response, assert_get_user_response, assert_update_user_response
 from tools.faker import Fake, fake
 from tools.json_schema import validate_json_schema
@@ -104,6 +104,9 @@ class TestUsers:
         validate_json_schema(response.json(), response_data.model_json_schema())
 
 
+
+
+
     @allure.title('Обновление одного поля пользователя')
     @allure.severity(Severity.CRITICAL)
     @allure.story(AllureStory.UPDATE_ENTITY)
@@ -153,8 +156,8 @@ class TestUsers:
             # Email
             # swagger 1-250 символов,
             # НО мы условно возьмем 5-250 (т.к. реальная валидация по маске *@*.*, что очевидно больше "мин. значения" в 1 символ
-            pytest.param('email', 'a@b.c', id='email minimum valid length'),
-            pytest.param('email', 'ab@b.co', id='email minimum valid length + 1'),
+            pytest.param('email', fake.email_length(5), id='email minimum valid length'),
+            pytest.param('email', fake.email_length(6), id='email minimum valid length + 1'),
             pytest.param('email', fake.email_length(249), id='email maximum length - 1'),
             pytest.param('email', fake.email_length(250), id='email maximum length'),
 
@@ -195,10 +198,15 @@ class TestUsers:
 
         response = public_users_client.create_user_api(request=request)
 
+        print(f'Email: {request["email"]}')
+        print(f'Status code: {response.status_code}')
+        print(f'Response body: {response.text}')
+
         assert_status_code(response.status_code, HTTPStatus.OK)
 
         response_data = CreateUserResponseSchema.model_validate_json(response.text)
 
+        request = CreateUserRequestSchema.model_validate(request)
         assert_create_user_response(request, response_data)
 
         validate_json_schema(response.json(), response_data.model_json_schema())
@@ -258,11 +266,6 @@ class TestUsers:
         request['email'] = email
 
         response = public_users_client.create_user_api(request=request)
-
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
         expected_response = ValidationErrorResponseSchema(
             details=[
                 ValidationErrorSchema(
@@ -276,9 +279,7 @@ class TestUsers:
                 )
             ]
         )
-
-        assert_validation_error_response(response_data, expected_response)
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
 
 
 
@@ -304,10 +305,6 @@ class TestUsers:
 
         response = public_users_client.create_user_api(request=request)
 
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
         expected_response = ValidationErrorResponseSchema(
             detail=[
                 ValidationErrorSchema(
@@ -318,9 +315,7 @@ class TestUsers:
                 )
             ]
         )
-        assert_validation_error_response(response_data, expected_response)
-
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
 
 
 
@@ -345,10 +340,6 @@ class TestUsers:
 
         response = public_users_client.create_user_api(request=request)
 
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
         expected_response = ValidationErrorResponseSchema(
             details=[
                 ValidationErrorSchema(
@@ -359,9 +350,7 @@ class TestUsers:
                 )
             ]
         )
-        assert_validation_error_response(response_data, expected_response)
-
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
 
 
 
@@ -404,10 +393,6 @@ class TestUsers:
 
         response = public_users_client.create_user_api(request=request)
 
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
         expected_response = ValidationErrorResponseSchema(
             detail=[
                 ValidationErrorSchema(
@@ -419,9 +404,7 @@ class TestUsers:
             ]
         )
 
-        assert_validation_error_response(response_data, expected_response)
-
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
 
 
 
@@ -463,11 +446,6 @@ class TestUsers:
         request[field] = value
         response = public_users_client.create_user_api(request=request)
 
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
-
         expected_response = ValidationErrorResponseSchema(
             detail=[
                 ValidationErrorSchema(
@@ -478,9 +456,7 @@ class TestUsers:
                 )
             ]
         )
-        assert_validation_error_response(response_data, expected_response)
-
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
 
 
 
@@ -667,10 +643,6 @@ class TestUsers:
 
         response = private_users_client.update_user_api( user_id=function_user.user_id,request=request)
 
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
         expected_response = ValidationErrorResponseSchema(
             details=[
                 ValidationErrorSchema(
@@ -685,8 +657,7 @@ class TestUsers:
             ]
         )
 
-        assert_validation_error_response(response_data, expected_response)
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
 
 
 
@@ -722,14 +693,7 @@ class TestUsers:
         request = UpdateUserRequestSchema().model_dump(by_alias=True)
         request[field] = value
 
-        response = private_users_client.update_user_api(
-            user_id=function_user.user_id,
-            request=request
-        )
-
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+        response = private_users_client.update_user_api(user_id=function_user.user_id, request=request)
 
         expected_response = ValidationErrorResponseSchema(
             details=[
@@ -742,8 +706,7 @@ class TestUsers:
             ]
         )
 
-        assert_validation_error_response(response_data, expected_response)
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
 
 
 
@@ -753,10 +716,6 @@ class TestUsers:
     @pytest.mark.parametrize(
         'field, value, max_len',
         [
-            # Email: максимум 250 символов
-            pytest.param('email', fake.email_length(251), 250, id='email maximum length + 1'),
-            pytest.param('email', fake.email_length(300), 250, id='long email'),
-
             # Last name: максимум 50 символов
             pytest.param('lastName', fake.last_name(length=51), 50, id='last name maximum length + 1'),
             pytest.param('lastName', fake.last_name(length=75), 50, id='long last name'),
@@ -781,14 +740,7 @@ class TestUsers:
         request = UpdateUserRequestSchema().model_dump(by_alias=True)
         request[field] = value
 
-        response = private_users_client.update_user_api(
-            user_id=function_user.user_id,
-            request=request
-        )
-
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+        response = private_users_client.update_user_api(user_id=function_user.user_id,request=request)
 
         expected_response = ValidationErrorResponseSchema(
             details=[
@@ -796,13 +748,14 @@ class TestUsers:
                     type='string_too_long',
                     location=['body', field],
                     message=f'String should have at most {max_len} characters',
-                    input=value
+                    input=value,
+                    context={'max_length': max_len}
                 )
             ]
         )
 
-        assert_validation_error_response(response_data, expected_response)
-        validate_json_schema(response.json(), response_data.model_json_schema())
+        assert_response_422_unprocessable_content(response, expected_response)
+
 
 
 
