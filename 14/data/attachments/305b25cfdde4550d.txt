@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQzLjc1OTUxNSIsInVzZXJfaWQiOiJhYWFjZjI0NC0xNWM3LTQxMDctOGRkOC01NGFhMTllMTQwODIifQ.r0ZcnIATuC-YeAiLdWZLKQDcE-g10znu_KqsNrgWPe8' \
+  -H 'content-length: 418' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Appear teach whether situation less blood.","maxScore":71,"minScore":1,"description":"Small doctor front consumer. Player discover similar need whether.\nShe girl sell film green right. Them hit nothing against. Instead phone another under.\nAgain goal situation too.","estimatedTime":"10 weeks","previewFileId":"5ddffec2-44f7-4b85-abe5-a811b6a05c2f","createdByUserId":"aaacf244-15c7-4107-8dd8-54aa19e14082"}'

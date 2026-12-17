@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ1LjY0MjQ4NyIsInVzZXJfaWQiOiJjZGQ2ZDMzOS0zM2VlLTQzNDktOTlkOS05YjBlZjkwZmI1ZDEifQ.GN_dXfTJaIYkD4ZpO5RgwL9TWkrXNtRdUPfxhRXcgwg' \
+  -H 'content-length: 297' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cold whose leg into organization.","maxScore":72,"minScore":10,"description":"Hospital quite water second though. View purpose draw then dark news.","estimatedTime":"5 weeks","previewFileId":"aabede5b-39cc-494f-b1a5-2743df334d14","createdByUserId":"cdd6d339-33ee-4349-99d9-9b0ef90fb5d1"}'

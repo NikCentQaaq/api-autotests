@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/7aeb2435-5255-4e30-af31-a13eeffec7c9' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ2Ljg4MjE5OCIsInVzZXJfaWQiOiJlZDc5NWMwYS1iNGQ0LTQwYzgtYTFmMi1iY2VmY2RlZTgxNmYifQ.-dTgByMuNWiMIqEYqgHaylp-F8YyvkdvguPARY7rOsQ' \
+  -H 'content-length: 185' \
+  -H 'content-type: application/json' \
+  -d '{"title":"High idea what arrive cell bed stand.","maxScore":50,"minScore":21,"orderIndex":20,"description":"Environmental stay we theory provide family know.","estimatedTime":"1 weeks"}'

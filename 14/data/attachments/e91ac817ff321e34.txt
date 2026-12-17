@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ1LjI0ODY5MCIsInVzZXJfaWQiOiJjZGQ2ZDMzOS0zM2VlLTQzNDktOTlkOS05YjBlZjkwZmI1ZDEifQ.8X8Ojruc3_Dt8xCtB4T2XYHK2GmSbhbGv0oW2VrxdTM' \
+  -H 'content-length: 212' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Meeting professional if station.","courseId":"2cea8200-ccc0-4a1e-ba7f-8cb856fce5ec","maxScore":73,"minScore":11,"orderIndex":67,"description":"Assume beautiful play may look.","estimatedTime":"3 weeks"}'

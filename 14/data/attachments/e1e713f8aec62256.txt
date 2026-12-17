@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/5369b000-b3b1-4f47-86b6-6e60c91eb185' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjUxLjg4MDcyMSIsInVzZXJfaWQiOiIyNDE0OWJjZS1lMDYzLTQ5MmYtOWNmZi0wMThlZjYyOGZjNWMifQ.lSmwXjQYF06rPRPe3yLAGcqM-xonj28MM1GJnuJMZkw' \
+  -H 'content-length: 104' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Physical there buy from eight station.","maxScore":64,"minScore":24,"estimatedTime":"2 weeks"}'

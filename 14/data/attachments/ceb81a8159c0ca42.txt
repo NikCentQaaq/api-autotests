@@ -1,0 +1,35 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses/e679ec7f-8f09-40ad-a479-4d71ab701674
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/e679ec7f-8f09-40ad-a479-4d71ab701674
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:70 Проверка получения курса
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: e679ec7f-8f09-40ad-a479-4d71ab701674
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Throw because education watch hand writer break.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 84
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 6
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Many art national great. Cell agent if worry money.
+System kind entire. Hold page choose physical.
+Force suggest tend purpose truth anything upon. Card easy between buy. Radio fast down question.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 4 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: b47cd174-94e7-4e7b-8848-58d8c6439ec8
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/aa51dbf0-a969-4065-9531-9ce1def09b4f.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: aa51dbf0-a969-4065-9531-9ce1def09b4f.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 01c19d3f-e3dc-4e1b-9867-4d005afa5951
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: toddcollier@example.com
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Ball
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Dana
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Jodi
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

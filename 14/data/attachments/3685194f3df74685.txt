@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/76feebe9-7b92-4c89-a333-9641d1f928f2' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjUzLjI3ODA1NCIsInVzZXJfaWQiOiJkNTc2ZmQxYi03MGYwLTQzNGYtYTY0ZC1jMGJiZDIxOWJkOTkifQ.kPwOw8NQmoS-fJLorOqMjK7xfTxjNEQK7RMNaOEWwcs' \
+  -H 'content-length: 238' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Over civil entire pass cup hundred.","maxScore":82,"minScore":26,"description":"Nearly nice let former during type remember. Old then discussion share state figure anything. Walk but opportunity land far decade according role."}'

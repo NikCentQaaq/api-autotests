@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQwLjg4Mjc3OCIsInVzZXJfaWQiOiI0ZmFhYjY2Zi0yOTk1LTQwYjItYTFmOC03ZmNlZTc1M2Q5MGMifQ.eOuG9YHJci-1OJTq6IAJ7traBSipUuGHMv3_vLz4Wmc' \
+  -H 'content-length: 407' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Tonight work sound least color city.","maxScore":78,"minScore":27,"description":"Blood marriage song assume. Country bag practice recently. Scientist measure rise station big author.\nStuff method low investment area member newspaper. Himself business year.","estimatedTime":"6 weeks","previewFileId":"6989101a-3a45-4f3b-8780-9cb6fc05abfe","createdByUserId":"4faab66f-2995-40b2-a1f8-7fcee753d90c"}'

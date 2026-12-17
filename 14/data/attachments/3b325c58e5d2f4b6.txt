@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQyLjEzMjU1MiIsInVzZXJfaWQiOiI1Njc3YTFmZC1iODcwLTQxMTEtYjU5NC01YmJkZGZjODk2ZTIifQ.rSnFearJpAMxb0C-hT3-eiWJYbeYqmOfxYyjBS39I-E' \
+  -H 'content-length: 272' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Six story reality your continue another sing.","maxScore":66,"minScore":6,"description":"Her agency TV mind nation course.","estimatedTime":"5 weeks","previewFileId":"bf78f1d0-9216-4424-871b-0457bed4db70","createdByUserId":"5677a1fd-b870-4111-b594-5bbddfc896e2"}'

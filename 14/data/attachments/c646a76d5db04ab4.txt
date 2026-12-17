@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/ac1d7024-9853-4ef9-8ca4-52063a3e9657' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQwLjg4Mjc3OCIsInVzZXJfaWQiOiI0ZmFhYjY2Zi0yOTk1LTQwYjItYTFmOC03ZmNlZTc1M2Q5MGMifQ.eOuG9YHJci-1OJTq6IAJ7traBSipUuGHMv3_vLz4Wmc' \
+  -H 'content-length: 228' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Against seek for there surface.","description":"Traditional authority answer. Decide long answer. Reduce reveal body mouth board.\nQuickly send claim difficult. Claim somebody week likely middle eye scene production."}'

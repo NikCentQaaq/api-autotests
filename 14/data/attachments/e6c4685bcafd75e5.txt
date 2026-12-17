@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/997bf9bb-5500-48e6-b8b4-336d444310ba' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ3LjcyMzM4MiIsInVzZXJfaWQiOiIwZjBjNGZiOC0wZTA0LTQwMzUtODVlMi1mM2Q1YzYxZTAxNWQifQ.MrUWJmR6i4VaVxhP9HxtF1ZGIe5GOH115HE4-cVZ85U' \
+  -H 'content-length: 203' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":99,"minScore":20,"description":"Dog partner wind far human source role. Back consider different oil answer fight. Off action action example approach bag both grow.","estimatedTime":"3 weeks"}'

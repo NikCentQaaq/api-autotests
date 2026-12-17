@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjUwLjIyOTUwMyIsInVzZXJfaWQiOiJlYjI1NmZlNi1jYWEzLTQ4Y2QtOGY1Yy1mYTZlZGU2NzU3MzgifQ.tECcMVa9_VJDjCrbhJLrHdDm6dxrEWcdm1eyI-kiL6U' \
+  -H 'content-length: 320' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Successful financial occur break response.","maxScore":78,"minScore":15,"description":"Heavy who condition capital. Major a less find pressure city. Science shake my bag.","estimatedTime":"8 weeks","previewFileId":"d9b87fe1-6a52-475d-89af-922fb0d31e05","createdByUserId":"eb256fe6-caa3-48cd-8f5c-fa6ede675738"}'

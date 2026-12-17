@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/e0b4d0c8-f38e-4e06-8c62-fd2ee3e2d466' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjU4LjMyMzk5NCIsInVzZXJfaWQiOiJlMGI0ZDBjOC1mMzhlLTRlMDYtOGM2Mi1mZDJlZTNlMmQ0NjYifQ.FV1i2WqthCoVc42KXQWEsCNHIqf_oxsP75zU5CtA9XQ' \
+  -H 'content-length: 23' \
+  -H 'content-type: application/json' \
+  -d '{"lastName":"Atkinson"}'

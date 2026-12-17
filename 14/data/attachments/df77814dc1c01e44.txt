@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ2LjI5OTMwMyIsInVzZXJfaWQiOiI2YzJmNjU3OC1jZDM4LTRjZWUtYjdmMi05YzczZjM1YzliZGIifQ.NqECpwnzqibKdrU-cIQNWdJ4MujAiio3wAbDkL6NSps' \
+  -H 'content-length: 366' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Seat live who manager away group act writer.","maxScore":60,"minScore":30,"description":"Matter phone hot world best other store building.\nCamera security analysis bring live early tell. Book face difficult surface.","estimatedTime":"6 weeks","previewFileId":"0b2ea5fc-0626-408a-ac68-1f1564295ea9","createdByUserId":"6c2f6578-cd38-4cee-b7f2-9c73f35c9bdb"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjUxLjg4MDcyMSIsInVzZXJfaWQiOiIyNDE0OWJjZS1lMDYzLTQ5MmYtOWNmZi0wMThlZjYyOGZjNWMifQ.lSmwXjQYF06rPRPe3yLAGcqM-xonj28MM1GJnuJMZkw' \
+  -H 'content-length: 292' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nice because size.","maxScore":75,"minScore":22,"description":"Word cut he else today. Send try difference. High figure ever young clear city.","estimatedTime":"5 weeks","previewFileId":"ccbb189c-6dfa-4225-bafa-47669139038d","createdByUserId":"24149bce-e063-492f-9cff-018ef628fc5c"}'

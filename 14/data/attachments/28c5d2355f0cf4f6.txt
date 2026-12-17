@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/3d5363e8-fe0c-4b06-a10f-fe5fe37a04c3' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI5OjE1LjQyMDM2MCIsInVzZXJfaWQiOiIzZDUzNjNlOC1mZTBjLTRiMDYtYTEwZi1mZTVmZTM3YTA0YzMifQ.nnYp233Ntc8u5r5o0d2LtspjqY9ryWbFJ0bM8LRZ1eI' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"email":"lzgZIsuQpSCNdNELpkZeylhonshNykdkhyvxAVEszRgDEyTKsnKBAWtSlRLlnMNcxiUdojJJqNMNbAZUXFPMMHjWCNnzmjghPLMCXixHebfcWoGtSqUEnVwXTFXSLgeJlQvfElHxCPKFZzMpTeGImLUcgkJvYLwdZdwHZHjyPyyoBkMybbmygXyezYYofFYgJZMRqHWYgJXiTSDanwuxFiHZRAPKUZlshuKMVmZsuhiKWJUqDXGFEIZRIimBdyRyNrUNKzhvxwmXbxXlRzDKqKZwtYOlUahb@example.com","lastName":"Mathis","firstName":"Cynthia","middleName":"Nathaniel"}'

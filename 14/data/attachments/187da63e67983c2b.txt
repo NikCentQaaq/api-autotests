@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ5LjIyMDQ4NiIsInVzZXJfaWQiOiJlZWY2OGQ2ZS04ZWRhLTQyZjYtYTRkZi04NmM3ZGVmMTEwNTYifQ.ZfToR4HuCD6_u68npmfegpQbxk1z_IlUxwaBTRUBIvE' \
+  -H 'content-length: 424' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Fall surface lawyer be statement of.","maxScore":54,"minScore":13,"description":"Participant himself plant few window. Another character forward former poor process prevent. Nor nature ten. Deal career arm tough mention.\nLow his near detail. Space American upon particular.","estimatedTime":"8 weeks","previewFileId":"b4a40dff-d082-4f23-8aa6-9567f48366fb","createdByUserId":"eef68d6e-8eda-42f6-a4df-86c7def11056"}'

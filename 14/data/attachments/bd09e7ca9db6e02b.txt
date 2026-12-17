@@ -1,0 +1,36 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses?userId=aaacf244-15c7-4107-8dd8-54aa19e14082
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses?userId=aaacf244-15c7-4107-8dd8-54aa19e14082
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:126 Проверка получения списка курсов
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина courses равна 1
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 13c42f3d-6867-4887-9d4b-4d85cc913742
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Appear teach whether situation less blood.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 71
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 1
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Small doctor front consumer. Player discover similar need whether.
+She girl sell film green right. Them hit nothing against. Instead phone another under.
+Again goal situation too.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 10 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 5ddffec2-44f7-4b85-abe5-a811b6a05c2f
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/a96b4409-1111-4393-bf7c-9c98b9107135.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: a96b4409-1111-4393-bf7c-9c98b9107135.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: aaacf244-15c7-4107-8dd8-54aa19e14082
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: burkejames@example.com
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Kim
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Brian
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: John
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

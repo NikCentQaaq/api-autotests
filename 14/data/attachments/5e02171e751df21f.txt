@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/50e16235-f288-44b0-8875-2b86ddb1737e' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ2LjI5OTMwMyIsInVzZXJfaWQiOiI2YzJmNjU3OC1jZDM4LTRjZWUtYjdmMi05YzczZjM1YzliZGIifQ.NqECpwnzqibKdrU-cIQNWdJ4MujAiio3wAbDkL6NSps' \
+  -H 'content-length: 244' \
+  -H 'content-type: application/json' \
+  -d '{"title":"From purpose approach off student two glass.","maxScore":61,"minScore":27,"description":"Public pressure art myself. Simple difficult Mr turn teacher mother. Well international lay put source report travel.","estimatedTime":"3 weeks"}'

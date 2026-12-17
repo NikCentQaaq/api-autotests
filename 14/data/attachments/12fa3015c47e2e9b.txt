@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ1LjA1ODEyNCIsInVzZXJfaWQiOiIwMWMxOWQzZi1lM2RjLTRlMWItOTg2Ny00ZDAwNWFmYTU5NTEifQ.MsFAEk8GUslCuaiox_Dfs9ApRJgi7vChYo4LpGTzXZc' \
+  -H 'content-length: 439' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Throw because education watch hand writer break.","maxScore":84,"minScore":6,"description":"Many art national great. Cell agent if worry money.\nSystem kind entire. Hold page choose physical.\nForce suggest tend purpose truth anything upon. Card easy between buy. Radio fast down question.","estimatedTime":"4 weeks","previewFileId":"b47cd174-94e7-4e7b-8848-58d8c6439ec8","createdByUserId":"01c19d3f-e3dc-4e1b-9867-4d005afa5951"}'

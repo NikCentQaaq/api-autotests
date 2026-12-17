@@ -1,0 +1,8 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 403 Forbidden  http://localhost:8000/api/v1/users
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 403
+INFO     ERROR_ASSERTIONS:errors.py:24 Проверка ответа с обычной ошибкой
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "details". Ожидаемое: User with email terryrobert@example.org already exists
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

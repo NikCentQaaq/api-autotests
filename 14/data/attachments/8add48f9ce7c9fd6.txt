@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjU0LjUyNjE4NCIsInVzZXJfaWQiOiIxYjhkODIzYy0xYTRkLTQ0OTktYWU0Mi0wNTM4ZTg3YWQzZTUifQ.CryUpNMTX-ykpEBd9-UfEkkP8-kRhn7wnFlQWFefPSY' \
+  -H 'content-length: 417' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Week ask science black.","maxScore":66,"minScore":26,"description":"End drive thought hospital voice.\nEducation animal several both. Very become focus include career research. President language computer condition prove choice art. High improve we hour money leader.","estimatedTime":"2 weeks","previewFileId":"f9e47788-ae24-4853-bbd9-ad4784d55a95","createdByUserId":"1b8d823c-1a4d-4499-ae42-0538e87ad3e5"}'

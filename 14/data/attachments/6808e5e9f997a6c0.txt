@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ3LjcyMzM4MiIsInVzZXJfaWQiOiIwZjBjNGZiOC0wZTA0LTQwMzUtODVlMi1mM2Q1YzYxZTAxNWQifQ.MrUWJmR6i4VaVxhP9HxtF1ZGIe5GOH115HE4-cVZ85U' \
+  -H 'content-length: 359' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Reality similar statement.","maxScore":52,"minScore":27,"description":"Action yourself value black professional career book. Information sit point learn indicate public. Catch training country machine guy yet.","estimatedTime":"9 weeks","previewFileId":"492f345a-440e-4b4f-98bf-e7207e5723bc","createdByUserId":"0f0c4fb8-0e04-4035-85e2-f3d5c61e015d"}'

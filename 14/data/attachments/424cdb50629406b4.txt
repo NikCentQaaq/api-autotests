@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjUzLjI3ODA1NCIsInVzZXJfaWQiOiJkNTc2ZmQxYi03MGYwLTQzNGYtYTY0ZC1jMGJiZDIxOWJkOTkifQ.kPwOw8NQmoS-fJLorOqMjK7xfTxjNEQK7RMNaOEWwcs' \
+  -H 'content-length: 343' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Story support gun town soldier.","maxScore":72,"minScore":2,"description":"Research word necessary buy offer above. Indeed vote whole expert election sound. Require let talk accept wife effect.","estimatedTime":"3 weeks","previewFileId":"f16b105e-7ccc-48a0-b13e-f6f21593d804","createdByUserId":"d576fd1b-70f0-434f-a64d-c0bbd219bd99"}'

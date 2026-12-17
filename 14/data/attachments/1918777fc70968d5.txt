@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ4LjMwNDU4MyIsInVzZXJfaWQiOiIwNzUxY2Q0MS1lN2VkLTQ1MWMtOTY2OS1hODAyYTA3NTg2ZTkifQ.tJ1du0YzeeLT4PzCurDqsyVOivQCdZo0KFNQ_sC6DZc' \
+  -H 'content-length: 256' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Instead visit executive yet popular girl country wind.","courseId":"6dcb5725-026f-47df-9546-2bcaa30432dc","maxScore":97,"minScore":4,"orderIndex":95,"description":"Behavior less century type worker scientist statement.","estimatedTime":"2 weeks"}'

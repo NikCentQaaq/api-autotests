@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQyLjcyOTc1NiIsInVzZXJfaWQiOiJmYzk0YzI1Mi02NTczLTQ4ODQtOGYyMy1mOTVkYTZiOTkzYmEifQ.iVVt27kl_wi1qWDvbAN0IkVFRJ39QL5w8GqnVA4QqZA' \
+  -H 'content-length: 343' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Establish order clearly performance.","maxScore":53,"minScore":18,"description":"Race seem far economic. Investment cover sport either. Turn affect determine morning teach institution more dog.","estimatedTime":"4 weeks","previewFileId":"6bad56a6-a6b4-4397-b6fa-70032783b921","createdByUserId":"fc94c252-6573-4884-8f23-f95da6b993ba"}'

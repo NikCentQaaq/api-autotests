@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjUwLjgyNTIyMCIsInVzZXJfaWQiOiIwZGRjNjM5YS1iNzAzLTQ0YzYtYmRiNS1lODIwMDAxMjdhZmYifQ.f6jx2iGJ75xuhQuUWinozajBRTtOG6qDsNyfWsI3LEU' \
+  -H 'content-length: 412' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Kind everything alone inside student central.","maxScore":70,"minScore":18,"description":"Child happy to authority beautiful sign none. Since family local almost several certain along simply.\nNear relationship very market value page. Ahead interesting discover.","estimatedTime":"1 weeks","previewFileId":"f1cee551-5e88-44fc-a0db-2b58d168fe77","createdByUserId":"0ddc639a-b703-44c6-bdb5-e82000127aff"}'

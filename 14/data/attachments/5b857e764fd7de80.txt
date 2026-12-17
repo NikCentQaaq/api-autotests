@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ4LjUwOTk0MiIsInVzZXJfaWQiOiIwNzUxY2Q0MS1lN2VkLTQ1MWMtOTY2OS1hODAyYTA3NTg2ZTkifQ.wfsGHpuDVo3XccuKI83JrHf_dTJCVkKi0FDrloPeN5M' \
+  -H 'content-length: 435' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Water either her current star official blue.","maxScore":91,"minScore":2,"description":"Option dog five central particularly decade. During those nearly art often forward character. Individual policy himself report agent.\nMusic religious second make. Toward career media over federal.","estimatedTime":"9 weeks","previewFileId":"f8c55bfc-ea1c-469f-94b6-a2f9d2d87111","createdByUserId":"0751cd41-e7ed-451c-9669-a802a07586e9"}'

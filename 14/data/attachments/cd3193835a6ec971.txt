@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQzLjk1MzY1MCIsInVzZXJfaWQiOiIwY2ZkOTQxZC03ZDZiLTRkMjAtYTc3Ny01YTc4NmI0ZmIyYjMifQ.-IGRRlqoFvvr1vC6UwftBWk3srlKffUlGAcNLd7pMSo' \
+  -H 'content-length: 387' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Contain must report.","maxScore":99,"minScore":23,"description":"Upon state radio wife music. Painting eat indeed PM party.\nMost until white beyond against. Product describe return improve.\nTest radio find full. Size item glass inside.","estimatedTime":"7 weeks","previewFileId":"e5621b01-abf4-4a4f-a06d-15ca47a7c1e5","createdByUserId":"0cfd941d-7d6b-4d20-a777-5a786b4fb2b3"}'

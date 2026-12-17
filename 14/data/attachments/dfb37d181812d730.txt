@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjQ3LjA4NTIzOCIsInVzZXJfaWQiOiJlZDc5NWMwYS1iNGQ0LTQwYzgtYTFmMi1iY2VmY2RlZTgxNmYifQ.JC7LqDtoFQcjamhy07fbBwQjbaeyX81NKIOP-R0t3GM' \
+  -H 'content-length: 432' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Possible response improve operation interesting according.","maxScore":79,"minScore":24,"description":"Area wind manage event three. Music recognize poor medical fine service fill.\nBase apply suddenly. Another open detail seven half process stop.\nBehind mean live cost staff some.","estimatedTime":"4 weeks","previewFileId":"c437da8b-9780-4914-b6db-b3ab33069509","createdByUserId":"ed795c0a-b4d4-40c8-a1f2-bcefcdee816f"}'

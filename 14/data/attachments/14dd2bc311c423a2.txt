@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/3e8e6cbe-de89-4661-bf7a-ee00b5edbf97' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA1OjI4OjUwLjgyNTIyMCIsInVzZXJfaWQiOiIwZGRjNjM5YS1iNzAzLTQ0YzYtYmRiNS1lODIwMDAxMjdhZmYifQ.f6jx2iGJ75xuhQuUWinozajBRTtOG6qDsNyfWsI3LEU' \
+  -H 'content-length: 241' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Appear feeling each.","maxScore":55,"description":"Medical Democrat bill decade soldier quality since. Hand research loss quickly direction whatever truth available. Republican miss add painting century.","estimatedTime":"3 weeks"}'
