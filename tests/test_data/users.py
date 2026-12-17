@@ -2,7 +2,6 @@ import pytest
 
 
 
-
 INVALID_UUID_FORMAT = (
     'invalid-id',
     'Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `i` at 1',

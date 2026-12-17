@@ -80,6 +80,7 @@ class Fake:
         """
         return self.faker.password(length=length)
 
+
     def last_name(self, length: int | None = None) -> str:
         """
         Генерирует случайную фамилию.

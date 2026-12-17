@@ -28,21 +28,37 @@ class FilesClient(APIClient):
 
     @tracker.track_coverage_httpx(APIRoutes.FILES)
     @allure.step('Создание файла')
-    def create_file_api(self, request: CreateFileRequestSchema) -> Response:
+    def create_file_api(self, request: CreateFileRequestSchema | dict) -> Response:
         """
         Метод создания файла.
 
         :param request: Словарь с filename, directory, upload_file.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        return self.post(
-            APIRoutes.FILES,
-            data=request.model_dump(by_alias=True, exclude={'upload_file'}),
+        # если request= модель, конвертируем в json
+        if isinstance(request, CreateFileRequestSchema):
+            request_data = request.model_dump(by_alias=True, exclude={'upload_file'})
             # Файл загружается как отдельный параметр, а не через form data.
             #  exclude={'upload_file'} ИСКЛЮЧАЕМ
-            files={"upload_file": request.upload_file.read_bytes()}
-        )  # Если тип pydantic. FilePath - использовать встроенный метод read_bytes(),
-        # чтобы сразу получить содержимое файла
+            upload_file = request.upload_file.read_bytes()
+            # Если тип pydantic. FilePath - использовать встроенный метод read_bytes(),
+            # чтобы сразу получить содержимое файла
+
+        else:
+            request_data = request
+            # Сразу передаем словарь
+            upload_file = request_data.pop('upload_file', None)
+
+            if upload_file is not None:
+                upload_file = upload_file.read_bytes()
+
+        files = {"upload_file": upload_file} if upload_file is not None else None
+
+        return self.post(
+            APIRoutes.FILES,
+            data=request_data,
+            files=files
+        )
 
 
 
