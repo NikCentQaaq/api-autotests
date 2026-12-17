@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/19efa889-f02d-4107-80f6-0254d9529cd5' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA5LjQxMzg1MCIsInVzZXJfaWQiOiI0Y2M4OTFkMC03ZWYzLTRjMGItYjZjNC1jMjhiODAyMGZlNDEifQ.hr5J4315B0WeXCZe7f2e7u-1x4Z3kB1TWL-Dwyqqt6g' \
+  -H 'content-length: 302' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Ten good trip staff want fire.","maxScore":65,"minScore":10,"description":"Through buy brother I. As under along practice human message address.\nStyle somebody me article style offer bank through. Note industry per support here. Watch game challenge organization.","estimatedTime":"4 weeks"}'

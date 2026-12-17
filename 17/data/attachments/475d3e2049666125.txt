@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjAxLjk5MjQ2MiIsInVzZXJfaWQiOiI3YTBlZDEwYi04NmI2LTRiMTQtODc2Yy1hNzFhZTRjNjc4MjcifQ.DVD62bCQ19plZ7kbFIE3O4Q0_g52Lbha5uWu9CyViE0' \
+  -H 'content-length: 215' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Large amount similar place.","courseId":"931b0e82-6a28-4a2d-8e4f-fdc7c6836f72","maxScore":56,"minScore":14,"orderIndex":15,"description":"Study bill report table room wall save.","estimatedTime":"1 weeks"}'

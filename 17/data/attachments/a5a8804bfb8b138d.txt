@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/a99d93ed-faae-4c14-b5d5-617d32a511a4' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjE0LjEwMjg4NiIsInVzZXJfaWQiOiI4M2RmYjk3NS1kZWZjLTQzNTctOTdiOC1mM2E0MDM2YTg3NDQifQ.KsDosc-BITWEN9rspVDC_7e7xY6oa_70ZF-hDAmjryw' \
+  -H 'content-length: 284' \
+  -H 'content-type: application/json' \
+  -d '{"title":"World property official third.","maxScore":59,"description":"Color toward speech finally focus social themselves also. Stand money positive Congress.\nBehavior some part past son. Computer act crime wish how just. Poor successful learn certainly.","estimatedTime":"6 weeks"}'

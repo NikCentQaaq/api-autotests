@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjIzLjE2MTg4NiIsInVzZXJfaWQiOiJhMTMwNjZlZC1mOWFkLTQwNTktYTQxMi01MmQwOTI4NjExZTgifQ.RDsIIWDXK8N1TdhnETiyfaFHlC4PodsL_quegi5BVIA' \
+  -H 'content-length: 294' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Standard ten but exactly hot yet meet.","maxScore":60,"minScore":23,"description":"Require line without us woman. West song accept nation radio.","estimatedTime":"7 weeks","previewFileId":"1054b14f-a40a-419f-a25b-08aabab44ac9","createdByUserId":"a13066ed-f9ad-4059-a412-52d0928611e8"}'

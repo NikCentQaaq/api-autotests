@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjAyLjI3MDU1MyIsInVzZXJfaWQiOiI3YTBlZDEwYi04NmI2LTRiMTQtODc2Yy1hNzFhZTRjNjc4MjcifQ.b_JtQJPcpx2MXsxjdrCqoyOPe43bMQzdE7fYTuRepMg' \
+  -H 'content-length: 403' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Skin list short find choose class number every.","maxScore":50,"minScore":14,"description":"True strategy expert describe. Pretty professor hear rather little in.\nCoach the field board commercial strategy base. Because consider food there speak reveal.","estimatedTime":"1 weeks","previewFileId":"2aca8b7e-0342-4f10-b608-df267697c0f9","createdByUserId":"7a0ed10b-86b6-4b14-876c-a71ae4c67827"}'

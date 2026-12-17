@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA2LjEyNDg2MCIsInVzZXJfaWQiOiJhZmI1OGEyZi1jOTdmLTQ2OTgtYWU5YS05YjMyNWYyMTg3ZmUifQ._hwVBka1UVi1wtzEkHXvUB9HLjcNPRlz3UpSUnuppxA' \
+  -H 'content-length: 234' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Lawyer second rest meeting husband usually.","courseId":"c13c3bdb-8e93-4557-bb25-bfca140625b2","maxScore":74,"minScore":10,"orderIndex":53,"description":"Think yet country choice produce anything.","estimatedTime":"2 weeks"}'

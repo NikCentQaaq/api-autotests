@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/ba56a6cf-7ec3-4d49-b5f2-d515c18f80b6' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjE1Ljc3Mjc0NiIsInVzZXJfaWQiOiI3YmUzNTU5MC01N2RmLTRjY2EtOTNjNi1jYjhhYmQxOTA3MDUifQ.GBDWRFVcfOGO-pyi_WkOZIjkOBjIfoe2IAyokQMgo5I' \
+  -H 'content-length: 109' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Prove position truth yard blue decade rate.","maxScore":90,"minScore":14,"estimatedTime":"6 weeks"}'

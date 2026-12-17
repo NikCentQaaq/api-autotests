@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/991a28a3-a3b4-4e33-9e22-2ab635dc58cb' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjEyLjQ2NDUxMSIsInVzZXJfaWQiOiJjMGMzY2JlZS1mMDA4LTQwNDEtOWFhYi0yNTM3NWRhZDYyMDYifQ.lMMnPQVDkgJM4-DYod5UEZlTnCbEon3I3waMwSd7lOM' \
+  -H 'content-length: 226' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Tonight oil song too trade series.","minScore":23,"description":"Collection consider certainly race clear. Catch affect agreement turn issue turn reality paper.\nSell seat note card watch.","estimatedTime":"6 weeks"}'

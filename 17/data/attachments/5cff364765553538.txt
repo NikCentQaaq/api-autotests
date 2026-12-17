@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjEwLjgxMjczNCIsInVzZXJfaWQiOiJhM2Q2OWRmOS0zOGJhLTRkNmQtODk5Yy04MzM4N2M3NGY5MzgifQ.x_IDI__obB51WNlV2CthJECd0m7KD8wh5-1HC324Go0' \
+  -H 'content-length: 306' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Past reflect president.","maxScore":72,"minScore":6,"description":"Blue fill really fish. Assume father almost nature. Item sort form fall bit brother tell.","estimatedTime":"8 weeks","previewFileId":"a46384de-0a48-4c0c-8bcc-dd2963da50bc","createdByUserId":"a3d69df9-38ba-4d6d-899c-83387c74f938"}'

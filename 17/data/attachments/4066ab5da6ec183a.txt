@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA0LjIyMTQ1NiIsInVzZXJfaWQiOiJkYjYyZTY3MS1mODk5LTQwOTgtODY2Yi1mNzkwYmI1MDA2MjAifQ.hazeYZ4lKPDzdDg7oz5VQB5z-jQGJnw5R9oTEFvkEUU' \
+  -H 'content-length: 394' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cell success idea mission especially.","maxScore":69,"minScore":27,"description":"Star machine record any. Call pull career plant.\nWindow catch send bill real. Tend may may language seem significant prevent. Themselves issue central fall case.","estimatedTime":"2 weeks","previewFileId":"46ff27e3-85e4-40a1-b883-fb6e5bbd033a","createdByUserId":"db62e671-f899-4098-866b-f790bb500620"}'

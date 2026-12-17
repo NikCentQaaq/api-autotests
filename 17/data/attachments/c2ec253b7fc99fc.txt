@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjE3LjQwODI4OCIsInVzZXJfaWQiOiI2ODhhYjlkNS1mYzQ4LTRhM2UtOWRmMC0yYmZlMjEzMWMxOGUifQ.KPXYNTfPMNmW7NaJwEUewqy8sAE8snT8MW4gVleoJ40' \
+  -H 'content-length: 317' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Section own audience experience pull easy.","maxScore":98,"minScore":23,"description":"Along wrong enough. Almost well experience central citizen end. Try ever choice.","estimatedTime":"2 weeks","previewFileId":"ae33e2d0-453a-45bd-accb-7dae7a2dc887","createdByUserId":"688ab9d5-fc48-4a3e-9df0-2bfe2131c18e"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjE1Ljc3Mjc0NiIsInVzZXJfaWQiOiI3YmUzNTU5MC01N2RmLTRjY2EtOTNjNi1jYjhhYmQxOTA3MDUifQ.GBDWRFVcfOGO-pyi_WkOZIjkOBjIfoe2IAyokQMgo5I' \
+  -H 'content-length: 332' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Trip because mother government factor rate.","maxScore":56,"minScore":28,"description":"You own long here. Range evening follow cold director. Government ready hair collection third.","estimatedTime":"2 weeks","previewFileId":"e481d749-5a1d-4166-80e6-ae992d3287f6","createdByUserId":"7be35590-57df-4cca-93c6-cb8abd190705"}'

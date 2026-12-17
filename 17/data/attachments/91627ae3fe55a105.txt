@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjE5LjMxMzg2OSIsInVzZXJfaWQiOiI0NTNkNDgzNi01ZjU2LTQ5ZTEtOWEzYS03NGVlY2MzODA2MTEifQ.O30D7LrwNt_DBb0xLO3VZXsMTC7wVSRF70x1sf5CpjA' \
+  -H 'content-length: 356' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Responsibility nothing green really summer piece reason job.","maxScore":94,"minScore":23,"description":"His yes drug garden. Model garden family development decision direction. War generation professional.","estimatedTime":"9 weeks","previewFileId":"18542d35-5e4c-4551-8686-ca86e0fa8f69","createdByUserId":"453d4836-5f56-49e1-9a3a-74eecc380611"}'

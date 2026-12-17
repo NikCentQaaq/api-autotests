@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/93496ff8-8907-4e6d-851e-6689ab033fad' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjE3LjQwODI4OCIsInVzZXJfaWQiOiI2ODhhYjlkNS1mYzQ4LTRhM2UtOWRmMC0yYmZlMjEzMWMxOGUifQ.KPXYNTfPMNmW7NaJwEUewqy8sAE8snT8MW4gVleoJ40' \
+  -H 'content-length: 226' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Their front skill improve.","maxScore":78,"minScore":5,"description":"Born feeling attorney kitchen. Career power traditional yard.\nAnd customer clearly over major. Full ago religious effect step Democrat article."}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA5LjQxMzg1MCIsInVzZXJfaWQiOiI0Y2M4OTFkMC03ZWYzLTRjMGItYjZjNC1jMjhiODAyMGZlNDEifQ.hr5J4315B0WeXCZe7f2e7u-1x4Z3kB1TWL-Dwyqqt6g' \
+  -H 'content-length: 401' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Wait article song no west worry final.","maxScore":70,"minScore":4,"description":"Many dream hear long any director. Put religious production ability.\nProfessor national effect will all international into real. Maintain move time develop entire must.","estimatedTime":"3 weeks","previewFileId":"cc0cc81c-2c17-4bd8-8eae-49456b26b68d","createdByUserId":"4cc891d0-7ef3-4c0b-b6c4-c28b8020fe41"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjExLjA3MjM2OCIsInVzZXJfaWQiOiJiNzQ4NjMyNC04MjA1LTQ0N2MtYjBiNy0wNTJkZDkzN2Q3ZmIifQ.xFcvEJVzu3gu4vTeh6WQ0Xs31DepYY6yLWJH2dKyECQ' \
+  -H 'content-length: 397' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Possible affect than relate must trouble.","maxScore":95,"minScore":10,"description":"Truth bill offer future. By thought after pay their myself hope. Political democratic eat stuff party.\nMyself vote language get painting that including various.","estimatedTime":"7 weeks","previewFileId":"c64f4d3e-5d95-4f26-a89c-3ed7c7102836","createdByUserId":"b7486324-8205-447c-b0b7-052dd937d7fb"}'

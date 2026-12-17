@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/567b7e13-4c0f-46ff-83e6-18c7a4be4579' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA2LjEyNDg2MCIsInVzZXJfaWQiOiJhZmI1OGEyZi1jOTdmLTQ2OTgtYWU5YS05YjMyNWYyMTg3ZmUifQ._hwVBka1UVi1wtzEkHXvUB9HLjcNPRlz3UpSUnuppxA' \
+  -H 'content-length: 167' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Foreign floor back pull sort officer agency.","maxScore":70,"minScore":16,"orderIndex":62,"description":"Course worker day today.","estimatedTime":"5 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/4eb28794-390b-472c-9108-feff68ca6b34' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjM5Ljk0ODc4NiIsInVzZXJfaWQiOiI0ZWIyODc5NC0zOTBiLTQ3MmMtOTEwOC1mZWZmNjhjYTZiMzQifQ.a-m1bIKuQ8qSfWBBX_yr7BeRTt1Kv1aMw_FfcG76rV8' \
+  -H 'content-length: 20' \
+  -H 'content-type: application/json' \
+  -d '{"lastName":"Price"}'

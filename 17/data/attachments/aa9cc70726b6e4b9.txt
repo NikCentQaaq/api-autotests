@@ -1,0 +1,10 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 422 Unprocessable Content  http://localhost:8000/api/v1/users
+INFO     RESPONSE_ASSERT:response.py:112 Проверка ответа сервера: 422 Unprocessable Content
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 422
+INFO     ERROR_ASSERTIONS:errors.py:64 Проверка ответа с ошибкой валидации
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина details равна 1
+INFO     ERROR_ASSERTIONS:errors.py:39 Проверка ошибки валидации
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "type". Ожидаемое: string_too_long
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "input". Ожидаемое: mD^comv^iFoGdUjNYKLS*0E^wcH90pCQnv8)CE*+%rPqjp0%qM6vtuMFGGHH3cy#H$Bb@S+U43p3#xl0%xFpS2wb8Gk*0)HYiNVsDe)0jSZLbN*S#usFXkZWQb0c24M&Y5E#NBH_4SxIi#cfhSX^T_g0I2vRK7NRntv)fRyf8dW$4ynDTohSG9Vu3BVr&jQ9&+Py2N7VFUArhFJ9aA%TnX+lgG*+avnKcdDebS@0pRzF%r3LTTp%hMNNRvN%Ce#rYljOk)S*vmIcV8Dx*vdP66WcPsd0*fJa5*+(!%m93IVM
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "context". Ожидаемое: None

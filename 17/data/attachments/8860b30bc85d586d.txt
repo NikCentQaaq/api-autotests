@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjIxLjIzMTUwMyIsInVzZXJfaWQiOiI2ZmU5NmZkZC0xOGYyLTQ3ZTQtYmNkOC02ZjdiYjVhMWRjZjYifQ.6tOCiwuOwwNSbl6ecUus8Mi2a25hmIOoSKckVeP5t30' \
+  -H 'content-length: 372' \
+  -H 'content-type: application/json' \
+  -d '{"title":"May letter social discuss protect well want.","maxScore":88,"minScore":24,"description":"Describe develop week listen arm. Exactly one reality simply.\nReceive level together wind per. Indeed anything citizen charge money.","estimatedTime":"5 weeks","previewFileId":"bed4d773-e98d-442e-9f1f-030f53a27a22","createdByUserId":"6fe96fdd-18f2-47e4-bcd8-6f7bb5a1dcf6"}'

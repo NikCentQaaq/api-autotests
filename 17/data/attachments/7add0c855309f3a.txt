@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/34e51d8a-b9ca-4a83-9f8a-8dcf8b516b42' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjIxLjIzMTUwMyIsInVzZXJfaWQiOiI2ZmU5NmZkZC0xOGYyLTQ3ZTQtYmNkOC02ZjdiYjVhMWRjZjYifQ.6tOCiwuOwwNSbl6ecUus8Mi2a25hmIOoSKckVeP5t30' \
+  -H 'content-length: 249' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Drop camera relationship money different Republican total.","description":"Dream policy oil field against rock member. Recent listen eat onto.\nCharacter discover middle. Machine as happen accept name term why. Peace get drop hand water."}'

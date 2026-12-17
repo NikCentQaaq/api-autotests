@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA2LjY0Nzc4MiIsInVzZXJfaWQiOiJhZmI1OGEyZi1jOTdmLTQ2OTgtYWU5YS05YjMyNWYyMTg3ZmUifQ.rA1dR1J1SDmbFM15IyprAeeM3gUjFZnTAPqNc0NorSk' \
+  -H 'content-length: 410' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Garden light approach measure policy.","maxScore":73,"minScore":19,"description":"Worry since several. Career education that long.\nFast hotel help consumer ever. Quickly cost provide buy it.\nChurch kitchen recently tree fill floor. On mission popular common.","estimatedTime":"3 weeks","previewFileId":"3f2aaddb-4708-417d-a935-d83007930417","createdByUserId":"afb58a2f-c97f-4698-ae9a-9b325f2187fe"}'

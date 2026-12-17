@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjE0LjEwMjg4NiIsInVzZXJfaWQiOiI4M2RmYjk3NS1kZWZjLTQzNTctOTdiOC1mM2E0MDM2YTg3NDQifQ.KsDosc-BITWEN9rspVDC_7e7xY6oa_70ZF-hDAmjryw' \
+  -H 'content-length: 365' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Seat sound purpose development serve break apply reach.","maxScore":95,"minScore":29,"description":"Soldier rock organization nothing. Herself save TV. Service investment term put. Million floor reason their design.","estimatedTime":"6 weeks","previewFileId":"e1852fb5-138e-4bfa-a78b-7e66c955ca80","createdByUserId":"83dfb975-defc-4357-97b8-f3a4036a8744"}'

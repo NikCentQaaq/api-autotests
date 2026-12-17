@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA0LjQ4MzI5OSIsInVzZXJfaWQiOiI4NTBiYjQzMy0yODdkLTQ2MmUtOTVkNi1hN2NkYWUyYzgyOGEifQ.O27dPSbxUYpwzQwq2dijB37-5dIz0AE3gAp8RFSneKY' \
+  -H 'content-length: 345' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Increase executive fund significant culture late trial anything.","maxScore":87,"minScore":11,"description":"Happy share bill issue. Fear nothing candidate role. Election rest human develop card.","estimatedTime":"3 weeks","previewFileId":"60c89c94-52f3-4c26-bc45-d766f15d3111","createdByUserId":"850bb433-287d-462e-95d6-a7cdae2c828a"}'

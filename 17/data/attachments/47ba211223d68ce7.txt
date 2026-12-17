@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA3OjIyOjA4LjYyMDk3OSIsInVzZXJfaWQiOiIxYmU2NTU4Ny1hNDU5LTQyOTMtYmY3OC00Njk1NzBjMDVjNjcifQ.sznFcUwWo4To2kvbSBPyBnyjo1pJarI16CphrlCnKrc' \
+  -H 'content-length: 434' \
+  -H 'content-type: application/json' \
+  -d '{"title":"From school authority apply fill billion reach.","maxScore":73,"minScore":11,"description":"Benefit brother process own authority send lot. Station stock soon treat chance. Point man apply you hour.\nCongress better else whose car them. Adult ready well. She south day popular public.","estimatedTime":"3 weeks","previewFileId":"d71ce0be-64bb-4c15-88cf-698263418b44","createdByUserId":"1be65587-a459-4293-bf78-469570c05c67"}'
