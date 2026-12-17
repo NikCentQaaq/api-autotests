@@ -47,7 +47,7 @@ class PrivateUsersClient(APIClient):
 
     @tracker.track_coverage_httpx(f'{APIRoutes.USERS}/{{user_id}}')
     @allure.step('Обновление пользователя по id {user_id}')
-    def update_user_api(self, user_id: str, request: UpdateUserRequestSchema) -> Response:
+    def update_user_api(self, user_id: str, request: UpdateUserRequestSchema | dict) -> Response:
         """
         Метод обновления пользователя по идентификатору.
 
@@ -55,8 +55,16 @@ class PrivateUsersClient(APIClient):
         :param request: Словарь с email, lastName, firstName, middleName.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        return self.patch(f"{APIRoutes.USERS}/{user_id}", json=request.model_dump(by_alias=True,
-                                                                              exclude_none=True))
+        # если request= модель, конвертируем в json
+        if isinstance(request, UpdateUserRequestSchema):
+            request_data = request.model_dump(by_alias=True, exclude_none=True)
+
+        else:
+            request_data = request
+            # Сразу передаем словарь
+
+
+        return self.patch(f"{APIRoutes.USERS}/{user_id}", json=request_data)
 
     @tracker.track_coverage_httpx(f'{APIRoutes.USERS}/{{user_id}}')
     @allure.step('Удаление пользователя по id {user_id}')

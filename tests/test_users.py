@@ -13,7 +13,8 @@ from tests.test_data.users import INVALID_UUID_CASES
 from tools.allure_enum import AllureEpic, AllureFeature, AllureStory
 from tools.assertions.base import assert_status_code
 from tools.assertions.errors import assert_error_response, assert_validation_error_response
-from tools.assertions.response import assert_response_401_unauthorized, assert_response_422_invalid_uuid
+from tools.assertions.response import assert_response_401_unauthorized, assert_response_422_invalid_user_uuid, \
+    assert_response_404_user_not_found
 from tools.assertions.users import assert_create_user_response, assert_get_user_response, assert_update_user_response
 from tools.faker import Fake, fake
 from tools.json_schema import validate_json_schema
@@ -189,7 +190,8 @@ class TestUsers:
             value: str,
             public_users_client: PublicUsersClient
     ):
-        request = CreateUserRequestSchema(field=value)
+        request = CreateUserRequestSchema().model_dump(by_alias=True)
+        request[field] = value
 
         response = public_users_client.create_user_api(request=request)
 
@@ -395,8 +397,10 @@ class TestUsers:
             value: str,
             max_len: int,
             public_users_client: PublicUsersClient
-    ):
-        request = CreateUserRequestSchema(field=value)
+    ):  # Словарь из схемы
+        request = CreateUserRequestSchema().model_dump(by_alias=True)
+        # Подмена значения поля в словаре
+        request[field] = value
 
         response = public_users_client.create_user_api(request=request)
 
@@ -550,7 +554,7 @@ class TestUsers:
     ):
         response = private_users_client.get_user_api(user_id=user_id)
 
-        assert_response_422_invalid_uuid(response, user_id, expected_message, expected_context)
+        assert_response_422_invalid_user_uuid(response, user_id, expected_message, expected_context)
 
 
     @allure.title('Обновление пользователя с невалидным ID')
@@ -570,7 +574,7 @@ class TestUsers:
         request = UpdateUserRequestSchema()
         response = private_users_client.update_user_api(user_id=user_id, request=request)
 
-        assert_response_422_invalid_uuid(response, user_id, expected_message, expected_context)
+        assert_response_422_invalid_user_uuid(response, user_id, expected_message, expected_context)
 
     @allure.title('Удаление пользователя с невалидным ID')
     @pytest.mark.negative
@@ -587,7 +591,218 @@ class TestUsers:
     ):
         response = private_users_client.delete_user_api(user_id=user_id)
 
-        assert_response_422_invalid_uuid(response, user_id, expected_message, expected_context)
+        assert_response_422_invalid_user_uuid(response, user_id, expected_message, expected_context)
+
+
+
+    @allure.title('Получение несуществующего пользователя')
+    @pytest.mark.negative
+    @allure.story(AllureStory.GET_ENTITY)
+    def test_get_user_not_exist_uuid(
+            self,
+            private_users_client: PrivateUsersClient
+    ):
+
+        response = private_users_client.get_user_api(user_id=fake.uuid4())
+        assert_response_404_user_not_found(response)
+
+    @allure.title('Обновление несуществующего пользователя')
+    @pytest.mark.negative
+    @pytest.mark.xfail(reason='BUG: возвращается 500 Internal Server Error вместо 404 Not Found')
+    @allure.story(AllureStory.UPDATE_ENTITY)
+    def test_update_user_not_exist_uuid(
+            self,
+            private_users_client: PrivateUsersClient
+    ):
+
+        request = UpdateUserRequestSchema()
+        print(request.model_dump(by_alias=True, exclude_none=True))
+
+        response = private_users_client.update_user_api(user_id=fake.uuid4(), request=request)
+        assert_response_404_user_not_found(response)
+
+    @allure.title('Удаление несуществующего пользователя')
+    @pytest.mark.negative
+    @allure.story(AllureStory.DELETE_ENTITY)
+    @pytest.mark.xfail(reason='BUG: возвращается 200 OK вместо 404 Not Found')
+    def test_delete_user_not_exist_uuid(
+            self,
+            private_users_client: PrivateUsersClient
+    ):
+        response = private_users_client.delete_user_api(user_id=fake.uuid4())
+        assert_response_404_user_not_found(response)
+
+    @allure.title('Повторное удаление пользователя')
+    @pytest.mark.negative
+    @allure.story(AllureStory.DELETE_ENTITY)
+    @pytest.mark.xfail(reason='BUG: возвращается 200 OK вместо 404 Not Found')
+    def test_repeated_delete_user(
+            self,
+            another_private_users_client: PrivateUsersClient,
+            deleted_user: UsersFixture
+    ):
+        response = another_private_users_client.delete_user_api(user_id=deleted_user.user_id)
+        assert_response_404_user_not_found(response)
+
+
+
+
+
+
+    @allure.title('Обновление пользователя с некорректным email')
+    @pytest.mark.negative
+    @allure.story(AllureStory.UPDATE_ENTITY)
+    @pytest.mark.parametrize(
+        'email',
+        [pytest.param('', id='empty email'),
+         pytest.param('invalid_email', id='invalid email format')])
+    def test_update_user_with_invalid_email(
+            self,
+            email: str,
+            function_user: UsersFixture,
+            private_users_client: PrivateUsersClient
+    ):
+        request = UpdateUserRequestSchema().model_dump(by_alias=True)
+        request['email'] = email
+
+        response = private_users_client.update_user_api( user_id=function_user.user_id,request=request)
+
+        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
+
+        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+
+        expected_response = ValidationErrorResponseSchema(
+            details=[
+                ValidationErrorSchema(
+                    type='value_error',
+                    location=['body', 'email'],
+                    message='value is not a valid email address: An email address must have an @-sign.',
+                    input=email,
+                    context={
+                        'reason': 'An email address must have an @-sign.'
+                    }
+                )
+            ]
+        )
+
+        assert_validation_error_response(response_data, expected_response)
+        validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+
+    @allure.title('Обновление пользователя с некорректным типом данных')
+    @pytest.mark.negative
+    @allure.story(AllureStory.UPDATE_ENTITY)
+    @pytest.mark.parametrize(
+        'field',
+        [
+            pytest.param('email', id='email'),
+            pytest.param('lastName', id='last name'),
+            pytest.param('firstName', id='first name'),
+            pytest.param('middleName', id='middle name')
+        ]
+    )
+    @pytest.mark.parametrize(
+        'value',
+        [
+            pytest.param(12345, id='integer'),
+            pytest.param(True, id='boolean'),
+            pytest.param(['test'], id='list'),
+            pytest.param({'value': 'test'}, id='object')
+        ]
+    )
+    def test_update_user_with_invalid_field_type(
+            self,
+            field: str,
+            value,
+            function_user: UsersFixture,
+            private_users_client: PrivateUsersClient
+    ):
+        request = UpdateUserRequestSchema().model_dump(by_alias=True)
+        request[field] = value
+
+        response = private_users_client.update_user_api(
+            user_id=function_user.user_id,
+            request=request
+        )
+
+        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
+
+        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+
+        expected_response = ValidationErrorResponseSchema(
+            details=[
+                ValidationErrorSchema(
+                    type='string_type',
+                    location=['body', field],
+                    message='Input should be a valid string',
+                    input=value
+                )
+            ]
+        )
+
+        assert_validation_error_response(response_data, expected_response)
+        validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+    @allure.title('Обновление пользователя с превышением максимальной длины поля')
+    @pytest.mark.negative
+    @allure.story(AllureStory.UPDATE_ENTITY)
+    @pytest.mark.parametrize(
+        'field, value, max_len',
+        [
+            # Email: максимум 250 символов
+            pytest.param('email', fake.email_length(251), 250, id='email maximum length + 1'),
+            pytest.param('email', fake.email_length(300), 250, id='long email'),
+
+            # Last name: максимум 50 символов
+            pytest.param('lastName', fake.last_name(length=51), 50, id='last name maximum length + 1'),
+            pytest.param('lastName', fake.last_name(length=75), 50, id='long last name'),
+
+            # First name: максимум 50 символов
+            pytest.param('firstName', fake.first_name(length=51), 50, id='first name maximum length + 1'),
+            pytest.param('firstName', fake.first_name(length=75), 50, id='long first name'),
+
+            # Middle name: максимум 50 символов
+            pytest.param('middleName', fake.middle_name(length=51), 50, id='middle name maximum length + 1'),
+            pytest.param('middleName', fake.middle_name(length=75), 50, id='long middle name')
+        ]
+    )
+    def test_update_user_with_maximum_field_length(
+            self,
+            field: str,
+            value: str,
+            max_len: int,
+            function_user: UsersFixture,
+            private_users_client: PrivateUsersClient
+    ):
+        request = UpdateUserRequestSchema().model_dump(by_alias=True)
+        request[field] = value
+
+        response = private_users_client.update_user_api(
+            user_id=function_user.user_id,
+            request=request
+        )
+
+        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
+
+        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+
+        expected_response = ValidationErrorResponseSchema(
+            details=[
+                ValidationErrorSchema(
+                    type='string_too_long',
+                    location=['body', field],
+                    message=f'String should have at most {max_len} characters',
+                    input=value
+                )
+            ]
+        )
+
+        assert_validation_error_response(response_data, expected_response)
+        validate_json_schema(response.json(), response_data.model_json_schema())
 
 
 
@@ -599,14 +814,14 @@ class TestUsers:
 
 
 
-"""
-дописать!!!!!!
 
-id ВАЛИДНЫЕ НО НЕ СУЩЕСТВУЮТ В БД
 
-УДАЛЕНИЕ УЖЕ УДАЛЕННОГО
 
-"""
+
+
+
+
+
 
 
 

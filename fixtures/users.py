@@ -89,3 +89,14 @@ def unauth_private_client() -> PrivateUsersClient:
     return PrivateUsersClient(client=get_public_http_client())
 
 
+
+
+@pytest.fixture
+def deleted_user(function_user: UsersFixture, private_users_client: PrivateUsersClient) -> UsersFixture:
+
+    response = private_users_client.delete_user_api(user_id=function_user.user_id)
+    assert_status_code(response.status_code, HTTPStatus.OK)
+
+    return function_user
+
+

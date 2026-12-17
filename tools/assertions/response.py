@@ -33,13 +33,27 @@ def assert_response_401_unauthorized(response: Response):
 
 
 
-@allure.step('Проверка ответа с ошибкой невалидного UUID')
-def assert_response_422_invalid_uuid(
+@allure.step('Полная проверка, что ответ сервера с ошибкой 422 невалидного UUID')
+def assert_response_422_invalid_user_uuid(
         response: Response,
         user_id: str,
         expected_message: str,
         expected_context: str
 ):
+    """
+       Проверяет ответ сервера при передаче невалидного UUID пользователя.
+
+       Проверяет статус-код 422 Unprocessable Content, тип ошибки,
+       расположение невалидного значения, сообщение и контекст ошибки.
+       Также проверяет соответствие тела ответа JSON-схеме.
+
+       :param response: Ответ сервера.
+       :param user_id: Переданный невалидный идентификатор пользователя.
+       :param expected_message: Ожидаемое сообщение об ошибке валидации.
+       :param expected_context: Ожидаемое описание причины ошибки UUID.
+       """
+    logger.info(f'Проверка ответа сервера при передаче невалидного UUID: {user_id}')
+
     assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
 
     response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
@@ -55,6 +69,52 @@ def assert_response_422_invalid_uuid(
             )
         ]
     )
+
+    assert_validation_error_response(response_data, expected_response)
+    validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+@allure.step('Полная проверка, что ответ сервера соответствует 404 User not found')
+def assert_response_404_user_not_found(response: Response):
+    """
+    Проверяет ответ сервера при обращении к несуществующему пользователю.
+
+    Проверяет статус-код 404 Not Found, текст ошибки
+    и соответствие тела ответа JSON-схеме.
+
+    :param response: Ответ сервера.
+    """
+    logger.info('Проверка ответа сервера: 404 User not found')
+
+    assert_status_code(response.status_code, HTTPStatus.NOT_FOUND)
+
+    response_data = ErrorResponseSchema.model_validate_json(response.text)
+    print(response_data)
+
+    assert_error_response(response_data, 'User not found')
+
+    validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+@allure.step('Полная проверка, что ответ сервера соответствует 422 Unprocessable Content')
+def assert_response_422_unprocessable_content(response: Response, expected_response: ValidationErrorResponseSchema):
+    """
+    Проверяет ответ сервера с ошибкой валидации входных данных.
+
+    Проверяет статус-код 422 Unprocessable Content, сравнивает
+    фактическую ошибку валидации с ожидаемой и проверяет
+    соответствие тела ответа JSON-схеме.
+
+    :param response: Ответ сервера.
+    :param expected_response: Ожидаемая схема ответа с ошибкой валидации.
+    """
+    logger.info('Проверка ответа сервера: 422 Unprocessable Content')
+
+    assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
+
+    response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
 
     assert_validation_error_response(response_data, expected_response)
     validate_json_schema(response.json(), response_data.model_json_schema())
