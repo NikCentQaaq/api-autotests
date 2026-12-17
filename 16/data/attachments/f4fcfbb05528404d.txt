@@ -1,0 +1,8 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/users/55dd7a8b-1ff4-4331-a8c3-3b1a134faa80
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 500 Internal Server Error  http://localhost:8000/api/v1/users/55dd7a8b-1ff4-4331-a8c3-3b1a134faa80
+INFO     RESPONSE_ASSERT:response.py:88 Проверка ответа сервера: 404 User not found
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 404

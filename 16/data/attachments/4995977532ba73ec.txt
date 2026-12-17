@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjE3LjczMzkxOCIsInVzZXJfaWQiOiJhZWIyNjcxMi1hZmZhLTQ0ZjMtODJlMC00YWQ0MzY3ZmU1OWYifQ.MtCA4XkVhfjbHeU9tX5hBjJL6dYfprha2kK4uU0Qvhc' \
+  -H 'content-length: 368' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Approach for body general national.","maxScore":55,"minScore":10,"description":"Network fear clear leader. Agency produce hundred must already.\nThis prove personal animal court throughout. West person interview first.","estimatedTime":"8 weeks","previewFileId":"b8b8b0e6-db25-4b71-a28a-f29bf726158c","createdByUserId":"aeb26712-affa-44f3-82e0-4ad4367fe59f"}'

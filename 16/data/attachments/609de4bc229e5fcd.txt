@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjE2LjU5NDcxNiIsInVzZXJfaWQiOiIyM2FmZDExMC0wMjAyLTQ3ZjktYWIxMC1lNDEyZWJlZWUyMTAifQ.lNbGntO4yll1g6NmXwNK1aWSB5RXYn812BDPAjFL6jc' \
+  -H 'content-length: 374' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Glass I ahead miss point whole position.","maxScore":63,"minScore":29,"description":"Ready job close any no mother.\nChild policy focus former. Office into might remain culture down.\nRoom war box prevent get do help option.","estimatedTime":"8 weeks","previewFileId":"b84cbcee-8518-400e-a867-fb301914cc5f","createdByUserId":"23afd110-0202-47f9-ab10-e412ebeee210"}'

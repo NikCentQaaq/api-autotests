@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjExLjM3MzU3NiIsInVzZXJfaWQiOiJjNmZmOGFlYi1mODk5LTQzOGMtYjVlZC1hY2MyZTFhNWNjZGYifQ.2URh9V74m7_fj6IbJQgUrlHRvLwxoLk3wgZzayjAvMI' \
+  -H 'content-length: 369' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Exist quality practice style approach.","maxScore":70,"minScore":13,"description":"Father task bad range risk after car. Fine guy yourself case picture even professor. Student say lose society especially recently store.","estimatedTime":"3 weeks","previewFileId":"c4c2a0cb-73df-47a9-97a3-5344baaf64d1","createdByUserId":"c6ff8aeb-f899-438c-b5ed-acc2e1a5ccdf"}'

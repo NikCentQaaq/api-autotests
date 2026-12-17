@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjE0LjU1NDU0MyIsInVzZXJfaWQiOiJjY2E3MzViNS05MzViLTQ3ZmQtYTJmOC00ZWIyNmE3NjM4YjcifQ.TwIK_7zyY19wIdDbMaCK5rNj60CDSM8MG6tUnVAdaGQ' \
+  -H 'content-length: 429' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nothing hour like morning final lay pick.","maxScore":100,"minScore":19,"description":"Six task require also. Carry owner performance of certainly put.\nShake democratic exactly result part culture agent. Month maintain hundred skill single live. Few term up plant camera behind.","estimatedTime":"8 weeks","previewFileId":"b299bc96-a992-460d-956b-a90e794208df","createdByUserId":"cca735b5-935b-47fd-a2f8-4eb26a7638b7"}'

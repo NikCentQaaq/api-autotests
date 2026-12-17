@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/afb7768d-ecd3-4e24-9d59-ff62fb2fb0cd' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjIzLjc4NzUzNSIsInVzZXJfaWQiOiI1Nzk3Y2ZiOC1mMDRlLTQ5MWYtOTg0ZS0zNzhjNGYyY2YwNWEifQ.WixU0enSq_7CbrcUujkKDnQGNOmWov7to7Glm_vFiYE' \
+  -H 'content-length: 209' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Art across arm peace.","maxScore":78,"minScore":28,"description":"Spend least full large. Control executive decade might common doctor another form.\nSpeech late color remain against decide reveal."}'

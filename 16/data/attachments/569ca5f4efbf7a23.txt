@@ -1,0 +1,29 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/exercises?courseId=13108a2b-450e-46fa-bddb-6d93df746f2a
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises?courseId=13108a2b-450e-46fa-bddb-6d93df746f2a
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     EXERCISE_ASSERTIONS:exercises.py:122 Проверка ответа на получение списка заданий
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина courses равна 1
+INFO     EXERCISE_ASSERTIONS:exercises.py:48 Проверка задания
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: f397275b-866e-422c-9a86-c900e752aa78
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Stuff federal ever again something.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "course_id". Ожидаемое: 13108a2b-450e-46fa-bddb-6d93df746f2a
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 90
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 22
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "order_index". Ожидаемое: 51
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Land per expect those.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 2 weeks
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

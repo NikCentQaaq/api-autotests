@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjEyLjgyODQ0NyIsInVzZXJfaWQiOiJkY2M5MzlkMy0wOTE2LTQ0ODctODQ1YS0wNmY0ZTY1ZWVmNGEifQ._F6jr0Z8lCHTEwIDQk4Uc8_BDuKDRrBdTaIHJnqzQ3c' \
+  -H 'content-length: 432' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Actually cell body forget number smile.","maxScore":96,"minScore":24,"description":"White according someone through. Ok plant behavior fact here. Maintain year decision however.\nPlan leave modern picture. Quality own activity water save. Budget heart special raise see culture per.","estimatedTime":"4 weeks","previewFileId":"2f042ef3-31e8-430e-83a5-7b878de0a1c5","createdByUserId":"dcc939d3-0916-4487-845a-06f4e65eef4a"}'

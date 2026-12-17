@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjIyLjA0OTQ3NSIsInVzZXJfaWQiOiI0OWRhNjhhYi1iNzYxLTQyOWItYmQ1MC1hMDI5YTQwMDg1YjAifQ.VDOFbueXpVdV_yoExcaRDKM9Jae4h8x1-zhDD3ADfPc' \
+  -H 'content-length: 425' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Group compare teacher through computer class daughter.","maxScore":87,"minScore":8,"description":"Son ever option everything hospital article. Study knowledge another out. Receive smile recognize maybe push. Buy grow evening law or.\nNone throw large it respond popular his.","estimatedTime":"10 weeks","previewFileId":"70f3b5b3-7180-414e-b785-611419a32dfd","createdByUserId":"49da68ab-b761-429b-bd50-a029a40085b0"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjIwLjMxNTQzNSIsInVzZXJfaWQiOiJiZjU1NTk2MC01ZTU4LTRjNzMtOGMzZS0xZWZkZGQ5MzFhNjQifQ.CkQeq7b8q7cN4Gsx7iGL0JfpTgzJgI47j5LTk1JrNAw' \
+  -H 'content-length: 435' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Onto focus know difference little perhaps himself.","maxScore":61,"minScore":3,"description":"Song woman note enough occur. Specific memory debate begin quite cut for.\nMe court kitchen join without. Statement second year follow customer base. Another line type possible past national.","estimatedTime":"4 weeks","previewFileId":"932df32e-1ffc-49ec-a010-bd70c1640cce","createdByUserId":"bf555960-5e58-4c73-8c3e-1efddd931a64"}'

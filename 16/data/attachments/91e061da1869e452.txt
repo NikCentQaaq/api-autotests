@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjE1LjM4NTcxNCIsInVzZXJfaWQiOiIzOTc1YzcwMC04NzI4LTRmY2MtOWQ5Ni03NzQ0MmVlNDA4MTAifQ._2vTqsOq9fsPMGQYxgsbe8BMgSmM_-1GQ08vJk_cpu8' \
+  -H 'content-length: 250' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Forward power good together become full.","courseId":"d619b90f-d1ec-4a58-9bad-971cd343e0bb","maxScore":87,"minScore":2,"orderIndex":6,"description":"Though much president financial catch commercial college coach.","estimatedTime":"7 weeks"}'

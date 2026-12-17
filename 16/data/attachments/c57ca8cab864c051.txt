@@ -1,0 +1,11 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     SWAGGER_COVERAGE_TRACKER_STORAGE:storage.py:63 Results directory does not exist, creating: /home/runner/work/api-autotests/api-autotests/coverage-results
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     AUTH_ASSERTIONS:auth.py:20 Проверка ответа аутентификации
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "token_type". Ожидаемое: bearer
+INFO     BASE_ASSERTION:base.py:58 Проверка: истинность значения "access_token"
+INFO     BASE_ASSERTION:base.py:58 Проверка: истинность значения "refresh_token"
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

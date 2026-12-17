@@ -1,0 +1,10 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/users' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'content-length: 356' \
+  -H 'content-type: application/json' \
+  -d '{"email":"sharris@example.com","password":"oNc+oHx*x$X%9!k7f!sKta9N9OxmXFUvo9h2z0rchPvOwZku7bi^EJflN(rp^hE#YxKvRPbuw9wcu+Ql(DeUO2q4DowQ7KoF9%J2B%1eAqXZAWA^TlTg(k$!Fswnox*yNddtDtnPu$gNkueD@CFnQc_lGH2WVCSpd9P_5Yu#*UNLyBSjh##VZ($AFP!J7_$P&VI%^QLt$84ypW@85+YtA5X@MI53EaVu)4CYrac1**g5OVgxpc*hZNT*+","lastName":"Garcia","firstName":"Stacey","middleName":"Julia"}'

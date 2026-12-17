@@ -1,0 +1,35 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses?userId=75ac31d7-0bf9-49dd-912c-e7903a821e9e
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses?userId=75ac31d7-0bf9-49dd-912c-e7903a821e9e
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:126 Проверка получения списка курсов
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина courses равна 1
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 788dfa9c-7b97-4d02-81c3-161190bcd821
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Involve street three cost cold.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 83
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 8
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Key whom prepare job science sign. Building when difficult although.
+Only tend possible true.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 3 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 63044fa2-6778-4d5c-9b83-9bc830a82376
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/f79579bf-b29d-45f9-8632-b235beb6ab9a.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: f79579bf-b29d-45f9-8632-b235beb6ab9a.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 75ac31d7-0bf9-49dd-912c-e7903a821e9e
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: brianbrown@example.net
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Estes
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Jared
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Patricia
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

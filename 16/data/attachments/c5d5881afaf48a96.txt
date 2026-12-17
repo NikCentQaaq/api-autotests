@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjEzLjY1MDQ2NSIsInVzZXJfaWQiOiJmYjE0MjBlZC02YjYyLTQ3M2ItYmJlZS1mNjFkYzI1OWRkNjAifQ.MsiXdDv6yWslXZi8_5zA6QFVepiJzoIIHNWSmSGOtmg' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Miss raise look east memory technology member.","maxScore":64,"minScore":26,"description":"Buy sure surface treat case plant. Store goal suffer discuss glass. Address measure buy last.\nMusic product push adult. Best later I.","estimatedTime":"4 weeks","previewFileId":"255beb53-5f95-4d2a-b950-348e1c2eaae7","createdByUserId":"fb1420ed-6b62-473b-bbee-f61dc259dd60"}'

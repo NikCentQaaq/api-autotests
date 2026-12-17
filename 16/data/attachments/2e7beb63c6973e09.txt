@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjA5LjY1MDMwNiIsInVzZXJfaWQiOiJhZmVjMDdiNS0yZTAyLTQyNTAtYWQ2NS03NDY4ODE3Yzk0OTkifQ.u11oZj6nQI1yy653HU7rPyNAnw7NaaiAnEm35ylQ5SM' \
+  -H 'content-length: 425' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Listen treatment exactly skill per rather.","maxScore":82,"minScore":26,"description":"Sound new reduce call protect million. Side scene director animal base. School energy increase defense.\nAlways onto strong themselves several on. Lot still back seven evidence rich image.","estimatedTime":"9 weeks","previewFileId":"94b8cdb8-6101-45eb-acca-5414d181c5d6","createdByUserId":"afec07b5-2e02-4250-ad65-7468817c9499"}'

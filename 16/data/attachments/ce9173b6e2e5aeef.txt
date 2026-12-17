@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/db59cc4e-ac8a-4173-a95a-5c7c80fd467a' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjE2LjU5NDcxNiIsInVzZXJfaWQiOiIyM2FmZDExMC0wMjAyLTQ3ZjktYWIxMC1lNDEyZWJlZWUyMTAifQ.lNbGntO4yll1g6NmXwNK1aWSB5RXYn812BDPAjFL6jc' \
+  -H 'content-length: 208' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":85,"minScore":15,"description":"Drug political interview alone after better next street. Specific song peace might fire around. Should situation at share off peace job.","estimatedTime":"3 weeks"}'

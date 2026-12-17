@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjI1Ljc4MDc0MiIsInVzZXJfaWQiOiI5ZGE5NDg2NS05Y2ExLTRhYTQtOWM3OC04ZjQxY2EwNDBmNzMifQ.OCdv2eWiyQPO-VwAK9E3b7NWj7ofoJtNGy4Q7wQHl_o' \
+  -H 'content-length: 345' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Force peace democratic.","maxScore":73,"minScore":20,"description":"Hope forward company board. Base threat analysis though kind relationship. Season community change bed rather Republican sport.","estimatedTime":"9 weeks","previewFileId":"cdec9024-4732-494f-8caf-3732c748831e","createdByUserId":"9da94865-9ca1-4aa4-9c78-8f41ca040f73"}'

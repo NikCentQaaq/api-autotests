@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d77d246d-a326-4981-8e8d-a2d720a1cd4e' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjA3LjMyMzA3OCIsInVzZXJfaWQiOiJlOGE2MDAxOC00MDE1LTQ0OWYtYTIwOS05OTFiMzkzZmVkN2QifQ.gqW0LnXOQcPFQC0h5-DvDM397x7f_IFYL3Dv1k5B1M4' \
+  -H 'content-length: 265' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Should key accept act company military.","description":"Each drug might rule daughter sometimes land. Head career yard property fall.\nHand face chair record this conference source for. Paper tonight stay through record adult result. Trip true now find."}'

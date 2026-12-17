@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjE4LjU5MjU4NyIsInVzZXJfaWQiOiJiMzUzZmQ0NC00ODgyLTRiMzEtYmM1Zi05OTZlMDAzMDVhYmEifQ.MZEItU4-A1qo1EMNA9lhY7BEaPCEIdJzeTxp_SLkWfw' \
+  -H 'content-length: 409' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Place moment Mr respond catch similar training make.","maxScore":87,"minScore":8,"description":"War religious take price sort off let almost. Garden describe degree short specific site mention. Study add standard moment run word.\nLay drive resource student.","estimatedTime":"10 weeks","previewFileId":"4b646d83-1471-49ea-9f09-87a691fbe643","createdByUserId":"b353fd44-4882-4b31-bc5f-996e00305aba"}'

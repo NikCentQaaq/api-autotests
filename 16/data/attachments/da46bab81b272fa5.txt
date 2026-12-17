@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE3VDA2OjA2OjA3LjMyMzA3OCIsInVzZXJfaWQiOiJlOGE2MDAxOC00MDE1LTQ0OWYtYTIwOS05OTFiMzkzZmVkN2QifQ.gqW0LnXOQcPFQC0h5-DvDM397x7f_IFYL3Dv1k5B1M4' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Must style year production.","maxScore":98,"minScore":5,"description":"Allow star mind audience. Scene behavior common up decade everything degree. For east church certain growth.\nMonth product actually force.","estimatedTime":"9 weeks","previewFileId":"4b043779-1c8a-4c3a-bf8f-fd2c32b9ef41","createdByUserId":"e8a60018-4015-449f-a209-991b393fed7d"}'
