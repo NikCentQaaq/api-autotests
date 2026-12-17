@@ -52,7 +52,7 @@ def assert_user(actual: UserSchema, expected: UserSchema):
 @allure.step("Проверка ответа на получение пользователя")
 def assert_get_user_response(
         get_user_response: GetUserResponseSchema,
-        create_user_response: CreateUserResponseSchema
+        create_user_response: CreateUserResponseSchema | UpdateUserResponseSchema
 ):
     """
     Проверяет, что ОТВЕТ НА GET пользователя соответствует ОТВЕТУ НА ЕГО СОЗДАНИЕ.

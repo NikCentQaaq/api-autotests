@@ -103,6 +103,14 @@ class TestUsers:
 
         validate_json_schema(response.json(), response_data.model_json_schema())
 
+        # Доп. проверка обновления данных - запросом get
+        response_get = private_users_client.get_user_api(user_id=function_user.user_id)
+        assert_status_code(response_get.status_code, HTTPStatus.OK)
+
+        response_data_get = GetUserResponseSchema.model_validate_json(response_get.text)
+
+        assert_get_user_response(response_data_get, response_data)
+
 
 
 
@@ -121,6 +129,11 @@ class TestUsers:
             private_users_client: PrivateUsersClient,
             update_data: UpdateUserRequestSchema
     ):
+        # первоначальные данные пользователя До обновления
+        original_user = function_user.response
+
+
+
         response = private_users_client.update_user_api(user_id=function_user.user_id, request=update_data)
 
         response_data = UpdateUserResponseSchema.model_validate_json(response.text)
@@ -129,6 +142,31 @@ class TestUsers:
         assert_update_user_response(response=response_data, request=update_data)
 
         validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+        # Получаем данные пользователя из вложенных моделей
+        original_user_data = original_user.user
+        updated_user_data = response_data.user
+
+        # Проверяем, что изменилось только переданное поле
+        for field in ['email', 'last_name', 'first_name', 'middle_name']:
+            expected_value = getattr(update_data, field)
+
+            if expected_value is not None:
+                assert getattr(updated_user_data, field) == expected_value
+            else:
+                assert getattr(updated_user_data, field) == getattr(original_user_data, field)
+
+
+        # Доп. проверка обновления данных - запросом get
+        response_get = private_users_client.get_user_api(user_id=function_user.user_id)
+        assert_status_code(response_get.status_code, HTTPStatus.OK)
+
+        response_data_get = GetUserResponseSchema.model_validate_json(response_get.text)
+
+        assert_get_user_response(response_data_get, response_data)
+
 
 
 
@@ -503,7 +541,7 @@ class TestUsers:
     @allure.title('Проверка удаления пользователя без авторизации')
     @allure.feature(AllureFeature.USERS)
     @allure.story(AllureStory.DELETE_ENTITY)
-    def test_delete_user_with_authentication(
+    def test_delete_user_without_authentication(
             self,
             unauth_private_client: PrivateUsersClient,
             function_user: UsersFixture
@@ -755,32 +793,6 @@ class TestUsers:
         )
 
         assert_response_422_unprocessable_content(response, expected_response)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
