@@ -40,7 +40,7 @@ class CoursesClient(APIClient):
 
     @tracker.track_coverage_httpx(APIRoutes.COURSES)
     @allure.step('Создание курса')
-    def create_course_api(self, request: CreateCourseRequestSchema) -> Response:
+    def create_course_api(self, request: CreateCourseRequestSchema | dict) -> Response:
         """
         Метод создания курса.
 
@@ -48,7 +48,15 @@ class CoursesClient(APIClient):
         previewFileId, createdByUserId.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        return self.post(APIRoutes.COURSES, json=request.model_dump(by_alias=True))
+
+        if isinstance(request, CreateCourseRequestSchema):
+            request_data = request.model_dump(by_alias=True)
+
+        else:
+            request_data = request
+
+
+        return self.post(APIRoutes.COURSES, json=request_data)
 
 
 

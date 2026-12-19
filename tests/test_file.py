@@ -13,8 +13,8 @@ from tests.test_data.users import INVALID_UUID_CASES
 from tools.allure_enum import AllureEpic, AllureFeature, AllureStory
 from tools.assertions.base import assert_status_code
 from tools.assertions.files import assert_create_file_response, assert_get_file_response
-from tools.assertions.response import assert_response_422_unprocessable_content, assert_response_401_unauthorized, assert_response_404_user_not_found, \
-    assert_response_404_file_not_found, assert_response_422_invalid_uuid
+from tools.assertions.response import assert_response_422_unprocessable_content, assert_response_401_unauthorized, \
+    assert_response_422_invalid_uuid, assert_response_404_not_found
 from tools.faker import fake
 from tools.json_schema import validate_json_schema
 
@@ -380,7 +380,7 @@ class TestFile:
 
         response = files_client.get_file_api(file_id=fake.uuid4())
 
-        assert_response_404_file_not_found(response)
+        assert_response_404_not_found(response=response, expected_message='File not found')
 
 
 
@@ -393,7 +393,7 @@ class TestFile:
             files_client: FilesClient
     ):
         response = files_client.delete_file_api(file_id=fake.uuid4())
-        assert_response_404_file_not_found(response)
+        assert_response_404_not_found(response=response, expected_message='File not found')
 
 
     @allure.title('Повторное удаление файла')
@@ -406,7 +406,7 @@ class TestFile:
     ):
         response = another_file_client.delete_file_api(deleted_file.file_id)
 
-        assert_response_404_file_not_found(response)
+        assert_response_404_not_found(response=response, expected_message='File not found')
 
 
 

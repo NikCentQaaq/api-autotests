@@ -13,8 +13,8 @@ from tests.test_data.users import INVALID_UUID_CASES
 from tools.allure_enum import AllureEpic, AllureFeature, AllureStory
 from tools.assertions.base import assert_status_code
 from tools.assertions.errors import assert_error_response
-from tools.assertions.response import assert_response_401_unauthorized,  \
-    assert_response_404_user_not_found, assert_response_422_unprocessable_content, assert_response_422_invalid_uuid
+from tools.assertions.response import assert_response_401_unauthorized, assert_response_422_unprocessable_content, \
+    assert_response_422_invalid_uuid, assert_response_404_not_found
 from tools.assertions.users import assert_create_user_response, assert_get_user_response, assert_update_user_response
 from tools.faker import fake
 from tools.json_schema import validate_json_schema
@@ -621,7 +621,7 @@ class TestUsers:
     ):
 
         response = private_users_client.get_user_api(user_id=fake.uuid4())
-        assert_response_404_user_not_found(response)
+        assert_response_404_not_found(response=response, expected_message='User not found')
 
     @allure.title('Обновление несуществующего пользователя')
     @pytest.mark.negative
@@ -636,7 +636,7 @@ class TestUsers:
         print(request.model_dump(by_alias=True, exclude_none=True))
 
         response = private_users_client.update_user_api(user_id=fake.uuid4(), request=request)
-        assert_response_404_user_not_found(response)
+        assert_response_404_not_found(response=response, expected_message='User not found')
 
 
 
@@ -649,7 +649,7 @@ class TestUsers:
             private_users_client: PrivateUsersClient
     ):
         response = private_users_client.delete_user_api(user_id=fake.uuid4())
-        assert_response_404_user_not_found(response)
+        assert_response_404_not_found(response=response, expected_message='User not found')
 
     @allure.title('Повторное удаление пользователя')
     @pytest.mark.negative
@@ -661,7 +661,7 @@ class TestUsers:
             deleted_user: UsersFixture
     ):
         response = another_private_users_client.delete_user_api(user_id=deleted_user.user_id)
-        assert_response_404_user_not_found(response)
+        assert_response_404_not_found(response=response, expected_message='User not found')
 
 
 

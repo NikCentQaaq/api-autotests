@@ -31,28 +31,6 @@ def assert_response_401_unauthorized(response: Response):
     validate_json_schema(response.json(), response_data.model_json_schema())
 
 
-@allure.step('Полная проверка, что ответ сервера соответствует 404 User not found')
-def assert_response_404_user_not_found(response: Response):
-    """
-    Проверяет ответ сервера при обращении к несуществующему пользователю.
-
-    Проверяет статус-код 404 Not Found, текст ошибки
-    и соответствие тела ответа JSON-схеме.
-
-    :param response: Ответ сервера.
-    """
-    logger.info('Проверка ответа сервера: 404 User not found')
-
-    assert_status_code(response.status_code, HTTPStatus.NOT_FOUND)
-
-    response_data = ErrorResponseSchema.model_validate_json(response.text)
-
-    assert_error_response(response_data, 'User not found')
-
-    validate_json_schema(response.json(), response_data.model_json_schema())
-
-
-
 
 @allure.step('Полная проверка, что ответ сервера соответствует 422 Unprocessable Content')
 def assert_response_422_unprocessable_content(response: Response, expected_response: ValidationErrorResponseSchema):
@@ -77,29 +55,6 @@ def assert_response_422_unprocessable_content(response: Response, expected_respo
 
 
 
-
-
-
-@allure.step('Полная проверка, что ответ сервера соответствует 404 File not found')
-def assert_response_404_file_not_found(response: Response):
-    """
-    Проверяет ответ сервера при обращении к несуществующему file.
-
-    Проверяет статус-код 404 Not Found, текст ошибки
-    и соответствие тела ответа JSON-схеме.
-
-    :param response: Ответ сервера.
-    """
-    logger.info('Проверка ответа сервера: 404 File not found')
-
-    assert_status_code(response.status_code, HTTPStatus.NOT_FOUND)
-
-    response_data = ErrorResponseSchema.model_validate_json(response.text)
-    print(response_data)
-
-    assert_error_response(response_data, 'File not found')
-
-    validate_json_schema(response.json(), response_data.model_json_schema())
 
 
 
@@ -145,6 +100,31 @@ def assert_response_422_invalid_uuid(
 
     assert_validation_error_response(response_data, expected_response)
     validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+
+
+@allure.step('Полная проверка, что ответ сервера соответствует 404 Not Found')
+def assert_response_404_not_found(response: Response, expected_message: str):
+    """
+    Проверяет ответ сервера при обращении к несуществующей сущности.
+
+    Проверяет статус-код 404 Not Found, текст ошибки
+    и соответствие тела ответа JSON-схеме.
+
+    :param response: Ответ сервера.
+    :param expected_message: Ожидаемое сообщение об ошибке.
+    """
+    logger.info('Проверка ответа сервера: 404 Not Found')
+
+    assert_status_code(response.status_code, HTTPStatus.NOT_FOUND)
+
+    response_data = ErrorResponseSchema.model_validate_json(response.text)
+
+    assert_error_response(response_data, expected_message)
+
+    validate_json_schema(response.json(), response_data.model_json_schema())
+
 
 
 
