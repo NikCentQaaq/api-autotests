@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/c88ae84d-f368-473f-ba57-f90c92cb9b45' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjI3Ljk3NDc2MSIsInVzZXJfaWQiOiJmYzRkYThmYy05YzlkLTQzNGYtOWI5Ni1mN2Q1Y2Q2MTFmODIifQ.0QIhNoDgV3ZmIVN5vAVUYD0iaP9c19pu_XNPx80u1zY' \
+  -H 'content-length: 195' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":88,"minScore":7,"description":"Seven blood step station perform join answer. Hear appear during set.\nSize call respond early. Road where worry individual.","estimatedTime":"5 weeks"}'

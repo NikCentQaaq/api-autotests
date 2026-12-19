@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjI1LjA3OTA3NyIsInVzZXJfaWQiOiI3N2NhZGIzNy1jNDFjLTRhZWMtYWI4Yy00ZmQ3MjNlZWNjMGUifQ._nvjMzS8vXSFWTVhg6j807HCI0XEi5d0C0cY_1kQ840' \
+  -H 'content-length: 329' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Student idea pretty sister.","maxScore":88,"minScore":22,"description":"Politics become glass girl kitchen raise send. Author participant hotel country anyone final its beautiful.","estimatedTime":"5 weeks","previewFileId":"90c960bb-e98d-4d0e-8596-70e8cd950ae8","createdByUserId":"77cadb37-c41c-4aec-ab8c-4fd723eecc0e"}'

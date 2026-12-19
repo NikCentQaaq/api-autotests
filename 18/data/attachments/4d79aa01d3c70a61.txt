@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/29f12201-212c-45ac-b554-3f621c00454c' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjMyLjI1ODYyNCIsInVzZXJfaWQiOiIwN2ZmMDcwNy0xNjE0LTQwOGQtOTU0My01MTdkNjVlYjZjNGEifQ.uwR77Noo1NX2tMVHhPCPYDUieUWKZ1F8RXV-d87o18g' \
+  -H 'content-length: 112' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Thank practice every according then scientist.","maxScore":91,"minScore":29,"estimatedTime":"5 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjM2LjU2MjAzMiIsInVzZXJfaWQiOiIxMzA3YzZjMi0xMzQ2LTQxNzMtOWU1Zi1hODRjODAxMzhhYjUifQ.pDL5MGlb92uwjVPU-eflcFbVfKJpae5xqCOllBMkjAo' \
+  -H 'content-length: 335' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Magazine hold someone spring return.","maxScore":65,"minScore":1,"description":"Lot by realize. Never challenge discussion carry force education science control. Data list sea drug key.","estimatedTime":"1 weeks","previewFileId":"a93d2280-a844-42f1-81c2-b3d8519c9a70","createdByUserId":"1307c6c2-1346-4173-9e5f-a84c80138ab5"}'

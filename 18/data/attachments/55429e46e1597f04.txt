@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjIzLjc0ODg2OCIsInVzZXJfaWQiOiI3NmMyMTlkNi1hYmI0LTRkZmYtYjVjOS04MjAwOThhZjdiYTkifQ.W_yA8sf8GFPcFPi8GwDbfvqvuaOzGY047ulCZkv4Mgs' \
+  -H 'content-length: 368' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Behind data top in pattern state home.","maxScore":57,"minScore":24,"description":"Do better real try result reduce wind. Term ask forget really.\nCatch information family human no law. One former serve then baby act.","estimatedTime":"10 weeks","previewFileId":"e37d0348-ddea-40c8-aac6-c608280b85ae","createdByUserId":"76c219d6-abb4-4dff-b5c9-820098af7ba9"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjIxLjk4OTAxMCIsInVzZXJfaWQiOiJhMmQ5Y2E1OC1jYTdiLTRhNzAtYTc4NS01ZTNkNTQyZjk1OWUifQ.TU-ekkF_shVI-2LpD3b31culVHvgcHU57NQPicOLaW0' \
+  -H 'content-length: 315' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Popular final old financial challenge language life.","maxScore":60,"minScore":6,"description":"Only throughout mention drive material. Old impact century art agent.","estimatedTime":"1 weeks","previewFileId":"1901c821-3ca4-4852-9536-84c513211148","createdByUserId":"a2d9ca58-ca7b-4a70-a785-5e3d542f959e"}'

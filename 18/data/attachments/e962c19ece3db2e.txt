@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/0b1f722a-c321-4932-8604-b7a5cfc23751' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjMzLjQ1NDM2MSIsInVzZXJfaWQiOiI0NzM4YTdiYy03YjA5LTQwYzItYjZjOC0wNDFlYzM2ZjBhZDMifQ.WyLjq3ZgWGInqc8iwGGkczQgo83-RbUPoCzBxMd9hI0' \
+  -H 'content-length: 271' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Maintain think own.","maxScore":75,"minScore":20,"description":"Opportunity serious he. Determine history red part too. Yeah number Mrs Democrat war region.\nBehavior under positive capital. Manager PM charge other message. Water should water interview stuff."}'

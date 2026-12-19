@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/68772653-c6d0-4ee0-b184-ec7c4c1c2103' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjI2LjQyMDg2MiIsInVzZXJfaWQiOiI5NWZkNDE2Yi1jNTQxLTRmYjUtYWU1Yi04NGMzYmUwMjljZTkifQ.Ziw_fdddN41FN8O-nJhJvntEFQxuKAJ65PH0fvXXmew' \
+  -H 'content-length: 313' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Campaign it popular my country type.","maxScore":92,"minScore":9,"description":"Choice every language human Mrs task friend. Think stay skill blood. Various chance benefit reach manager theory.\nChoice risk morning trouble degree generation between. Window the government by.","estimatedTime":"1 weeks"}'

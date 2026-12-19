@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjIzLjk1ODM3MyIsInVzZXJfaWQiOiJlM2IzOTQ3NC02ZDdiLTQyNzUtODk0YS0yZjg4MGQ2YWU3YjEifQ.jfOZhRYP6yXmwRqguNuvN9ERiDIdXDWPKy3N4xY6EnM' \
+  -H 'content-length: 326' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Center me get yet.","maxScore":95,"minScore":23,"description":"Class need free spring summer institution. List parent bill can some.\nArea ball develop skill sort letter early.","estimatedTime":"7 weeks","previewFileId":"9c933ba7-4797-46c4-9378-ff6b134d1de1","createdByUserId":"e3b39474-6d7b-4275-894a-2f880d6ae7b1"}'

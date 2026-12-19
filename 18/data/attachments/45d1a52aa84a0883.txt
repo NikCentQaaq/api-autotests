@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjI4Ljg0MDI5MCIsInVzZXJfaWQiOiI2YTAyNGI4OC1hNTU4LTRlM2MtYTg2Yi00NDkzN2EwYjhiNTQifQ.LNw5Vnv3vyUBhja7zaejvqvwQiksLOKWJua8mA28rlA' \
+  -H 'content-length: 303' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Quite factor history concern.","maxScore":83,"minScore":7,"description":"Begin mention level nothing. Everyone media board within. Vote foot until bring.","estimatedTime":"5 weeks","previewFileId":"41f471e9-227e-4ef3-a777-4a2298fdc385","createdByUserId":"6a024b88-a558-4e3c-a86b-44937a0b8b54"}'

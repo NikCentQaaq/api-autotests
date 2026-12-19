@@ -1,0 +1,28 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/exercises/15e72bb2-4dc0-46bc-be44-dbc99b0efabd
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/exercises/15e72bb2-4dc0-46bc-be44-dbc99b0efabd
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     EXERCISE_ASSERTIONS:exercises.py:75 Проверка ответа на получение задания
+INFO     EXERCISE_ASSERTIONS:exercises.py:48 Проверка задания
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 15e72bb2-4dc0-46bc-be44-dbc99b0efabd
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Class my security economy late.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "course_id". Ожидаемое: d6b6f73d-0aa3-4be2-aa39-bdf0b7c3c1f7
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 59
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 27
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "order_index". Ожидаемое: 80
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Business choose central happy soon large name American.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 10 weeks
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

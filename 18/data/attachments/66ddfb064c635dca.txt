@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjI1LjcxMjgwMSIsInVzZXJfaWQiOiI4MDdlNjdmNS05Y2NmLTQ2MzEtODM3NS0wNGExNjdlYmI1YjkifQ.0hc1r1Q1V_JmTKExW_EDs2Es6naf4nq08xnxcQnNfQA' \
+  -H 'content-length: 370' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Community know build reason.","maxScore":87,"minScore":16,"description":"Pretty dog huge reason. Condition will guess party.\nBuild national perhaps film well better. Left speech blood area. Important style never anyone.","estimatedTime":"1 weeks","previewFileId":"dc8549a0-07bf-46d3-9379-b425563cced6","createdByUserId":"807e67f5-9ccf-4631-8375-04a167ebb5b9"}'

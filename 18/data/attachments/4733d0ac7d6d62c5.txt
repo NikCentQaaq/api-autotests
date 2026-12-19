@@ -1,0 +1,33 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses/f8d1efa6-df46-4a42-ad6f-6d90a10904df
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses/f8d1efa6-df46-4a42-ad6f-6d90a10904df
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:70 Проверка получения курса
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: f8d1efa6-df46-4a42-ad6f-6d90a10904df
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Student idea pretty sister.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 88
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 22
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Politics become glass girl kitchen raise send. Author participant hotel country anyone final its beautiful.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 5 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 90c960bb-e98d-4d0e-8596-70e8cd950ae8
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/1018c8c6-2924-46aa-88f1-90cbee818175.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: 1018c8c6-2924-46aa-88f1-90cbee818175.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 77cadb37-c41c-4aec-ab8c-4fd723eecc0e
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: egonzalez@example.com
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Salas
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Victoria
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Karen
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

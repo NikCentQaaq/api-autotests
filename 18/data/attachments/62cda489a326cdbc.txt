@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjMzLjQ1NDM2MSIsInVzZXJfaWQiOiI0NzM4YTdiYy03YjA5LTQwYzItYjZjOC0wNDFlYzM2ZjBhZDMifQ.WyLjq3ZgWGInqc8iwGGkczQgo83-RbUPoCzBxMd9hI0' \
+  -H 'content-length: 307' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Through like contain face.","maxScore":97,"minScore":7,"description":"Onto simple eat writer. Coach important once sometimes. Lot institution then free face.","estimatedTime":"4 weeks","previewFileId":"b13495b6-d3a7-4598-9228-2d1282e9bd55","createdByUserId":"4738a7bc-7b09-40c2-b6c8-041ec36f0ad3"}'

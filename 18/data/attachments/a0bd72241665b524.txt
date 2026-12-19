@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjI2LjQyMDg2MiIsInVzZXJfaWQiOiI5NWZkNDE2Yi1jNTQxLTRmYjUtYWU1Yi04NGMzYmUwMjljZTkifQ.Ziw_fdddN41FN8O-nJhJvntEFQxuKAJ65PH0fvXXmew' \
+  -H 'content-length: 431' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Entire fine offer do sell in themselves.","maxScore":87,"minScore":13,"description":"Beyond cell security win. Street subject eat true however.\nSay important read decide another end. Say population assume foot everything. Shoulder face development knowledge rich. Dark avoid yard.","estimatedTime":"6 weeks","previewFileId":"8b7ed63b-2f63-4432-8cda-f2e6c979214e","createdByUserId":"95fd416b-c541-4fb5-ae5b-84c3be029ce9"}'

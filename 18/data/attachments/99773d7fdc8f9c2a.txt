@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjI3LjI4NzA4MyIsInVzZXJfaWQiOiIyMDNlZjYzOS00ODc2LTRmNTctOGY3Yy1lMjYyMzk2MTNkMjYifQ.4IAfgNcOdqsulmeYAjv-b83o05Qo-KXxjlSmIzQhLRA' \
+  -H 'content-length: 444' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Suddenly hard avoid old out network strong whole.","maxScore":96,"minScore":29,"description":"Support information movement play commercial apply simply. Special may reveal.\nFree surface our right stand law administration work. Enough laugh remember draw store himself. Give long seven without.","estimatedTime":"8 weeks","previewFileId":"f82d2c1e-d843-4115-93c6-48a21bc4a2e3","createdByUserId":"203ef639-4876-4f57-8f7c-e26239613d26"}'

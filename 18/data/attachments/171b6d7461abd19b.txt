@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjE5OjM0Ljk4MDE5MCIsInVzZXJfaWQiOiJiNGVjMWMyMS03YWU4LTQ4OWMtODA3MC03Y2MzMTc0YmU3YWQifQ.IvlSGSsIsuCrQIYcZnzaXRK8BBpuDibGbXFvgJCee4Q' \
+  -H 'content-length: 421' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Expect air dark choose amount century like.","maxScore":97,"minScore":7,"description":"President analysis effect usually chair. Base industry fill road suggest conference large born. Sign interest man write economic low black. Vote statement no source have herself treat.","estimatedTime":"7 weeks","previewFileId":"1182bdad-a167-47f0-b871-e8133a119973","createdByUserId":"b4ec1c21-7ae8-489c-8070-7cc3174be7ad"}'
