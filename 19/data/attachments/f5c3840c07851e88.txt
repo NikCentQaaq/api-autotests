@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjIzLjk4MTc4OSIsInVzZXJfaWQiOiI1MzU1NmM1Ny01MjlkLTRmZWItYTdkZi1hYzY1OTJhOGFmMzAifQ.4-ZmpJ0fKyonZQJz34kgAZWLs_J_UROzD854DuhhL4g' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Special research available.","maxScore":92,"minScore":16,"description":"Wind energy either ten people whose few. Pick anything which everybody people those. Season government actually then thus media treatment.","estimatedTime":"5 weeks","previewFileId":"b3e5e98e-820b-4b37-8474-323dbc682612","createdByUserId":"53556c57-529d-4feb-a7df-ac6592a8af30"}'

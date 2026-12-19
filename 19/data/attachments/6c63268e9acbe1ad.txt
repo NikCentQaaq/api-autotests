@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjAwLjk3NzEzMCIsInVzZXJfaWQiOiJkOWE0MTMxZS1hYTVlLTQyZDQtYTI5Yi1hMmMwNTgxMDk4NjkifQ.NTmQ-t7JkmxT812CMdF3ktqVeOWrJDdqSBrsxW0K6pQ' \
+  -H 'content-length: 303' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Example involve continue start former right now.","maxScore":69,"minScore":8,"description":"Glass let ready add various gun. Situation remain newspaper attorney past turn. Measure example eat short story study.","estimatedTime":"4 weeks","previewFileId":"4352898f-d8dd-4e3c-84d3-22e1a8f8a151"}'

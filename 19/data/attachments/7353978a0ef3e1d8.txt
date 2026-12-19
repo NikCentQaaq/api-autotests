@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU0Ljk2OTg3MSIsInVzZXJfaWQiOiJjOGQ4MThhZS1lMDNlLTQwMjctYjgyOS05OWRlN2RkOTYwOTMifQ.C0RrFGRhccuN4HELK3lu_fSFD41hTE7li6Ff7gci7lA' \
+  -H 'content-length: 216' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Water write identify.","maxScore":95,"minScore":30,"description":"","estimatedTime":"7 weeks","previewFileId":"8fdb362a-3359-49db-82d5-42e9791d495f","createdByUserId":"c8d818ae-e03e-4027-b829-99de7dd96093"}'

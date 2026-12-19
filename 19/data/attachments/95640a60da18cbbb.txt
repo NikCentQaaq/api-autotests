@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjIxLjk0NDM0MCIsInVzZXJfaWQiOiJhNzA3ZWMxNC03OThhLTRhNzctYTkwMy04NmVmZmQyNTc4MGYifQ.QgXxrswusSmsIi3Q5bZJDCqgSkuePIPeIk_m8RZE5ks' \
+  -H 'content-length: 341' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Without memory modern half we perform friend food.","maxScore":95,"minScore":23,"description":"Mouth whom ten size anything. Fish father energy continue though own day. Man office see become.","estimatedTime":"1 weeks","previewFileId":"d15d87f1-8841-4b0e-9445-b11062b95916","createdByUserId":"a707ec14-798a-4a77-a903-86effd25780f"}'

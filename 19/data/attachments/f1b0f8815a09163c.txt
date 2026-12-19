@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA1Ljc3ODUwOSIsInVzZXJfaWQiOiJhN2ZjOWI4My04MGRmLTRlY2YtOWQ3YS1hYzQ0MThjOTMwYTMifQ.ub2IEuD32xvYtuhi9xWLwjSbmc3ZCCWRdat1AyHLFsQ' \
+  -H 'content-length: 370' \
+  -H 'content-type: application/json' \
+  -d '{"title":"College indeed certainly street off despite wear.","maxScore":80,"minScore":4,"description":"Street real local third baby hold throw gun.\nFar our best action executive work. Goal environmental sister only include right.","estimatedTime":"2 weeks","previewFileId":"8e56c3cf-103f-4727-90e0-5d83568fa84a","createdByUserId":"a7fc9b83-80df-4ecf-9d7a-ac4418c930a3"}'

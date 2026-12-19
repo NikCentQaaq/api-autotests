@@ -1,0 +1,8 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/courses/5442cca7-65f1-412c-9e36-e68d12a4ec29
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 500 Internal Server Error  http://localhost:8000/api/v1/courses/5442cca7-65f1-412c-9e36-e68d12a4ec29
+INFO     RESPONSE_ASSERT:response.py:118 Проверка ответа сервера: 404 Not Found
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 404

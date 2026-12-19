@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA2Ljk0MDAzOCIsInVzZXJfaWQiOiIzNWQwNzIzYy1hNzJjLTQxMDctOGE4ZS1mZjVhMTAwZmI5NGEifQ.k4qAgKd3qtn9K5EplPqEUQVKjELWVJEZKDOqnhZ8Nh8' \
+  -H 'content-length: 252' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Career attorney hotel development deal picture season.","maxScore":75,"minScore":22,"description":12345,"estimatedTime":"9 weeks","previewFileId":"00ecf3f5-8db7-4bac-b9c9-25fe6f915f05","createdByUserId":"35d0723c-a72c-4107-8a8e-ff5a100fb94a"}'

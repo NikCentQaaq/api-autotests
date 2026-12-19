@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjExLjQ3NzA0NiIsInVzZXJfaWQiOiJmZTEwMWNjNC05MWE1LTQ2ZTktYmJiMC0zNjFmNDMyZjQ2ZDcifQ.dQTxJ6OJaZzb2nN8o6dlJuyzjzS-E2GXjucmuO9YRRg' \
+  -H 'content-length: 247' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Production evening foot field whole until Congress.","maxScore":80,"minScore":2,"description":true,"estimatedTime":"5 weeks","previewFileId":"9ae63062-a3c6-4f9e-859f-e6e43eafc0d9","createdByUserId":"fe101cc4-91a5-46e9-bbb0-361f432f46d7"}'

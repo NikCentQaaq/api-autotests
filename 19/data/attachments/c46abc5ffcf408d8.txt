@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU5LjgyMDIzOCIsInVzZXJfaWQiOiIyYjFmYjkzNC0zZDVkLTQwZTItOTM4Yy1mYjNlY2M2NWU4NmQifQ.4JXQU_MHmuj_H37g5sdGM__k_LAqcgD4JmrZKVu7M0A' \
+  -H 'content-length: 365' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Side authority car other health difference.","maxScore":51,"minScore":23,"description":"Particular out gas man. Condition special traditional several meeting goal. Catch describe system them why money sport college.","estimatedTime":"1 weeks","previewFileId":"e16c06df-fe4e-4b0c-8589-1cb0d8e33748","createdByUserId":"2b1fb934-3d5d-40e2-938c-fb3ecc65e86d"}'

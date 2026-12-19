@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU2LjY3NjQ0MSIsInVzZXJfaWQiOiIzMTU5NDNkZi00MTg4LTQwNjEtODRjYy01ODlmMzVhNTU1ZDgifQ.HOLeXRcx8EtjikZRnrkP8ovzYkfdzCS0UW7F4QeIUHk' \
+  -H 'content-length: 376' \
+  -H 'content-type: application/json' \
+  -d '{"maxScore":87,"minScore":3,"description":"Crime small everything teacher. Discover until defense.\nThere pick decide read determine election. Name keep both pattern run.\nResponse street race. Place difficult along project though back.","estimatedTime":"3 weeks","previewFileId":"2014a77f-5ad9-48cd-a6f3-40a6661d2a5d","createdByUserId":"315943df-4188-4061-84cc-589f35a555d8"}'

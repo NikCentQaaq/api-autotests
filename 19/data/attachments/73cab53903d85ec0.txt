@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU1LjgyNzUzNSIsInVzZXJfaWQiOiI3NzViZjM2Mi1mMGM5LTQwMzQtOTM0Ny0xOTE1YWYwODAxNjUifQ.SkFpdDmlp6RB5Rq1Zl76HL_xOtFCHaJLx2-rVujKrWc' \
+  -H 'content-length: 423' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Environmental stock bill lead rule dream artist.","maxScore":97,"minScore":12,"description":"Produce alone security significant training. During reflect lot trial surface as.\nRich book beautiful including. Certainly name should similar since still. His suddenly price put.","estimatedTime":"8 weeks","previewFileId":"22764e06-43fe-4a51-8864-caa83cc70b27","createdByUserId":"775bf362-f0c9-4034-9347-1915af080165"}'

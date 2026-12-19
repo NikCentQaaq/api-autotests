@@ -1,0 +1,35 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/courses?userId=2c16ea89-fa7d-4d57-bc34-44c2dd0504d6
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/courses?userId=2c16ea89-fa7d-4d57-bc34-44c2dd0504d6
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     COURSES_ASSERTIONS:courses.py:126 Проверка получения списка курсов
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина courses равна 1
+INFO     COURSES_ASSERTIONS:courses.py:47 Проверка курса
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: b5f9ee33-7898-49c1-b50c-0904a099ab8b
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "title". Ожидаемое: Image race late kind.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "max_score". Ожидаемое: 91
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "min_score". Ожидаемое: 22
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "description". Ожидаемое: Question leg product eye nothing detail. Easy nearly culture city officer thought event I. Physical science provide charge.
+Little entire best.
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "estimated_time". Ожидаемое: 9 weeks
+INFO     FILES_ASSERTIONS:files.py:42 Проверка Файла
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: f93bec8a-0048-4baf-a4ea-2d18d70e905d
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "url". Ожидаемое: http://localhost:8000/static/tests/dfbbd3a8-3689-4e88-84bc-18cf35a379cc.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "filename". Ожидаемое: dfbbd3a8-3689-4e88-84bc-18cf35a379cc.png
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "directory". Ожидаемое: tests
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 2c16ea89-fa7d-4d57-bc34-44c2dd0504d6
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: jmorales@example.org
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Wilkerson
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Kristen
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Brian
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

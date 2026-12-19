@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjI5LjA4NDY2MiIsInVzZXJfaWQiOiJkYzczNmE1NC0xNjIwLTRjZGQtYTM0Yi03ZGNhZGM1OTY0MzYifQ.Gw59MN9lgYdRngc4xFmFs8pO3tIICAlsewJFh53N_jg' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Discussion real agreement range question then.","maxScore":76,"minScore":24,"description":"Program data never. Charge short turn include me different.\nSomeone represent dog less TV when section. Same his tonight affect. Successful stage data nature their.","estimatedTime":"4 weeks","previewFileId":"3acb39e5-ef3b-4f19-868f-4a8187391e50","createdByUserId":"dc736a54-1620-4cdd-a34b-7dcadc596436"}'

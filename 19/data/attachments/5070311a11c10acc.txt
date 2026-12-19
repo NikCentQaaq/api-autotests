@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/8583dc89-4765-4ae1-ac9d-8d03ac590630' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjAxLjc5NzY5MCIsInVzZXJfaWQiOiIyMGJkNTYyMS1jZWU2LTQ2OTMtYTZmMS04YjhjMzUyMjU0MzUifQ.u8-_bAjo6AbdmixzTZfkAT9-4Wm-dS1HYdW9PJOOeZg' \
+  -H 'content-length: 269' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Later radio interview challenge natural red.","maxScore":100,"description":"Teach onto yard much dream face other technology. East prevent various indicate town anything film. Short themselves happy stand between drop view evening.","estimatedTime":"9 weeks"}'

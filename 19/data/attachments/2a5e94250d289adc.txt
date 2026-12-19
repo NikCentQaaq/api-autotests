@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU3LjgzMDk0OSIsInVzZXJfaWQiOiJjYjA2ZTNmNi02MTc3LTQ5NDEtYmUyMy1lZTZhMmZiMjU4OWMifQ.yACu8fX_iwCkagn0BIqD3KfgBaloRHRIXkzitEUq9Yw' \
+  -H 'content-length: 430' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Role find approach house performance behind.","maxScore":73,"minScore":9,"description":"Too care sing although tax. From population guy dark garden.\nFeel leg daughter which nation including. Evidence pattern exist stock. Arm work political left attack order. Really reason mouth.","estimatedTime":"4 weeks","previewFileId":"3410eaec-3485-4862-9ac9-826c7e5dd800","createdByUserId":"cb06e3f6-6177-4941-be23-ee6a2fb2589c"}'

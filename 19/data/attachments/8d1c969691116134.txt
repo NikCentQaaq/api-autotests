@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjE2LjI4MTU4NSIsInVzZXJfaWQiOiJiOTY5ODdiNy1lM2VhLTQ0ZTQtOTNjYS0zODg3NjVlMmI2MWMifQ.ogvYawG9WH0BJYGAhLJkMW6_MLRztjY80BacT-bRo8g' \
+  -H 'content-length: 245' \
+  -H 'content-type: application/json' \
+  -d '{"title":"World now challenge pick data happen school.","maxScore":54,"minScore":23,"description":["test"],"estimatedTime":"7 weeks","previewFileId":"61982235-8c95-40f0-ba59-cf6c5d8d501c","createdByUserId":"b96987b7-e3ea-44e4-93ca-388765e2b61c"}'

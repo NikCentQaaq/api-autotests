@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjAyLjY1MDczNiIsInVzZXJfaWQiOiIyNjEyYjY5MS03MGNmLTQ1YmQtOTQ4Mi02M2Q2NzgxMzYwZjUifQ.XBuaLFrPqrMiXQ02Y5W58moL_RHHbH_Z7IJ1v_PF4wQ' \
+  -H 'content-length: 588' \
+  -H 'content-type: application/json' \
+  -d '{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","maxScore":90,"minScore":10,"description":"Skin commercial line PM actually wear expert. He them west hundred forget camera beat those.\nMouth far air production. Enter doctor get race.","estimatedTime":"4 weeks","previewFileId":"388a2b49-746d-42d2-acbc-0e73047a144e","createdByUserId":"2612b691-70cf-45bd-9482-63d6781360f5"}'

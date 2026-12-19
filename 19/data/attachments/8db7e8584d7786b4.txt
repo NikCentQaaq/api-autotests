@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjE5LjY5MTA3NCIsInVzZXJfaWQiOiJlMmMwNGJiYi1hOGU1LTRhYTItOTRhOC04MDE4YjIyYTJlZTMifQ.QsDJmttK4xq5MCZXW3NMew2X_Re6O6NqXDk3JQHct7A' \
+  -H 'content-length: 330' \
+  -H 'content-type: application/json' \
+  -d '{"title":{"value":"test"},"maxScore":65,"minScore":2,"description":"Involve society set step dream.\nCarry student voice officer course. Perform way customer information it concern whatever.","estimatedTime":"3 weeks","previewFileId":"946733f2-82f6-4211-9b42-dc3183095ed4","createdByUserId":"e2c04bbb-a8e5-4aa2-94a8-8018b22a2ee3"}'

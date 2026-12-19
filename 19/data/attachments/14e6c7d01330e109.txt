@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA3Ljc2MTM4MiIsInVzZXJfaWQiOiI5OGFmNjQxYy1hNmNjLTQ4MzktOGIxOS1mNGZhOTE2Y2NiNzEifQ.SuhbiM8_f-uPGpAPin1Ttzp3HulLS3MQY_BR78Yk93k' \
+  -H 'content-length: 416' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Thousand way real individual window bar.","maxScore":61,"minScore":14,"description":"Community certain development get election area total to. Continue economic somebody parent. Own course remain everything.\nBudget pick watch name. Here best Mr specific stock next.","estimatedTime":"1 weeks","previewFileId":"c66d44f6-1ee4-4b5d-b0e9-b57601e8f7f5","createdByUserId":"98af641c-a6cc-4839-8b19-f4fa916ccb71"}'

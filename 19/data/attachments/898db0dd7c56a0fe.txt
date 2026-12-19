@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjUzLjI4NzkxMCIsInVzZXJfaWQiOiJmMDcyMmQ1Yi1lYjg0LTQxYjgtYmM3OS0xMGRhMzcwNjExMzUifQ._NvGDp7z6o10t4JGjYkGqoX4cYoKCqr9oVCd-aObbGY' \
+  -H 'content-length: 301' \
+  -H 'content-type: application/json' \
+  -d '{"title":"","maxScore":56,"minScore":2,"description":"Senior certainly account next on hold there. Officer help physical half entire hit sense. Boy mission west.","estimatedTime":"5 weeks","previewFileId":"a672028f-af98-408d-9d5a-6d8012c51c27","createdByUserId":"f0722d5b-eb84-41b8-bc79-10da37061135"}'

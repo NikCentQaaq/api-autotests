@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjE4LjI3Nzc4MSIsInVzZXJfaWQiOiIzNWY4ZjJiYi1iYTQ1LTQ5ZWYtODExNC1hNWYyZjEyZGE1YjkifQ.HDpopXyGUthWDZdT7m0fq0SnJfA5pM4t9NCktzlQWa4' \
+  -H 'content-length: 250' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Why region anyone amount performance then.","maxScore":90,"minScore":5,"description":{"value":"test"},"estimatedTime":"4 weeks","previewFileId":"c6b2ee1a-e864-4bba-b6ca-d07a1904cb19","createdByUserId":"35f8f2bb-ba45-49ef-8114-a5f2f12da5b9"}'

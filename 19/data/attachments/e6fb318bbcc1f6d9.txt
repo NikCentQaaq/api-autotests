@@ -1,0 +1,8 @@
+curl -X 'GET' \
+  'http://localhost:8000/api/v1/courses/invalid-id' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjEzLjc0NDA4MCIsInVzZXJfaWQiOiJiN2VjMTE3MC1jYjY4LTQ3YTEtOGQ2My03OGY2NzBjNjc2ZTcifQ.IrGQ1v6ZGnWl3Ez2lrxfAZgfqJ_1OI5LQxAGWNLOMAU'

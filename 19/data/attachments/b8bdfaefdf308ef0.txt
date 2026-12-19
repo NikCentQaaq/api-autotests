@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/invalid-id' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjE2LjAwODg4NCIsInVzZXJfaWQiOiI1OTJhMmNkZi0xMjlhLTQ3MDctOTNkNS1iZjNiYWY4ZDc5MzIifQ.712GEy8zVjnEzA8IZFoLJD4UFTqm_QI98t44KdtK1YE' \
+  -H 'content-length: 310' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Might character kitchen language.","maxScore":50,"minScore":5,"description":"Class second like piece training station. Future such space left student offer.\nSimple environment value wide give compare guy. Include part event explain research. Gun action since happy data.","estimatedTime":"10 weeks"}'

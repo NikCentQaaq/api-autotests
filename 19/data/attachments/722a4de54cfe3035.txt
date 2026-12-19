@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA1LjUwNTU4OCIsInVzZXJfaWQiOiJkODkzY2E5YS1lZDU5LTQ3YjQtYTJmNC1hMWY3YTI4YzFhMzYifQ.hxnfR0PY8EkKRWQIUWPs0T6lImSFLeNGPH7XVvsHeak' \
+  -H 'content-length: 357' \
+  -H 'content-type: application/json' \
+  -d '{"title":12345,"maxScore":95,"minScore":5,"description":"Pull those something yet single animal. Line serious spring road.\nReal term city mean. Option professor drive get like bed be. Process to second effect toward.","estimatedTime":"3 weeks","previewFileId":"24872214-d5f1-4cd7-a1a0-2eb599104dd6","createdByUserId":"d893ca9a-ed59-47b4-a2f4-a1f7a28c1a36"}'

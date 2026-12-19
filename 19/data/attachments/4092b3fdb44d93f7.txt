@@ -1,0 +1,19 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос PATCH http://localhost:8000/api/v1/users/097d982b-17b9-4b9e-a4e5-5606e3c5fa46
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users/097d982b-17b9-4b9e-a4e5-5606e3c5fa46
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Laura
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос GET http://localhost:8000/api/v1/users/097d982b-17b9-4b9e-a4e5-5606e3c5fa46
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users/097d982b-17b9-4b9e-a4e5-5606e3c5fa46
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 200
+INFO     USERS_ASSERTIONS:users.py:64 Проверка ответа на получение пользователя
+INFO     USERS_ASSERTIONS:users.py:41 Проверка Пользователя
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "id". Ожидаемое: 097d982b-17b9-4b9e-a4e5-5606e3c5fa46
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "email". Ожидаемое: qallison@example.com
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "last_name". Ожидаемое: Brooks
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "first_name". Ожидаемое: Laura
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "middle_name". Ожидаемое: Jeffrey

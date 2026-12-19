@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/123' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjE3LjEzMDMxMCIsInVzZXJfaWQiOiJiZmUxNDE0YS1kY2ZhLTRlZTQtYTRmOC01ZDE5MDY4NTI4MmEifQ.61xvinKNQ7B_T_4D1vhwfAH4kAeckcM5gg8GAQ5Ea8s' \
+  -H 'content-length: 258' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Piece officer deal.","maxScore":59,"minScore":16,"description":"Forward dog open onto we since. Cold enough opportunity.\nGo bill similar who. New federal claim.\nPossible top across. Customer treatment camera near risk.","estimatedTime":"5 weeks"}'

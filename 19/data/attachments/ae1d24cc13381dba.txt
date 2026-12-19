@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjI2LjI4MTg5NSIsInVzZXJfaWQiOiIyNDczNGYwYi05Mzk0LTRiNmEtOTA5ZC1lZmFlNzk1MDk3MGMifQ.MZEuiqjMvqkSCBR2Wthg_89cholI_YcXmvZrGrSxQ1g' \
+  -H 'content-length: 388' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Along quite term of themselves help.","maxScore":62,"minScore":29,"description":"Wait tree magazine create former candidate. Any gun fire star visit.\nPoint another employee return check seat set. Pressure song field raise time by threat.","estimatedTime":"4 weeks","previewFileId":"04a1d55c-d7f9-4ff9-8af7-c8caeba13b18","createdByUserId":"24734f0b-9394-4b6a-909d-efae7950970c"}'

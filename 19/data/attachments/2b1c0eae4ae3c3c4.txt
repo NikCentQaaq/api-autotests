@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/693ab831-905a-4b65-8adf-262624a9f7f2' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjAzLjgwMjU5NyIsInVzZXJfaWQiOiI5Yzk0ODIzOS1jOGEzLTQ2YWItOTE5Yi0zMzExOGYyYzYxMWYifQ.ATczcYRCrb01LgnWz1CLtJGdzbUPEvoDRFUadodFUF0' \
+  -H 'content-length: 98' \
+  -H 'content-type: application/json' \
+  -d '{"title":"History present fly key economy.","maxScore":65,"minScore":24,"estimatedTime":"2 weeks"}'

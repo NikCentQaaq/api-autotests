@@ -1,0 +1,8 @@
+curl -X 'GET' \
+  'http://localhost:8000/api/v1/users/invalid-id' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjQ3LjA5MjgzNiIsInVzZXJfaWQiOiI3ZjIyMzZjYS1jZjIwLTQ4NmItYWFjYi0zNWVkNjViMjk5ZjUifQ.ZTfYlKGL43ts7r9TNKL5MAmqazyp0hpRJsDugHzyaIY'

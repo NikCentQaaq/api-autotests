@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/60450627-6417-428e-b78b-f344aeba96f3' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA5Ljc3NjkzMCIsInVzZXJfaWQiOiI3MDg5M2FiZi00ZjE3LTQ3MmYtODEyNS0zNGQ0NWU2ODRiNGQifQ.DYkFah5OdZBMkHHlbBl_6o1QAUdb9R9BStXQeDGRVD8' \
+  -H 'content-length: 158' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Child require or.","description":"Song service nature foreign positive name brother side. Special expert suffer himself. Herself hear force where."}'

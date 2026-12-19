@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/770f4190-cc7d-4876-a087-5fa67ba02793' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU5LjgyMDIzOCIsInVzZXJfaWQiOiIyYjFmYjkzNC0zZDVkLTQwZTItOTM4Yy1mYjNlY2M2NWU4NmQifQ.4JXQU_MHmuj_H37g5sdGM__k_LAqcgD4JmrZKVu7M0A' \
+  -H 'content-length: 207' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Leave lot past possible.","minScore":15,"description":"Because course own each also cultural. Value star mission. Mouth factor administration certainly I morning growth.","estimatedTime":"4 weeks"}'

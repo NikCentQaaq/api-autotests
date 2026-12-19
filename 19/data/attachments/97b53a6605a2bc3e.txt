@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjI1LjczNjMwNCIsInVzZXJfaWQiOiIyNDczNGYwYi05Mzk0LTRiNmEtOTA5ZC1lZmFlNzk1MDk3MGMifQ.hoyKb9FZpgQAQ0zkdkTZgiMiUCb0O4XqZGVKMnFEt3g' \
+  -H 'content-length: 203' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Leg often guess another.","courseId":"519521c8-4ddc-4ad6-bf33-a8491b52e685","maxScore":93,"minScore":10,"orderIndex":92,"description":"Laugh talk environment accept.","estimatedTime":"1 weeks"}'

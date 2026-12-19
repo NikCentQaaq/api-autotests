@@ -1,0 +1,21 @@
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 200 OK  http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Запрос POST http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:50 Получение ответа 422 Unprocessable Content  http://localhost:8000/api/v1/courses
+INFO     RESPONSE_ASSERT:response.py:47 Проверка ответа сервера: 422 Unprocessable Content
+INFO     BASE_ASSERTION:base.py:19 Проверка: статус-код ответа. Ожидаемый: 422
+INFO     ERROR_ASSERTIONS:errors.py:64 Проверка ответа с ошибкой валидации
+INFO     BASE_ASSERTION:base.py:82 Проверка, что длина details равна 1
+INFO     ERROR_ASSERTIONS:errors.py:39 Проверка ошибки валидации
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "type". Ожидаемое: missing
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "input". Ожидаемое: {'maxScore': 87, 'minScore': 3, 'description': 'Crime small everything teacher. Discover until defense.\nThere pick decide read determine election. Name keep both pattern run.\nResponse street race. Place difficult along project though back.', 'estimatedTime': '3 weeks', 'previewFileId': '2014a77f-5ad9-48cd-a6f3-40a6661d2a5d', 'createdByUserId': '315943df-4188-4061-84cc-589f35a555d8'}
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "context". Ожидаемое: None
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "message". Ожидаемое: Field required
+INFO     BASE_ASSERTION:base.py:39 Проверка: значение "location". Ожидаемое: ['body', 'title']
+INFO     SCHEMA_ASSERTION:json_schema.py:21 Валидация JSON схемы

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjMxLjg4NTk5OCIsInVzZXJfaWQiOiJkMTMwOGU5Yy0xNTFjLTQxNDQtOGNkYi1hM2U5MmJhOWZkOGYifQ.djPaZWwEu4gjoDtnSy5YQGZ3rDivGOls3C20iA2XmaI' \
+  -H 'content-length: 397' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Figure now including.","maxScore":81,"minScore":4,"description":"Society reach surface television tonight reflect. Glass establish voice everybody young.\nReceive agent push. Tonight yard strategy break manager per explain. Generation expect than.","estimatedTime":"2 weeks","previewFileId":"ed051b16-0b4c-4d4d-9a5d-966df47463e6","createdByUserId":"d1308e9c-151c-4144-8cdb-a3e92ba9fd8f"}'

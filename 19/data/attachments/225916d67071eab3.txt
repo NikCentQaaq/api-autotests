@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjE0LjYxMDIxMSIsInVzZXJfaWQiOiI4MDY3ODdhYi1lYzQwLTQ1ZWQtYWFkNC0zYjc1MzZkZDQ3NjIifQ.Gb-cz5JGJE4Z9VMh__tkBdpxJERvu3ryrI49D5vi6Ao' \
+  -H 'content-length: 322' \
+  -H 'content-type: application/json' \
+  -d '{"title":["test"],"maxScore":87,"minScore":2,"description":"Worker thank air. Year work institution officer charge brother will others. Discussion customer happen than build before.","estimatedTime":"10 weeks","previewFileId":"aeb78be6-0286-4610-be56-7949bf5680b9","createdByUserId":"806787ab-ec40-45ed-aad4-3b7536dd4762"}'

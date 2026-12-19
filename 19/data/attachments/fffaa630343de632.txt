@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjEwLjA0OTM1NCIsInVzZXJfaWQiOiI0YzE0YWIwYS1mZTc0LTQ0MzctOTE1NC1iNzhiNTkwY2Y0Y2QifQ.6cXlLovZxALyDQ6tr_-8rSubSpl8rvzoKkw2rTxY5P0' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":true,"maxScore":68,"minScore":3,"description":"Whatever per cold. Charge sort building range summer again remember. Forward president two ahead phone.\nRecognize prevent pull positive single buy place. Thank here section cultural.","estimatedTime":"1 weeks","previewFileId":"576eb99d-3ffe-4e42-b1ad-04f8b59943cd","createdByUserId":"4c14ab0a-fe74-4437-9154-b78b590cf4cd"}'

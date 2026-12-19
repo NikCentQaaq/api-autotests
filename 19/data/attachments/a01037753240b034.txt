@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjIxLjY1NDYxNSIsInVzZXJfaWQiOiJhNzA3ZWMxNC03OThhLTRhNzctYTkwMy04NmVmZmQyNTc4MGYifQ.i0QWLSbUUelyPpOdE6tLskVknsEZfvpWDJ2XvzvupmE' \
+  -H 'content-length: 201' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Citizen image hotel cost.","courseId":"65db9dcc-4ca6-49ae-984b-ef21b8f9ca06","maxScore":96,"minScore":9,"orderIndex":4,"description":"Billion suffer because those.","estimatedTime":"4 weeks"}'

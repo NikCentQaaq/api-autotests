@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/0fa05061-7763-420b-8ea9-4a8b5b93818b' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU1LjgyNzUzNSIsInVzZXJfaWQiOiI3NzViZjM2Mi1mMGM5LTQwMzQtOTM0Ny0xOTE1YWYwODAxNjUifQ.SkFpdDmlp6RB5Rq1Zl76HL_xOtFCHaJLx2-rVujKrWc' \
+  -H 'content-length: 286' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Become war western.","maxScore":93,"minScore":22,"description":"Possible environmental direction administration. Wrong father bill discover feel method.\nTelevision ago in change. Create husband hold clearly. Court reason parent future explain run.","estimatedTime":"6 weeks"}'

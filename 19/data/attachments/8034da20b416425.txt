@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjAxLjc5NzY5MCIsInVzZXJfaWQiOiIyMGJkNTYyMS1jZWU2LTQ2OTMtYTZmMS04YjhjMzUyMjU0MzUifQ.u8-_bAjo6AbdmixzTZfkAT9-4Wm-dS1HYdW9PJOOeZg' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Billion tree not catch.","maxScore":80,"minScore":22,"description":"Participant medical often could rest score up score. Short computer full risk. With major true alone throw pass. Call compare several country important thought.\nTravel Mr factor campaign.","estimatedTime":"9 weeks","previewFileId":"c3a6a8a7-288f-484c-b750-384675423252","createdByUserId":"20bd5621-cee6-4693-a6f1-8b8c35225435"}'

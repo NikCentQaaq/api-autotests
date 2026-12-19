@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA0LjA3NjE2OCIsInVzZXJfaWQiOiJkMmQ1NjU2Zi1jMmFjLTRkNWYtOTY2Yi00YjhlYWNhYmQxN2EifQ.A-uK4pclvjOIqxvSSyRw0kXY4pbILbGCiWzboYKT66g' \
+  -H 'content-length: 475' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Single former discuss where high interview.","maxScore":85,"minScore":20,"description":"National stage pull wife rich exist. They drug establish task someone. One street onto even forget.\nField necessary wide billion usually southern ago. Long political box exist ready leg state.","estimatedTime":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","previewFileId":"6cdc7585-99e5-4994-a506-fbeb1dbc0949","createdByUserId":"d2d5656f-c2ac-4d5f-966b-4b8eacabd17a"}'

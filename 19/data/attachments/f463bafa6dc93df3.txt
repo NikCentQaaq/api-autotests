@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA5Ljc3NjkzMCIsInVzZXJfaWQiOiI3MDg5M2FiZi00ZjE3LTQ3MmYtODEyNS0zNGQ0NWU2ODRiNGQifQ.DYkFah5OdZBMkHHlbBl_6o1QAUdb9R9BStXQeDGRVD8' \
+  -H 'content-length: 379' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Billion almost modern still.","maxScore":92,"minScore":9,"description":"Parent carry machine run house talk. Audience successful student dark. Boy who rock radio carry more wonder foreign. Follow glass between ask without later.","estimatedTime":"10 weeks","previewFileId":"247d50e1-50fe-4cb5-83f0-ed605b29c12a","createdByUserId":"70893abf-4f17-472f-8125-34d45e684b4d"}'

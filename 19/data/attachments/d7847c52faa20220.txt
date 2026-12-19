@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/0f23057a-55da-457a-b58c-c7f01111fcdc' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjA1Ljc3ODUwOSIsInVzZXJfaWQiOiJhN2ZjOWI4My04MGRmLTRlY2YtOWQ3YS1hYzQ0MThjOTMwYTMifQ.ub2IEuD32xvYtuhi9xWLwjSbmc3ZCCWRdat1AyHLFsQ' \
+  -H 'content-length: 205' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Player visit security be guess television.","maxScore":64,"minScore":13,"description":"Major cause store TV represent single peace. Five seven usually miss stage. Case through rule both listen."}'

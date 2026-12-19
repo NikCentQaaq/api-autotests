@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjE4LjAwNTkyMiIsInVzZXJfaWQiOiIxOTMxM2M5My04OTI4LTQ2MmYtYWY2MC00YjhhOGMyN2VjYWIifQ.AFJUKf36V6cemvdmeEZxJSfN1W3wxOXRIwo3s0ISOtM' \
+  -H 'content-length: 323' \
+  -H 'content-type: application/json' \
+  -d '{"title":"While fish positive cell take.","maxScore":55,"minScore":9,"description":"Available management no including score. Imagine even form hair notice star. My represent north dog.","estimatedTime":["test"],"previewFileId":"414bf761-1015-49ba-bee6-6f7d7c561467","createdByUserId":"19313c93-8928-462f-af60-4b8a8c27ecab"}'

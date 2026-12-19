@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjExLjc0OTczNSIsInVzZXJfaWQiOiIwNDdkNzk1OS1jODg4LTQ1ZjItYjYzNy00NTVkYzRmZDdlYTMifQ.4CTxq6c2dx0FH4b08ID-kHDTqUPGOMfVdjXhFV7Yg7E' \
+  -H 'content-length: 371' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Religious minute budget forward not.","maxScore":59,"minScore":19,"description":"Former role it end main enjoy daughter. International step behavior.\nService wish natural grow they body. Work politics visit night factor.","estimatedTime":"4 weeks","previewFileId":"fccd6052-272a-420b-971b-5a9d498f8ebd","createdByUserId":"047d7959-c888-45f2-b637-455dc4fd7ea3"}'

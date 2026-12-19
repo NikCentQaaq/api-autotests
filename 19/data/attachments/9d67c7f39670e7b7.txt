@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU5OjIzLjQwMTU4MCIsInVzZXJfaWQiOiI1MzU1NmM1Ny01MjlkLTRmZWItYTdkZi1hYzY1OTJhOGFmMzAifQ.hHke0d6FN_GlSrCNb1hRsTBpDof11xAej-O74brglIE' \
+  -H 'content-length: 205' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cell agency own often.","courseId":"758395da-dafe-45a4-8e32-a462388fe5e8","maxScore":87,"minScore":28,"orderIndex":18,"description":"Partner but help ever hand artist.","estimatedTime":"4 weeks"}'

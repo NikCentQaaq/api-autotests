@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDA3OjU4OjU4LjEwNDU1NyIsInVzZXJfaWQiOiJjYmIzMGI1OS04MTQzLTQ2NDctYWRkYi01Nzc0ZTlhNTJjNDkifQ.f7rN5bQIWYc4A2BRB2VGk72oXGNitF7NyqOe9MazmPs' \
+  -H 'content-length: 220' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Should break dark respond everyone mother.","maxScore":71,"minScore":17,"estimatedTime":"5 weeks","previewFileId":"1dcebb8a-ac45-49b3-8df6-92ad9da53e66","createdByUserId":"cbb30b59-8143-4647-addb-5774e9a52c49"}'
