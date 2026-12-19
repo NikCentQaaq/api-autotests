@@ -10,10 +10,12 @@ from clients.courses.courses_schema import CreateCourseRequestSchema, CreateCour
 from fixtures.courses import CourseFixture
 from fixtures.files import function_file, FileFixture
 from fixtures.users import UsersFixture
+from tests.test_data.users import INVALID_UUID_CASES
 from tools.allure_enum import AllureStory, AllureEpic, AllureFeature
 from tools.assertions.base import assert_status_code
 from tools.assertions.courses import assert_create_course_response, assert_get_list_courses_response, \
     assert_get_course_response, assert_update_course_response
+from tools.assertions.response import  assert_response_422_invalid_uuid
 from tools.json_schema import validate_json_schema
 
 @pytest.mark.courses
@@ -152,8 +154,52 @@ class TestCourses:
         get_response = courses_client.get_course_api(course_id=function_course.response.course.id)
         assert_status_code(get_response.status_code, HTTPStatus.NOT_FOUND)
 
-# ДОПИЛИТЬ ПРОВЕРКИ ОШИБОЧНЫХ ОТВЕТОВ (СХЕМЫ + АССЕРТЫ)
 
+
+
+
+
+
+
+    """ --------------------------------------------------------------------------
+                       НЕГАТИВНЫЕ ТЕСТЫ
+    --------------------------------------------------------------------------- """
+
+
+    @pytest.mark.parametrize('course_id, expected_message, expected_context', INVALID_UUID_CASES)
+    def test_get_course_invalid_id(
+            self,
+            courses_client: CoursesClient,
+            course_id: str,
+            expected_message: str,
+            expected_context: str
+    ):
+        response = courses_client.get_course_api(course_id=course_id)
+
+        assert_response_422_invalid_uuid(response=response,entity_id_field='course_id', entity_id=course_id, expected_message=expected_message, expected_context=expected_context)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"""
+невалидный id
+невалидные данные, граничные значения 
+БЕЗ авторизации 
+"""
 
 
 

@@ -7,16 +7,16 @@ from clients.errors.errors_schema import ErrorResponseSchema, ValidationErrorRes
 from clients.users.private_users_client import PrivateUsersClient
 from clients.users.public_users_client import PublicUsersClient
 from clients.users.users_schema import CreateUserRequestSchema, CreateUserResponseSchema, GetUserResponseSchema, \
-    UpdateUserRequestSchema, UpdateUserResponseSchema, UserSchema
+    UpdateUserRequestSchema, UpdateUserResponseSchema
 from fixtures.users import UsersFixture
 from tests.test_data.users import INVALID_UUID_CASES
 from tools.allure_enum import AllureEpic, AllureFeature, AllureStory
 from tools.assertions.base import assert_status_code
-from tools.assertions.errors import assert_error_response, assert_validation_error_response
-from tools.assertions.response import assert_response_401_unauthorized, assert_response_422_invalid_user_uuid, \
-    assert_response_404_user_not_found, assert_response_422_unprocessable_content
+from tools.assertions.errors import assert_error_response
+from tools.assertions.response import assert_response_401_unauthorized,  \
+    assert_response_404_user_not_found, assert_response_422_unprocessable_content, assert_response_422_invalid_uuid
 from tools.assertions.users import assert_create_user_response, assert_get_user_response, assert_update_user_response
-from tools.faker import Fake, fake
+from tools.faker import fake
 from tools.json_schema import validate_json_schema
 
 
@@ -568,7 +568,8 @@ class TestUsers:
     ):
         response = private_users_client.get_user_api(user_id=user_id)
 
-        assert_response_422_invalid_user_uuid(response, user_id, expected_message, expected_context)
+        assert_response_422_invalid_uuid(response=response,entity_id_field='user_id', entity_id=user_id, expected_message=expected_message, expected_context=expected_context)
+
 
 
     @allure.title('Обновление пользователя с невалидным ID')
@@ -588,7 +589,9 @@ class TestUsers:
         request = UpdateUserRequestSchema()
         response = private_users_client.update_user_api(user_id=user_id, request=request)
 
-        assert_response_422_invalid_user_uuid(response, user_id, expected_message, expected_context)
+        assert_response_422_invalid_uuid(response=response, entity_id_field='user_id', entity_id=user_id,
+                                         expected_message=expected_message, expected_context=expected_context)
+
 
     @allure.title('Удаление пользователя с невалидным ID')
     @pytest.mark.negative
@@ -605,7 +608,7 @@ class TestUsers:
     ):
         response = private_users_client.delete_user_api(user_id=user_id)
 
-        assert_response_422_invalid_user_uuid(response, user_id, expected_message, expected_context)
+        assert_response_422_invalid_uuid(response=response,entity_id_field='user_id', entity_id=user_id, expected_message=expected_message, expected_context=expected_context)
 
 
 
@@ -634,6 +637,8 @@ class TestUsers:
 
         response = private_users_client.update_user_api(user_id=fake.uuid4(), request=request)
         assert_response_404_user_not_found(response)
+
+
 
     @allure.title('Удаление несуществующего пользователя')
     @pytest.mark.negative

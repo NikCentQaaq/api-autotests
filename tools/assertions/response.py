@@ -31,50 +31,6 @@ def assert_response_401_unauthorized(response: Response):
     validate_json_schema(response.json(), response_data.model_json_schema())
 
 
-
-
-@allure.step('Полная проверка, что ответ сервера с ошибкой 422 невалидного UUID')
-def assert_response_422_invalid_user_uuid(
-        response: Response,
-        user_id: str,
-        expected_message: str,
-        expected_context: str
-):
-    """
-       Проверяет ответ сервера при передаче невалидного UUID пользователя.
-
-       Проверяет статус-код 422 Unprocessable Content, тип ошибки,
-       расположение невалидного значения, сообщение и контекст ошибки.
-       Также проверяет соответствие тела ответа JSON-схеме.
-
-       :param response: Ответ сервера.
-       :param user_id: Переданный невалидный идентификатор пользователя.
-       :param expected_message: Ожидаемое сообщение об ошибке валидации.
-       :param expected_context: Ожидаемое описание причины ошибки UUID.
-       """
-    logger.info(f'Проверка ответа сервера при передаче невалидного UUID: {user_id}')
-
-    assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
-
-    response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
-    expected_response = ValidationErrorResponseSchema(
-        detail=[
-            ValidationErrorSchema(
-                type='uuid_parsing',
-                loc=['path', 'user_id'],
-                msg=expected_message,
-                input=user_id,
-                ctx={'error': expected_context}
-            )
-        ]
-    )
-
-    assert_validation_error_response(response_data, expected_response)
-    validate_json_schema(response.json(), response_data.model_json_schema())
-
-
-
 @allure.step('Полная проверка, что ответ сервера соответствует 404 User not found')
 def assert_response_404_user_not_found(response: Response):
     """
@@ -94,6 +50,7 @@ def assert_response_404_user_not_found(response: Response):
     assert_error_response(response_data, 'User not found')
 
     validate_json_schema(response.json(), response_data.model_json_schema())
+
 
 
 
@@ -147,36 +104,28 @@ def assert_response_404_file_not_found(response: Response):
 
 
 
-
-
-
-
-
-
-
-
-
-
 @allure.step('Полная проверка, что ответ сервера с ошибкой 422 невалидного UUID')
-def assert_response_422_invalid_file_uuid(
+def assert_response_422_invalid_uuid(
         response: Response,
-        file_id: str,
+        entity_id: str,
+        entity_id_field: str,
         expected_message: str,
         expected_context: str
 ):
     """
-       Проверяет ответ сервера при передаче невалидного UUID пользователя.
+    Проверяет ответ сервера при передаче невалидного UUID.
 
-       Проверяет статус-код 422 Unprocessable Content, тип ошибки,
-       расположение невалидного значения, сообщение и контекст ошибки.
-       Также проверяет соответствие тела ответа JSON-схеме.
+    Проверяет статус-код 422 Unprocessable Content, тип ошибки,
+    расположение невалидного значения, сообщение и контекст ошибки.
+    Также проверяет соответствие тела ответа JSON-схеме.
 
-       :param response: Ответ сервера.
-       :param file_id: Переданный невалидный идентификатор .
-       :param expected_message: Ожидаемое сообщение об ошибке валидации.
-       :param expected_context: Ожидаемое описание причины ошибки UUID.
-       """
-    logger.info(f'Проверка ответа сервера при передаче невалидного UUID: {file_id}')
+    :param response: Ответ сервера.
+    :param entity_id: Переданный невалидный идентификатор.
+    :param entity_id_field: Название поля идентификатора.
+    :param expected_message: Ожидаемое сообщение об ошибке валидации.
+    :param expected_context: Ожидаемое описание причины ошибки UUID.
+    """
+    logger.info(f'Проверка ответа сервера при передаче невалидного UUID: {entity_id}')
 
     assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_CONTENT)
 
@@ -186,9 +135,9 @@ def assert_response_422_invalid_file_uuid(
         detail=[
             ValidationErrorSchema(
                 type='uuid_parsing',
-                loc=['path', 'file_id'],
+                loc=['path', entity_id_field],
                 msg=expected_message,
-                input=file_id,
+                input=entity_id,
                 ctx={'error': expected_context}
             )
         ]
@@ -196,4 +145,6 @@ def assert_response_422_invalid_file_uuid(
 
     assert_validation_error_response(response_data, expected_response)
     validate_json_schema(response.json(), response_data.model_json_schema())
+
+
 
